@@ -1,0 +1,7 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/ontoaif/> a owl:Ontology ;
+    rdfs:label "OntoAIF" ;
+    rdfs:comment "An ontology for describing AI Factory resources and services."@en ;
+    owl:versionInfo "draft" .
