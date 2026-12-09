@@ -1,0 +1,69 @@
+[ {
+  "@id" : "_:genid1",
+  "https://schema.org/name" : [ {
+    "@value" : "Špela Bernardič"
+  } ]
+}, {
+  "@id" : "http://purl.org/dc/terms/bibliographicCitation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/creator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/license",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/title",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://orcid.org/0000-0002-7685-9140",
+  "https://schema.org/name" : [ {
+    "@value" : "Panče Panov"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0000-0002-9262-1079",
+  "https://schema.org/name" : [ {
+    "@value" : "Teodora Kocevska"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0009-0004-7697-7536",
+  "https://schema.org/name" : [ {
+    "@value" : "Martin Mitev"
+  } ]
+}, {
+  "@id" : "https://schema.org/name",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://w3id.org/ontoaif/",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "http://purl.org/dc/terms/bibliographicCitation" : [ {
+    "@language" : "en",
+    "@value" : "Bernardič, Š., Mitev, M., Kocevska, T., Panov, P.: OntoAIF: An Ontology for Describing AI Factory Services. https://w3id.org/ontoaif/"
+  } ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@id" : "https://orcid.org/0000-0002-7685-9140"
+  }, {
+    "@id" : "https://orcid.org/0000-0002-9262-1079"
+  }, {
+    "@id" : "https://orcid.org/0009-0004-7697-7536"
+  }, {
+    "@id" : "_:genid1"
+  } ],
+  "http://purl.org/dc/terms/license" : [ {
+    "@id" : "https://creativecommons.org/licenses/by/4.0/"
+  } ],
+  "http://purl.org/dc/terms/title" : [ {
+    "@language" : "en",
+    "@value" : "OntoAIF: An Ontology for Describing AI Factory Services"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An ontology for describing AI Factory resources and services."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "OntoAIF"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
+    "@value" : "draft"
+  } ]
+} ]

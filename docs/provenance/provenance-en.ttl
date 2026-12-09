@@ -1,0 +1,17 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix : <> .
+<..\index-en.html> a prov:Entity;
+	 dc:title "OntoAIF: An Ontology for Describing AI Factory Services";
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-7685-9140>;
+	 dc:creator <https://orcid.org/0000-0002-7685-9140>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-9262-1079>;
+	 dc:creator <https://orcid.org/0000-0002-9262-1079>;
+	 prov:wasAttributedTo <https://orcid.org/0009-0004-7697-7536>;
+	 dc:creator <https://orcid.org/0009-0004-7697-7536>;
+	 prov:wasAttributedTo :agent0;
+	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:specializationOf <https://w3id.org/ontoaif/>;
+.
+:agent0 a prov:Agent; foaf:name "Špela Bernardič".
