@@ -1,7 +1,26 @@
-@prefix owl:  <http://www.w3.org/2002/07/owl#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema:  <https://schema.org/> .
 
 <https://w3id.org/ontoaif/> a owl:Ontology ;
     rdfs:label "OntoAIF" ;
+    dcterms:title "OntoAIF: An Ontology for Describing AI Factory Services"@en ;
     rdfs:comment "An ontology for describing AI Factory resources and services."@en ;
+    dcterms:creator [ schema:name "Špela Bernardič" ] ,
+                    <https://orcid.org/0009-0004-7697-7536> ,
+                    <https://orcid.org/0000-0002-9262-1079> ,
+                    <https://orcid.org/0000-0002-7685-9140> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:bibliographicCitation "Bernardič, Š., Mitev, M., Kocevska, T., Panov, P.: OntoAIF: An Ontology for Describing AI Factory Services. https://w3id.org/ontoaif/"@en ;
     owl:versionInfo "draft" .
+
+<https://orcid.org/0009-0004-7697-7536> schema:name "Martin Mitev" .
+<https://orcid.org/0000-0002-9262-1079> schema:name "Teodora Kocevska" .
+<https://orcid.org/0000-0002-7685-9140> schema:name "Panče Panov" .
+
+dcterms:title                 a owl:AnnotationProperty .
+dcterms:creator               a owl:AnnotationProperty .
+dcterms:license               a owl:AnnotationProperty .
+dcterms:bibliographicCitation a owl:AnnotationProperty .
+schema:name                   a owl:AnnotationProperty .
