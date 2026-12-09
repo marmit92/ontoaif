@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this ontology, please cite it as below."
+title: "OntoAIF: An Ontology for Describing AI Factory Services"
+abstract: "An ontology for describing AI Factory resources and services."
+authors:
+  - given-names: "Špela"
+    family-names: "Bernardič"
+    affiliation: "Jožef Stefan Institute"
+  - given-names: "Martin"
+    family-names: "Mitev"
+    affiliation: "Jožef Stefan Institute"
+    orcid: "https://orcid.org/0009-0004-7697-7536"
+  - given-names: "Teodora"
+    family-names: "Kocevska"
+    affiliation: "Jožef Stefan Institute"
+    orcid: "https://orcid.org/0000-0002-9262-1079"
+  - given-names: "Panče"
+    family-names: "Panov"
+    affiliation: "Jožef Stefan Institute"
+    orcid: "https://orcid.org/0000-0002-7685-9140"
+license: CC-BY-4.0
+url: "https://w3id.org/ontoaif/"
+repository-code: "https://github.com/marmit92/ontoaif"
+keywords:
+  - ontology
+  - OWL
+  - AI Factory
+  - EuroHPC
