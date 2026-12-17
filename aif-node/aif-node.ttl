@@ -1,0 +1,1567 @@
+@prefix : <https://w3id.org/ontoaif/node#> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@base <https://w3id.org/ontoaif/node> .
+
+<https://w3id.org/ontoaif/node> rdf:type owl:Ontology ;
+                                 owl:versionIRI <https://w3id.org/ontoaif/node/0.1.0> ;
+                                 owl:imports <https://w3id.org/ontoaif/core/0.2.0> ,
+                                             <https://w3id.org/ontoaif/vocab/access-types/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/course-delivery-modes/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/course-formats/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/domains/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/job-statuses/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/knowledge-levels/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/service-types/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/target-users/0.1.0> ,
+                                             <https://w3id.org/ontoaif/vocab/trl/0.1.0> ,
+                                             <https://w3id.org/ontoaif/ext/languages/0.1.0> ,
+                                             <https://w3id.org/ontoaif/ext/product-status/0.1.0> ,
+                                             <https://w3id.org/ontoaif/ext/ro/0.1.0> ,
+                                             <https://w3id.org/ontoaif/ext/spdx/0.1.0> ;
+                                 dcterms:description "The general model for describing the services of any EuroHPC AI factory or AI factory antenna: service offerings and their types, the execution layer (services, jobs, resources) and the legal layer (agreements, licences, policies). Part of the modular OntoAIF ontology."@en ;
+                                 dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                                 dcterms:title "OntoAIF node: general service model of the AI factories"@en ;
+                                 rdfs:label "OntoAIF node ontology"@en ;
+                                 owl:versionInfo "0.1.0" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000085
+ontoaif:ONTOAIF_2000085 rdf:type owl:AnnotationProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An annotation property that links a term of the OntoAIF ontology to the field of the Service record of the EOSC EU Node (the official EOSC specification for registering services) to which the term corresponds."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "maps to EOSC term"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000086
+ontoaif:ONTOAIF_2000086 rdf:type owl:AnnotationProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An annotation property that holds an editorial note explaining how a term of the OntoAIF ontology is mapped to the fields of the Service record of the EOSC EU Node."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "notes EOSC mapping"@en .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000041
+ontoaif:ONTOAIF_2000041 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an education service offering to a knowledge level of the participants for whom the offering is designed."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has knowledge level"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000042
+ontoaif:ONTOAIF_2000042 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering to a language code identifying a language in which the offering is available."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has language"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: languageAvailabilities"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000043
+ontoaif:ONTOAIF_2000043 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:BFO_0000063 ;
+                rdf:type owl:TransitiveProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A transitive object property that relates a job to another job that begins only after the first job is completed."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "precedes"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000044
+ontoaif:ONTOAIF_2000044 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering, a catalogue or an organization to a vertical application domain in which it is applied."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has application domain"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000045
+ontoaif:ONTOAIF_2000045 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an education service offering to a course format used in that offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has course format"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000046
+ontoaif:ONTOAIF_2000046 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an education service offering to a course delivery mode, describing whether its participants attend it on site, online or both."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has delivery type"@en ;
+                ontoaif:ONTOAIF_2000086 "No EOSC EU Node field."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000047
+ontoaif:ONTOAIF_2000047 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0002233 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a job to a data, infrastructure or program resource that the job takes as input."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has input"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000048
+ontoaif:ONTOAIF_2000048 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf ontoaif:ONTOAIF_2000089 ;
+                rdf:type owl:FunctionalProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A functional subproperty of 'has contact' that relates a service offering, a catalogue or an organization to the single person who is its principal point of contact."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has main contact"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000007
+ontoaif:ONTOAIF_0000007 owl:inverseOf ontoaif:ONTOAIF_2000058 .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000049
+ontoaif:ONTOAIF_2000049 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0002234 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a job to a data, infrastructure or program resource that the job produces as output."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has output"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000050
+ontoaif:ONTOAIF_2000050 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering or a catalogue to the entity of the same kind that is its immediately preceding version."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has previous version"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000051
+ontoaif:ONTOAIF_2000051 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf ontoaif:ONTOAIF_2000089 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A subproperty of 'has contact' that relates a service offering or a catalogue to a person who serves as a publicly listed contact for it."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has public contact"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000052
+ontoaif:ONTOAIF_2000052 rdf:type owl:ObjectProperty ,
+                         owl:FunctionalProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A functional object property that relates a service offering or a job to the status describing its current state."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has status"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000053
+ontoaif:ONTOAIF_2000053 rdf:type owl:ObjectProperty ,
+                         owl:FunctionalProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A functional object property that relates a service offering to the technology readiness level of its underlying technology."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has TRL"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: trl"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000054
+ontoaif:ONTOAIF_2000054 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering to a target user group for whom the offering is intended."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has target user"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000055
+ontoaif:ONTOAIF_2000055 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering or a catalogue to the version specification that identifies its current version."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has version"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000056
+ontoaif:ONTOAIF_2000056 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering to an organization that uses the offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "is consumed by"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000057
+ontoaif:ONTOAIF_2000057 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a policy to a licence through which the rules of the policy are put into effect."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "is implemented in"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000058
+ontoaif:ONTOAIF_2000058 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0002350 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an item to a collection of which it is a member (e.g. a person to a group of persons, an organization to a consortium), and that is the inverse of 'has member'."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "is member of"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000059
+ontoaif:ONTOAIF_2000059 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0000059 ;
+                obo:IAO_0000112 "a job is concretization of specification a service part"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a process to a service, a service part or a service offering whose specification the process carries out."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "is concretization of specification"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000060
+ontoaif:ONTOAIF_2000060 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering to the service type describing the kind of deliverable through which the offering is provided."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has service type"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000089
+ontoaif:ONTOAIF_2000089 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering, a catalogue or an organization to a person who can be contacted about it."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has contact"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000092
+ontoaif:ONTOAIF_2000092 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000115 "An object property that relates a service offering or a data, infrastructure or program resource to a licence under which it may be used."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has licence"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000093
+ontoaif:ONTOAIF_2000093 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000115 "An object property that relates a service offering to a policy that sets the access or privacy rules under which the offering is provided."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has policy"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000095
+ontoaif:ONTOAIF_2000095 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000115 "An object property that relates a computer, consulting, data or model service offering to an access type, describing how consumers access the offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has access type"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000015
+ontoaif:ONTOAIF_0000015 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: abbreviation"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000061
+ontoaif:ONTOAIF_2000061 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a policy to the URI of a document stating the rules under which users can access a service."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has access policy"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: accessPolicy"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000062
+ontoaif:ONTOAIF_2000062 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an educational service offering specification to a string describing the topics covered by the education service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has course content description"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000063
+ontoaif:ONTOAIF_2000063 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a version specification to the date and time at which the version was created."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has creation date"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000064
+ontoaif:ONTOAIF_2000064 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an education service offering to an integer giving the number of hours that participants spend in direct contact with instructors."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has contact hours"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000065
+ontoaif:ONTOAIF_2000065 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an education service offering to an integer giving the number of hours that participants are expected to spend on independent work outside contact hours."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has independent work hours"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000066
+ontoaif:ONTOAIF_2000066 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an education service offering to an integer giving the number of European Credit Transfer and Accumulation System (ECTS) credits awarded for completing it, with 0 meaning that no credits are awarded."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has ECTS credits"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000067
+ontoaif:ONTOAIF_2000067 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a version specification to the date and time at which the version was last modified."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has last modified date"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000068
+ontoaif:ONTOAIF_2000068 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an educational service offering specification to a string describing what the education service offering aims to teach."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has learning objectives description"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000069
+ontoaif:ONTOAIF_2000069 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an educational service offering specification to a string describing the knowledge and skills that participants are expected to have acquired after completing the education service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has learning outcomes description"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000070
+ontoaif:ONTOAIF_2000070 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "Ljubljana"@en ,
+                                "Online"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a service offering to a string indicating where the offering is delivered or available."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has address"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000071
+ontoaif:ONTOAIF_2000071 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "Guidelines, toolkits, adapted AI models"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a service offering specification to a string describing the outputs or deliverables produced by the service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has service output"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000072
+ontoaif:ONTOAIF_2000072 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a policy to the URI of a document describing how personal data are processed in connection with a service."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has privacy policy"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: privacyPolicy"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000073
+ontoaif:ONTOAIF_2000073 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a service offering specification to a string describing the technologies used by the service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has technology description"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000074
+ontoaif:ONTOAIF_2000074 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a service offering, an organization or a catalogue to the URI of its entry in the service catalogue."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has external link"@en ;
+                ontoaif:ONTOAIF_2000086 "No EOSC EU Node field."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000075
+ontoaif:ONTOAIF_2000075 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "1.0.0"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a version specification to a string that identifies the version."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has version ID"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000076
+ontoaif:ONTOAIF_2000076 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "Initial version"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a version specification to a string describing the changes introduced in the version."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has version note"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000077
+ontoaif:ONTOAIF_2000077 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a service offering specification to a string summarising the service offering for a wide audience."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has overview"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: description"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000078
+ontoaif:ONTOAIF_2000078 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a person to a string that is the person's e-mail address."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has email"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000079
+ontoaif:ONTOAIF_2000079 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a non-educational service offering specification to a string describing the results that a consumer can expect from using the service offering that the specification is about."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has expected outcome"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000080
+ontoaif:ONTOAIF_2000080 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a person to a string that is the person's given name."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has first name"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000081
+ontoaif:ONTOAIF_2000081 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a person to a string that is the person's family name."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has last name"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000082
+ontoaif:ONTOAIF_2000082 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a person to a string that is the person's telephone number."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has phone"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000083
+ontoaif:ONTOAIF_2000083 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "an active HPC account"@en ,
+                                "prior knowledge of Python"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a non-educational or an educational service offering specification to a string describing the prerequisites that a consumer must meet in order to use the offering that the specification is about."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has requirements"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000084
+ontoaif:ONTOAIF_2000084 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a service offering, an organization or a catalogue to the URI of its website."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has webpage"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: webpage"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000087
+ontoaif:ONTOAIF_2000087 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a non-educational service offering specification to a string describing known limitations or restrictions of the offering that the specification is about."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has specific limitations"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000088
+ontoaif:ONTOAIF_2000088 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates a service offering to a string that is its short name, used as its name in the EOSC EU Node."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has service title"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: name"@en ;
+                ontoaif:ONTOAIF_2000086 "The EOSC name is the service title (short title) of the offering."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000090
+ontoaif:ONTOAIF_2000090 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000115 "A data property that relates a service offering to the year and quarter in which the offering is planned to become available."@en ;
+                rdfs:comment "The value is an integer of five digits: the first four digits are the year, the last digit the quarter of that year (1-4). Example: 20271 means that the offering is planned to become available in the first quarter of 2027. A service offering whose planned availability date has passed and whose status is not \"in production\" is delayed (derived, not stored)."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "has planned availability date"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000091
+ontoaif:ONTOAIF_2000091 rdf:type owl:DatatypeProperty ,
+                         owl:FunctionalProperty ;
+                obo:IAO_0000115 "A functional data property that relates a service offering to a boolean that is true if the offering can be used now and false if it cannot."@en ;
+                rdfs:comment "Linked to the status (has status, EU product-status values) by two axioms: an offering \"in production\" is available (true); an offering that is a \"product concept\" or \"in development\" is not (false). For the other statuses (prototype, minimum viable product, in test, phased out) the value is stated in the data, because such an offering may or may not be open to users. A stated value that contradicts the status makes the ontology inconsistent."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "is currently available"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000001
+ontoaif:ONTOAIF_0000001 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000044 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000039
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000048 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000021
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000051 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000021
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000055 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000038
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000050 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_0000001
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000015 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000084 ;
+                                  owl:someValuesFrom xsd:anyURI
+                                ] .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000000
+ontoaif:ONTOAIF_2000000 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000014 ;
+                obo:IAO_0000112 "a cloud virtual machine"@en ,
+                                "the GPU partition of the Vega supercomputer"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An infrastructure resource that consists of computing hardware that can be allocated to execute computational jobs."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "computer resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000001
+ontoaif:ONTOAIF_2000001 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000027 ;
+                obo:IAO_0000112 "access to high-performance, GPU or cloud computing"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service that specifies the provision of computing capacity to its consumers."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "computer service"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000002
+ontoaif:ONTOAIF_2000002 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000004 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000053 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000037
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000001
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000060 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000040
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000095 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000009
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service offering that is about a computer service."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "computer service offering"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000003
+ontoaif:ONTOAIF_2000003 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000027 ;
+                obo:IAO_0000112 "business, legal or technical consulting"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service that specifies the provision of expert advice or support to a consumer and that depends mainly on the expertise of persons."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "consulting service"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000004
+ontoaif:ONTOAIF_2000004 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000004 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000053 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000037
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000003
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000060 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000040
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000095 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000009
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service offering that is about a consulting service."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "consulting service offering"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000005
+ontoaif:ONTOAIF_2000005 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3002000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "hands-on sessions"@en ,
+                                "lectures"@en ,
+                                "project assignment"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that specifies a teaching method or learning activity used in an education service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "course format"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000006
+ontoaif:ONTOAIF_2000006 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000031 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000092 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000017
+                                ] ;
+                obo:IAO_0000112 "a data stream"@en ,
+                                "a database"@en ,
+                                "a dataset"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A generically dependent continuant that consists of data and that is used as input to, or produced as output of, a service or a job."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "data resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000007
+ontoaif:ONTOAIF_2000007 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000027 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service that specifies the curation, management, provision, generation or integration of data."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "data service"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000008
+ontoaif:ONTOAIF_2000008 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000004 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000053 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000037
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000007
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000060 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000040
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000095 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000009
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service offering that is about a data service."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "data service offering"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000009
+ontoaif:ONTOAIF_2000009 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3000000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "Mail-In"@en ,
+                                "Physical"@en ,
+                                "Remote"@en ,
+                                "Virtual"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that belongs to the access-type scheme of the AI factories and that specifies the way in which a consumer accesses a computer, consulting, data or model service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "access type"@en ;
+                ontoaif:ONTOAIF_2000086 "No EOSC EU Node field. Its field accessModes (ACCESS_MODE: free, free conditionally, paid, peer reviewed, other) is about the conditions of access; access type (the former EOSC ACCESS_TYPE) is an own vocabulary."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000010
+ontoaif:ONTOAIF_2000010 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000027 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000006 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000002
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000007 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000021
+                                ] ;
+                obo:IAO_0000112 "a department of a research institute"@en ,
+                                "a faculty of a university"@en ,
+                                "a research laboratory"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object aggregate that is part of an organization, whose members are only persons, and that forms an organizational unit of that organization."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "department"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000011
+ontoaif:ONTOAIF_2000011 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000027 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service that specifies teaching or training activities intended to develop the knowledge and skills of its participants."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "education service"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000012
+ontoaif:ONTOAIF_2000012 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000004 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000045 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000005
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000046 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000094
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000011
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000041 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000023
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000064 ;
+                                  owl:someValuesFrom xsd:integer
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000065 ;
+                                  owl:someValuesFrom xsd:integer
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000066 ;
+                                  owl:someValuesFrom xsd:integer
+                                ] ;
+                obo:IAO_0000112 "a course"@en ,
+                                "a webinar"@en ,
+                                "a workshop"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service offering that is about an education service, that has at least one course format, that is intended only for specified knowledge levels, and that states its contact hours, independent-work hours and ECTS credits."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "education service offering"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000013
+ontoaif:ONTOAIF_2000013 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000300 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000012
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000062 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000068 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000069 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000083 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A textual entity that is about an education service offering and that describes its course content, learning objectives, learning outcomes and requirements."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "educational service offering specification"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000014
+ontoaif:ONTOAIF_2000014 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000004 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000092 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000017
+                                ] ;
+                obo:IAO_0000112 "computing, storage or network equipment"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An independent continuant that is a physical or technical facility used to deliver a service or carry out a job."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "infrastructure resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000015
+ontoaif:ONTOAIF_2000015 rdf:type owl:Class ;
+                rdfs:subClassOf obo:COB_0000082 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000052 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000034
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000059 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000031
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000043 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000015
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000047 ;
+                                  owl:allValuesFrom [ rdf:type owl:Class ;
+                                                      owl:unionOf ( ontoaif:ONTOAIF_2000006
+                                                                    ontoaif:ONTOAIF_2000014
+                                                                    ontoaif:ONTOAIF_2000024
+                                                                  )
+                                                    ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000049 ;
+                                  owl:allValuesFrom [ rdf:type owl:Class ;
+                                                      owl:unionOf ( ontoaif:ONTOAIF_2000006
+                                                                    ontoaif:ONTOAIF_2000014
+                                                                    ontoaif:ONTOAIF_2000024
+                                                                  )
+                                                    ]
+                                ] ;
+                obo:IAO_0000112 "a training run submitted to an HPC scheduler"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A planned process that carries out a service part, that has a job execution status, that takes as input and produces as output only data, infrastructure or program resources, and that precedes only other jobs."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "job"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000016
+ontoaif:ONTOAIF_2000016 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue <http://publications.europa.eu/resource/authority/language>
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "en"@en ,
+                                "sl"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that belongs to the language authority table of the EU Publications Office and that identifies a natural language."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "language code"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: languageAvailabilities (ISO 639-1 code)"@en ;
+                ontoaif:ONTOAIF_2000086 "Mandatory. The ISO 639-1 code is the skos:notation of each language."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000017
+ontoaif:ONTOAIF_2000017 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000033 ;
+                obo:IAO_0000112 "CC-BY-4.0"@en ,
+                                "GPL-3.0-or-later"@en ,
+                                "MIT"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A directive information entity that governs a data, infrastructure or program resource, and that grants permissions and states conditions for the use, modification or redistribution of that resource."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "licence"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000018
+ontoaif:ONTOAIF_2000018 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000027 ;
+                obo:IAO_0000112 "fine-tuning"@en ,
+                                "foundation model access"@en ,
+                                "inference"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service that specifies providing access to, adapting or deploying artificial intelligence or machine-learning models."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "model service"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000019
+ontoaif:ONTOAIF_2000019 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000004 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000053 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000037
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000018
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000060 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000040
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000095 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000009
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A service offering that is about a model service."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "model service offering"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000020
+ontoaif:ONTOAIF_2000020 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000014 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An infrastructure resource that consists of networking equipment and connectivity used to transfer data between systems and users."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "network resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000002
+ontoaif:ONTOAIF_0000002 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000007 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000021
+                                ] .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000021
+ontoaif:ONTOAIF_2000021 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000078 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000080 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000081 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000082 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object that is an individual human being and that is identified by a first name and a last name."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "person"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000022
+ontoaif:ONTOAIF_2000022 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000033 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000057 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000017
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000061 ;
+                                  owl:someValuesFrom xsd:anyURI
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000072 ;
+                                  owl:someValuesFrom xsd:anyURI
+                                ] ;
+                obo:IAO_0000112 "a privacy policy"@en ,
+                                "an access policy"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A directive information entity that is implemented only in licences, and that states the access rules and privacy rules on which a service depends."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "policy"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: accessPolicy (via access policy)"@en ,
+                                "EOSC EU Node Service: privacyPolicy (via privacy policy)"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000023
+ontoaif:ONTOAIF_2000023 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3005000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "Advanced"@en ,
+                                "Beginner"@en ,
+                                "Intermediate"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that specifies the level of prior knowledge or expertise expected of the participants of an education service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "knowledge level"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000024
+ontoaif:ONTOAIF_2000024 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000104 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000092 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000017
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A plan specification that is computer software used to deliver a service or carry out a job."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "program resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000025
+ontoaif:ONTOAIF_2000025 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( ontoaif:ONTOAIF_2000006
+                                                                     ontoaif:ONTOAIF_2000014
+                                                                     ontoaif:ONTOAIF_2000024
+                                                                   )
+                                                     ]
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that is about a data, infrastructure or program resource and that describes its characteristics, capacity and conditions of use."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "resource specification"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000026
+ontoaif:ONTOAIF_2000026 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000024 ;
+                owl:disjointWith ontoaif:ONTOAIF_2000033 ;
+                obo:IAO_0000112 "a container image"@en ,
+                                "a stack of software modules"@en ,
+                                "an operating system"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A program resource that provides the software environment in which other software is executed."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "runtime environment resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000027
+ontoaif:ONTOAIF_2000027 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000104 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A plan specification that depends on at least one policy and on at least one data, infrastructure or program resource, and that specifies the coordinated activities that a provider carries out to deliver a result of value to a consumer."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "service"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000028
+ontoaif:ONTOAIF_2000028 rdf:type owl:Class ;
+                rdfs:subClassOf obo:COB_0000082 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000008 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000015
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000059 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000027
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000059 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000004
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A planned process that carries out a service and a service offering, that has at least one job as part, and that uses data, infrastructure or program resources."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "service execution process"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000004
+ontoaif:ONTOAIF_0000004 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000042 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000016
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000044 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000039
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000048 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000021
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000051 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000021
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000052 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000030
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000054 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000036
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000055 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000038
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000027
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000012 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000001
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000013 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000002
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000092 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000017
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000050 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_0000004
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000056 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_0000002
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000093 ;
+                                  owl:allValuesFrom ontoaif:ONTOAIF_2000022
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000015 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000070 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000074 ;
+                                  owl:someValuesFrom xsd:anyURI
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000084 ;
+                                  owl:someValuesFrom xsd:anyURI
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000088 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000090 ;
+                                  owl:allValuesFrom xsd:integer
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000091 ;
+                                  owl:allValuesFrom xsd:boolean
+                                ] ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: the whole record (one Service Bundle per service offering; id = the IRI of the offering)"@en ;
+                ontoaif:ONTOAIF_2000086 "Education service offerings: there is no official EOSC training profile yet (the EOSC Association announces an EOSC Training Metadata Profile, not published on 2026-11-25); they can be exported as Services in the category \"Training & Skills Development\"."@en ,
+                                "The EOSC EU Node specifies only the Service record. Mandatory fields: id, name, webpage, description, scientificDomains, categories, targetUsers, languageAvailabilities, trl, orderType. orderType is not modelled: it has the same value for all offerings and is filled in at export. The EU Node harvests the service catalogue of an EOSC Node monthly through GET /services (Appendix A of the note)."@en ,
+                                "The optional field abbreviation is filled from the core data property abbreviation; the optional fields tags and userManual are not modelled."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000029
+ontoaif:ONTOAIF_2000029 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000300 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom [ rdf:type owl:Class ;
+                                                       owl:unionOf ( ontoaif:ONTOAIF_2000002
+                                                                     ontoaif:ONTOAIF_2000004
+                                                                     ontoaif:ONTOAIF_2000008
+                                                                     ontoaif:ONTOAIF_2000019
+                                                                   )
+                                                     ]
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000071 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000073 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000077 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000079 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000083 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000087 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A textual entity that is about a computer, consulting, data or model service offering and that describes it by an overview, a technology description, a description of its outputs, its expected outcome, its requirements and its specific limitations."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "non-educational service offering specification"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: description (wide-audience description, technology and outputs combined)"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000030
+ontoaif:ONTOAIF_2000030 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue <http://publications.europa.eu/resource/authority/product-status>
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "in development"@en ,
+                                "in production"@en ,
+                                "in test"@en ,
+                                "prototype"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that belongs to the EU product-status authority table and that specifies the current life-cycle stage of a service offering."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "availability status"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000031
+ontoaif:ONTOAIF_2000031 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000104 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000006 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000027
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A plan specification that is part of a service and that specifies a distinct step or component of that service which can be carried out as a job."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "service part"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000032
+ontoaif:ONTOAIF_2000032 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_2000027
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that is about a service and that describes its functions, components, dependencies and requirements."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "service specification"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000033
+ontoaif:ONTOAIF_2000033 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000024 ;
+                obo:IAO_0000112 "a library"@en ,
+                                "a packaged model"@en ,
+                                "a script"@en ,
+                                "an application"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A program resource that is a distributable piece of software used to deliver a service."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "software artifact resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000034
+ontoaif:ONTOAIF_2000034 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3004000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "Failed"@en ,
+                                "Pending"@en ,
+                                "Running"@en ,
+                                "Succeeded"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that specifies the current state of execution of a job."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "job execution status"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000035
+ontoaif:ONTOAIF_2000035 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_2000014 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An infrastructure resource that consists of storage systems used to keep data persistently or temporarily."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "storage resource"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000036
+ontoaif:ONTOAIF_2000036 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3007000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "General public"@en ,
+                                "Industry"@en ,
+                                "Researchers"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that specifies a group of users for whom a service offering is intended."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "target user"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers (TARGET_USER)"@en ;
+                ontoaif:ONTOAIF_2000086 "Mandatory. The values are to be mapped to TARGET_USER (to do)."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000037
+ontoaif:ONTOAIF_2000037 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3008000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "TRL 4 - technology validated in lab"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that belongs to the technology readiness level scheme of the AI factories and that specifies the maturity of the technology underlying a service offering on the nine-level TRL scale."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "technology readiness level"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: trl (TRL)"@en ;
+                ontoaif:ONTOAIF_2000086 "Mandatory. The values are the TRL vocabulary of the EOSC EU Node; their skos:notation is the EOSC ID (trl-1 ... trl-9)."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000038
+ontoaif:ONTOAIF_2000038 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000063 ;
+                                  owl:someValuesFrom xsd:dateTime
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000067 ;
+                                  owl:someValuesFrom xsd:dateTime
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000075 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_2000076 ;
+                                  owl:someValuesFrom xsd:string
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that identifies a version of a service offering or of a catalogue by a version identifier, a creation date, a last-modification date and a version note."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "version specification"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000039
+ontoaif:ONTOAIF_2000039 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3003000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that belongs to the application-domain scheme of the AI factories and that specifies an AI vertical or application area in which a service offering, a catalogue or an organization is applied."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "vertical application domain"@en ;
+                ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains (SCIENTIFIC_DOMAIN)"@en ;
+                ontoaif:ONTOAIF_2000086 "Mandatory. The values are AI application domains, not SCIENTIFIC_DOMAIN values: an export needs a value mapping (to do)."@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000040
+ontoaif:ONTOAIF_2000040 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3006000
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000112 "Dataset"@en ,
+                                "Model"@en ,
+                                "Pipeline"@en ,
+                                "Platform"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that specifies the kind of deliverable through which a service offering is provided."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "service type"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_2000094
+ontoaif:ONTOAIF_2000094 rdf:type owl:Class ;
+                owl:equivalentClass [ rdf:type owl:Restriction ;
+                                      owl:onProperty skos:inScheme ;
+                                      owl:hasValue ontoaif:ONTOAIF_3001001
+                                    ] ;
+                rdfs:subClassOf obo:IAO_0000030 ;
+                obo:IAO_0000115 "An information content entity that belongs to the course delivery mode scheme of the AI factories and that specifies whether an education service offering is delivered on site, online or both at the same time."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/node> ;
+                rdfs:label "course delivery mode"@en .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+ontoaif:ONTOAIF_0000016 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: logo"@en .
+
+
+ontoaif:ONTOAIF_3003001 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-agricultural_sciences (Agricultural Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:closeMatch. EOSC field scientificDomains. Agriculture = agricultural sciences. Suggested subdomain (not in the Service record): scientific_subdomain-agricultural_sciences-agriculture_forestry_and_fisheries."@en .
+
+
+ontoaif:ONTOAIF_3003002 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-medical_and_health_sciences (Medical & Health Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Diagnostics is clinical medicine. Suggested subdomain (not in the Service record): scientific_subdomain-medical_and_health_sciences-clinical_medicine."@en .
+
+
+ontoaif:ONTOAIF_3003003 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-humanities (Humanities)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Research in linguistics, history, law, journalism. Suggested subdomain (not in the Service record): scientific_subdomain-humanities-other_humanities."@en .
+
+
+ontoaif:ONTOAIF_3003004 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-social_sciences (Social Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field scientificDomains. Digital society spans media, public services, education, languages; mainly social sciences (also humanities)."@en .
+
+
+ontoaif:ONTOAIF_3003005 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-medical_and_health_sciences (Medical & Health Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Pharmaceutical research. Suggested subdomain (not in the Service record): scientific_subdomain-medical_and_health_sciences-medical_biotechnology."@en .
+
+
+ontoaif:ONTOAIF_3003006 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-social_sciences (Social Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Education is a social science. Suggested subdomain (not in the Service record): scientific_subdomain-social_sciences-educational_sciences."@en .
+
+
+ontoaif:ONTOAIF_3003007 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-engineering_and_technology (Engineering & Technology)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Energy systems and smart grids. Suggested subdomain (not in the Service record): scientific_subdomain-engineering_and_technology-electrical_electronic_and_information_engineering."@en .
+
+
+ontoaif:ONTOAIF_3003008 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-engineering_and_technology (Engineering & Technology)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Environmental monitoring technologies; alternative: Natural Sciences (Earth & Related Environmental Sciences). Suggested subdomain (not in the Service record): scientific_subdomain-engineering_and_technology-environmental_engineering."@en .
+
+
+ontoaif:ONTOAIF_3003009 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-natural_sciences (Natural Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Climate and ecosystems. Suggested subdomain (not in the Service record): scientific_subdomain-natural_sciences-earth_and_related_environmental_sciences."@en .
+
+
+ontoaif:ONTOAIF_3003010 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-social_sciences (Social Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Media and creativity; alternative: Humanities (Arts). Suggested subdomain (not in the Service record): scientific_subdomain-social_sciences-media_and_communications."@en .
+
+
+ontoaif:ONTOAIF_3003011 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-engineering_and_technology (Engineering & Technology)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field scientificDomains. Green transition spans agriculture, environment, energy, manufacturing; mainly engineering & technology."@en .
+
+
+ontoaif:ONTOAIF_3003012 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-medical_and_health_sciences (Medical & Health Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:closeMatch. EOSC field scientificDomains. Health and biotechnology = medical & health sciences."@en .
+
+
+ontoaif:ONTOAIF_3003013 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-generic (Generic)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field scientificDomains. Interdisciplinary: not one domain (astrophysics, chemistry, engineering); alternative: Natural Sciences. Suggested subdomain (not in the Service record): scientific_subdomain-generic-generic."@en .
+
+
+ontoaif:ONTOAIF_3003014 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-humanities (Humanities)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field scientificDomains. Language technologies serve languages (Languages & Literature); alternative: Natural Sciences (Computer & Information Sciences). Suggested subdomain (not in the Service record): scientific_subdomain-humanities-languages_and_literature."@en .
+
+
+ontoaif:ONTOAIF_3003015 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-medical_and_health_sciences (Medical & Health Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field scientificDomains. Drug discovery, virtual screening, personalized medicine; alternative: Natural Sciences (Biological Sciences). Suggested subdomain (not in the Service record): scientific_subdomain-medical_and_health_sciences-basic_medicine."@en .
+
+
+ontoaif:ONTOAIF_3003016 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-engineering_and_technology (Engineering & Technology)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Discovery of new materials; alternative: Natural Sciences (Physical Sciences). Suggested subdomain (not in the Service record): scientific_subdomain-engineering_and_technology-materials_engineering."@en .
+
+
+ontoaif:ONTOAIF_3003017 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-medical_and_health_sciences (Medical & Health Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Tailoring treatments to patients. Suggested subdomain (not in the Service record): scientific_subdomain-medical_and_health_sciences-clinical_medicine."@en .
+
+
+ontoaif:ONTOAIF_3003018 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-social_sciences (Social Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Governance and public services. Suggested subdomain (not in the Service record): scientific_subdomain-social_sciences-political_sciences."@en .
+
+
+ontoaif:ONTOAIF_3003019 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-natural_sciences (Natural Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field scientificDomains. AI for science spans several sciences; natural sciences is the main one. Alternative: Generic."@en .
+
+
+ontoaif:ONTOAIF_3003020 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-natural_sciences (Natural Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field scientificDomains. Modelling and discovery methods; alternative: Generic. Suggested subdomain (not in the Service record): scientific_subdomain-natural_sciences-computer_and_information_sciences."@en .
+
+
+ontoaif:ONTOAIF_3003021 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-medical_and_health_sciences (Medical & Health Sciences)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Simulations for medical decision-making. Suggested subdomain (not in the Service record): scientific_subdomain-medical_and_health_sciences-other_medical_sciences."@en .
+
+
+ontoaif:ONTOAIF_3003022 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: scientificDomains = scientific_domain-engineering_and_technology (Engineering & Technology)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field scientificDomains. Manufacturing is engineering. Suggested subdomain (not in the Service record): scientific_subdomain-engineering_and_technology-mechanical_engineering."@en .
+
+
+ontoaif:ONTOAIF_3007001 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-other (Other)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field targetUsers. No suitable EOSC value: export \"Other\". EOSC has no value for the general public (EOSC targets research users): export Other."@en .
+
+
+ontoaif:ONTOAIF_3007002 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-businesses (Businesses)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:closeMatch. EOSC field targetUsers. Companies and commercial organizations of any size = EOSC Businesses."@en .
+
+
+ontoaif:ONTOAIF_3007003 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-policy_makers (Policy Makers)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field targetUsers. EOSC has no public-sector value; Policy Makers is the nearest (public bodies set policy). Alternative: Other."@en .
+
+
+ontoaif:ONTOAIF_3007004 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-researchers (Researchers)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:exactMatch. EOSC field targetUsers. Same definition (persons who conduct scientific research)."@en .
+
+
+ontoaif:ONTOAIF_3007005 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-students (Students)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:exactMatch. EOSC field targetUsers. Same definition (persons studying at a university or higher education)."@en .
+
+
+ontoaif:ONTOAIF_3007006 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-businesses (Businesses)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field targetUsers. SMEs are businesses; EOSC has no SME value, so Businesses is the broader value."@en .
+
+
+ontoaif:ONTOAIF_3007007 ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-research_infrastructure_managers (Research Infrastructure Managers)"@en ;
+                ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field targetUsers. Staff who operate HPC systems; nearest EOSC values are Research Infrastructure Managers or Providers."@en .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:Restriction ;
+  owl:onProperty ontoaif:ONTOAIF_2000052 ;
+  owl:hasValue <http://publications.europa.eu/resource/authority/product-status/DEVELOPMENT> ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty ontoaif:ONTOAIF_2000091 ;
+                    owl:hasValue "false"^^xsd:boolean
+                  ]
+] .
+
+
+[ rdf:type owl:Restriction ;
+  owl:onProperty ontoaif:ONTOAIF_2000052 ;
+  owl:hasValue <http://publications.europa.eu/resource/authority/product-status/PRODUCTION> ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty ontoaif:ONTOAIF_2000091 ;
+                    owl:hasValue "true"^^xsd:boolean
+                  ]
+] .
+
+
+[ rdf:type owl:Restriction ;
+  owl:onProperty ontoaif:ONTOAIF_2000052 ;
+  owl:hasValue <http://publications.europa.eu/resource/authority/product-status/PRODUCT_CONCEPT> ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty ontoaif:ONTOAIF_2000091 ;
+                    owl:hasValue "false"^^xsd:boolean
+                  ]
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

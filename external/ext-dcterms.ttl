@@ -1,0 +1,70 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+# External submodule for DCMI Metadata Terms, release 2020-01-20.
+# Source: dcterms-2020-01-20.ttl.
+# Extracted subset: only the terms that the OntoAIF modules use are declared, with their published
+# IRIs, labels and definitions (the definition of the source, given as skos:definition).
+# The terms are declared as annotation properties (metadata), so that the modules stay in OWL 2 DL.
+
+<https://w3id.org/ontoaif/ext/dcterms>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ;
+    owl:versionInfo "0.1.0" ;
+    owl:imports <https://w3id.org/ontoaif/ext/skos/0.1.0> ;
+    rdfs:label "OntoAIF external module: DCMI Metadata Terms"@en ;
+    rdfs:comment "Declares the terms of DCMI Metadata Terms that the OntoAIF modules use, and the alignments of OntoAIF terms to them."@en ;
+    dcterms:source <http://purl.org/dc/terms/> ,
+        <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/2020-01-20/> .
+
+dcterms:created a owl:AnnotationProperty ;
+    rdfs:label "Date Created"@en ;
+    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+    skos:definition "Date of creation of the resource."@en .
+
+dcterms:description a owl:AnnotationProperty ;
+    rdfs:label "Description"@en ;
+    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+    skos:definition "An account of the resource."@en .
+
+dcterms:identifier a owl:AnnotationProperty ;
+    rdfs:label "Identifier"@en ;
+    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+    skos:definition "An unambiguous reference to the resource within a given context."@en .
+
+dcterms:license a owl:AnnotationProperty ;
+    rdfs:label "License"@en ;
+    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+    skos:definition "A legal document giving official permission to do something with the resource."@en .
+
+dcterms:source a owl:AnnotationProperty ;
+    rdfs:label "Source"@en ;
+    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+    skos:definition "A related resource from which the described resource is derived."@en .
+
+dcterms:title a owl:AnnotationProperty ;
+    rdfs:label "Title"@en ;
+    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+    skos:definition "A name given to the resource."@en .
+
+dcterms:language a owl:AnnotationProperty ;
+    rdfs:label "Language"@en ;
+    rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
+    skos:definition "A language of the resource."@en .
+
+# Alignments of OntoAIF terms
+
+ontoaif:ONTOAIF_2000042 skos:broadMatch dcterms:language .   # has language -> Language
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_2000042 ;
+    owl:annotatedProperty skos:broadMatch ;
+    owl:annotatedTarget dcterms:language ;
+    rdfs:comment "Both relate a resource to a language of it, with values from the EU language authority table as in DCAT-AP. dcterms:language is broader: any resource, here only service offerings (added 2026-12-01)."@en
+] .

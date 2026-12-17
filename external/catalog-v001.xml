@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri name="https://w3id.org/ontoaif/ext/skos/0.1.0" uri="ext-skos.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/skos" uri="ext-skos.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/dcterms/0.1.0" uri="ext-dcterms.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/dcterms" uri="ext-dcterms.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/org/0.1.0" uri="ext-org.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/org" uri="ext-org.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/eurio/0.1.0" uri="ext-eurio.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/eurio" uri="ext-eurio.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/ro/0.1.0" uri="ext-ro.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/ro" uri="ext-ro.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/countries/0.2.0" uri="ext-countries.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/countries" uri="ext-countries.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/languages/0.1.0" uri="ext-languages.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/languages" uri="ext-languages.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/spdx/0.1.0" uri="ext-spdx.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/spdx" uri="ext-spdx.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/product-status/0.1.0" uri="ext-product-status.ttl"/>
+    <uri name="https://w3id.org/ontoaif/ext/product-status" uri="ext-product-status.ttl"/>
+</catalog>

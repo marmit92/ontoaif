@@ -1,0 +1,207 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix country: <http://publications.europa.eu/resource/authority/country/> .
+@prefix euvoc: <http://publications.europa.eu/ontology/euvoc#> .
+
+# External submodule for the EU country authority table of the EU Publications Office.
+# Source: countries-skos-20260923-0.rdf (release 20260923-0).
+# The entries keep their published IRIs and are not re-minted. Only the entries that the OntoAIF modules use are
+# listed (every IRI of the table in core/abox/aif-core-abox.ttl, aif-node/aif-node.ttl, aif/slaif/slaif-abox.ttl).
+# Labels (English, Slovenian) and codes (typed as in the source) are copied from the source.
+# Each country is typed as our class 'country' (ontoaif:ONTOAIF_0000005, a BFO site); this typing is the alignment. The source itself types them as skos:Concept.
+# 0.1.x was written by hand (labels checked against the source on 2026-11-20: identical).
+
+<https://w3id.org/ontoaif/ext/countries>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/countries/0.2.0> ;
+    owl:versionInfo "0.2.0" ;
+    owl:imports <https://w3id.org/ontoaif/ext/skos/0.1.0> , <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ;
+    rdfs:label "OntoAIF external module: EU country authority table"@en ;
+    rdfs:comment "Declares the entries of the EU country authority table (EU Publications Office) that the OntoAIF modules use."@en ;
+    dcterms:source <http://publications.europa.eu/resource/authority/country> ;
+    rdfs:comment "Source release: 20260923-0 (owl:versionInfo of the table), file countries-skos-20260923-0.rdf, SKOS_CORE distribution from https://data.europa.eu/data/datasets/country."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
+
+# Datatypes of the codes, as in the source (declared so that the module stays in OWL 2 DL).
+euvoc:ISO_3166_1_ALPHA_3 a rdfs:Datatype .
+euvoc:ISO_3166_1_ALPHA_2 a rdfs:Datatype .
+
+# Declared here as well (and not imported from core), so that this module is in OWL 2 DL on its own.
+ontoaif:ONTOAIF_0000005 a owl:Class .    # country
+
+country:AUT a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Austria"@en , "Avstrija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "AUT"^^euvoc:ISO_3166_1_ALPHA_3 , "AT"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:BEL a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Belgium"@en , "Belgija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "BEL"^^euvoc:ISO_3166_1_ALPHA_3 , "BE"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:BGR a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Bulgaria"@en , "Bolgarija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "BGR"^^euvoc:ISO_3166_1_ALPHA_3 , "BG"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:CHE a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Switzerland"@en , "Švica"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "CHE"^^euvoc:ISO_3166_1_ALPHA_3 , "CH"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:CYP a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Cyprus"@en , "Ciper"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "CYP"^^euvoc:ISO_3166_1_ALPHA_3 , "CY"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:CZE a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Czechia"@en , "Češka"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "CZE"^^euvoc:ISO_3166_1_ALPHA_3 , "CZ"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:DEU a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Germany"@en , "Nemčija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "DEU"^^euvoc:ISO_3166_1_ALPHA_3 , "DE"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:DNK a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Denmark"@en , "Danska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "DNK"^^euvoc:ISO_3166_1_ALPHA_3 , "DK"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:ESP a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Spain"@en , "Španija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "ESP"^^euvoc:ISO_3166_1_ALPHA_3 , "ES"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:EST a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Estonia"@en , "Estonija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "EST"^^euvoc:ISO_3166_1_ALPHA_3 , "EE"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:FIN a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Finland"@en , "Finska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "FIN"^^euvoc:ISO_3166_1_ALPHA_3 , "FI"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:FRA a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "France"@en , "Francija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "FRA"^^euvoc:ISO_3166_1_ALPHA_3 , "FR"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:GBR a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "United Kingdom"@en , "Združeno kraljestvo"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "GBR"^^euvoc:ISO_3166_1_ALPHA_3 , "GB"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:GRC a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Greece"@en , "Grčija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "GRC"^^euvoc:ISO_3166_1_ALPHA_3 , "GR"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:HUN a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Hungary"@en , "Madžarska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "HUN"^^euvoc:ISO_3166_1_ALPHA_3 , "HU"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:IRL a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Ireland"@en , "Irska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "IRL"^^euvoc:ISO_3166_1_ALPHA_3 , "IE"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:ISL a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Iceland"@en , "Islandija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "ISL"^^euvoc:ISO_3166_1_ALPHA_3 , "IS"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:ITA a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Italy"@en , "Italija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "ITA"^^euvoc:ISO_3166_1_ALPHA_3 , "IT"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:LTU a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Lithuania"@en , "Litva"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "LTU"^^euvoc:ISO_3166_1_ALPHA_3 , "LT"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:LUX a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Luxembourg"@en , "Luksemburg"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "LUX"^^euvoc:ISO_3166_1_ALPHA_3 , "LU"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:LVA a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Latvia"@en , "Latvija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "LVA"^^euvoc:ISO_3166_1_ALPHA_3 , "LV"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:MDA a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Moldova"@en , "Moldavija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "MDA"^^euvoc:ISO_3166_1_ALPHA_3 , "MD"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:MKD a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "North Macedonia"@en , "Severna Makedonija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "MKD"^^euvoc:ISO_3166_1_ALPHA_3 , "MK"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:MLT a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Malta"@en , "Malta"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "MLT"^^euvoc:ISO_3166_1_ALPHA_3 , "MT"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:NLD a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Netherlands"@en , "Nizozemska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "NLD"^^euvoc:ISO_3166_1_ALPHA_3 , "NL"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:NOR a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Norway"@en , "Norveška"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "NOR"^^euvoc:ISO_3166_1_ALPHA_3 , "NO"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:POL a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Poland"@en , "Poljska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "POL"^^euvoc:ISO_3166_1_ALPHA_3 , "PL"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:PRT a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Portugal"@en , "Portugalska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "PRT"^^euvoc:ISO_3166_1_ALPHA_3 , "PT"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:ROU a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Romania"@en , "Romunija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "ROU"^^euvoc:ISO_3166_1_ALPHA_3 , "RO"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:SRB a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Serbia"@en , "Sŕbija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "SRB"^^euvoc:ISO_3166_1_ALPHA_3 , "RS"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:SVK a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Slovakia"@en , "Slovaška"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "SVK"^^euvoc:ISO_3166_1_ALPHA_3 , "SK"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:SVN a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Slovenia"@en , "Slovenija"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "SVN"^^euvoc:ISO_3166_1_ALPHA_3 , "SI"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:SWE a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Sweden"@en , "Švedska"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "SWE"^^euvoc:ISO_3166_1_ALPHA_3 , "SE"^^euvoc:ISO_3166_1_ALPHA_2 .
+
+country:TUR a owl:NamedIndividual , ontoaif:ONTOAIF_0000005 ;
+    rdfs:label "Türkiye"@en , "Turčja"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/country> ;
+    skos:notation "TUR"^^euvoc:ISO_3166_1_ALPHA_3 , "TR"^^euvoc:ISO_3166_1_ALPHA_2 .

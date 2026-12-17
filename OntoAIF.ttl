@@ -4,19 +4,26 @@
 @prefix schema:  <https://schema.org/> .
 
 <https://w3id.org/ontoaif/> a owl:Ontology ;
+    owl:imports <https://w3id.org/ontoaif/core/0.2.0> ,
+                <https://w3id.org/ontoaif/node/0.1.0> ,
+                <https://w3id.org/ontoaif/slaif/0.1.0> ;
     rdfs:label "OntoAIF" ;
     dcterms:title "OntoAIF: An Ontology for Describing AI Factory Services"@en ;
     rdfs:comment "An ontology for describing AI Factory resources and services."@en ;
-    dcterms:creator [ schema:name "Špela Bernardič" ] ,
+    dcterms:creator <https://orcid.org/0009-0007-3437-195X> ,
                     <https://orcid.org/0009-0004-7697-7536> ,
                     <https://orcid.org/0000-0002-9262-1079> ,
+                    <https://orcid.org/0000-0003-2363-712X> ,
                     <https://orcid.org/0000-0002-7685-9140> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:bibliographicCitation "Bernardič, Š., Mitev, M., Kocevska, T., Panov, P.: OntoAIF: An Ontology for Describing AI Factory Services. https://w3id.org/ontoaif/"@en ;
-    owl:versionInfo "draft" .
+    dcterms:bibliographicCitation "Bernardič, Š., Mitev, M., Kocevska, T., Džeroski, S., Panov, P.: OntoAIF: An Ontology for Describing AI Factory Services. https://w3id.org/ontoaif/"@en ;
+    owl:versionIRI <https://w3id.org/ontoaif/0.2.0> ;
+    owl:versionInfo "0.2.0" .
 
+<https://orcid.org/0009-0007-3437-195X> schema:name "Špela Bernardič" .
 <https://orcid.org/0009-0004-7697-7536> schema:name "Martin Mitev" .
 <https://orcid.org/0000-0002-9262-1079> schema:name "Teodora Kocevska" .
+<https://orcid.org/0000-0003-2363-712X> schema:name "Sašo Džeroski" .
 <https://orcid.org/0000-0002-7685-9140> schema:name "Panče Panov" .
 
 dcterms:title                 a owl:AnnotationProperty .

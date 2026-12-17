@@ -1,0 +1,186 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+# External submodule for EUropean Research Information Ontology (EURIO) v2.4 (2023-09-28), Publications Office of the EU; the ontology of the CORDIS knowledge graph.
+# Source: eurio-v2.4.ttl.
+# Extracted subset: only the terms that the OntoAIF modules use are declared, with their published
+# IRIs, labels and definitions (the definition of the source, given as skos:definition).
+# Only the EURIO terms that OntoAIF terms are aligned to are declared. The alignments are SKOS mapping annotations, not logical axioms. EURIO gives the kind of an organisation role in a project as a string (eurio:roleLabel: 'coordinator', 'participant', 'associatedPartner', 'thirdParty'); OntoAIF core uses role subclasses.
+
+<https://w3id.org/ontoaif/ext/eurio>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/eurio/0.1.0> ;
+    owl:versionInfo "0.1.0" ;
+    owl:imports <https://w3id.org/ontoaif/ext/skos/0.1.0> , <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ;
+    rdfs:label "OntoAIF external module: EURIO"@en ;
+    rdfs:comment "Declares the terms of EURIO that the OntoAIF modules use, and the alignments of OntoAIF terms to them."@en ;
+    dcterms:source <http://data.europa.eu/s66#> ,
+        <http://data.europa.eu/s66/v2.4#> .
+
+eurio:Project a owl:Class ;
+    rdfs:label "Project"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "A planned research work that has one or more objectives (divided or not into tasks) and is conducted by one or more organisations. In CORDIS, it represents a project funded by an EU programme."@en .
+
+eurio:Organisation a owl:Class ;
+    rdfs:label "Organisation"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "Represents a group of people, with the same purpose, organized together into a community or other social, commercial or political structure that participate in CORDIS projects."@en .
+
+eurio:Country a owl:Class ;
+    rdfs:label "Country"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "A country"@en .
+
+eurio:OrganisationRole a owl:Class ;
+    rdfs:label "Organisation Role"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "Function assumed by or ascribed to an organisation that takes part in a particular project. In CORDIs, it represents roles such as coordinator, partner, consortium member, etc."@en .
+
+eurio:hasRole a owl:ObjectProperty ;
+    rdfs:label "has role"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "Relates the person/organisation to the roles that the person/organisation takes."@en .
+
+eurio:isRoleOf a owl:ObjectProperty ;
+    rdfs:label "is role of"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "Relates the person/organisation role to the person/organisation which assumes the role."@en .
+
+eurio:isFundedBy a owl:ObjectProperty ;
+    rdfs:label "is funded by"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "Relates the project with the grant(s) that completely or partially fund the project."@en .
+
+eurio:startDate a owl:DatatypeProperty ;
+    rdfs:label "start date"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "The time an entity (e.g. project, grant, etc.) is initialized or starts to take effect."@en .
+
+eurio:endDate a owl:DatatypeProperty ;
+    rdfs:label "end date"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "The date on which an entity (e.g. project, grant, etc.) is finalized or ceases to exist."@en .
+
+eurio:hasGeographicalLocation a owl:ObjectProperty ;
+    rdfs:label "has geographical location"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "The basic containment relation between a place and one that contains it"@en .
+
+eurio:isInvolvedIn a owl:ObjectProperty ;
+    rdfs:label "is involved in"@en ;
+    rdfs:isDefinedBy <http://data.europa.eu/s66#> ;
+    skos:definition "Relates the role to the Project in which it is involved."@en .
+
+# Alignments of OntoAIF terms
+
+ontoaif:ONTOAIF_0000003 skos:closeMatch eurio:Project .   # project -> Project
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000003 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:Project ;
+    rdfs:comment "The projects of the core ABox are CORDIS projects (EURIO Project). OntoAIF core: a COB planned process."@en
+] .
+
+ontoaif:ONTOAIF_0000002 skos:closeMatch eurio:Organisation .   # organization -> Organisation
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000002 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:Organisation ;
+    rdfs:comment "Same organizations as the CORDIS participants; EURIO limits Organisation to those that take part in CORDIS projects."@en
+] .
+
+ontoaif:ONTOAIF_0000005 skos:closeMatch eurio:Country .   # country -> Country
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000005 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:Country ;
+    rdfs:comment "EURIO Country is an administrative area; OntoAIF core: a BFO site. Both use countries of the EU country authority table in practice."@en
+] .
+
+ontoaif:ONTOAIF_0000027 skos:closeMatch eurio:OrganisationRole .   # consortium member role -> Organisation Role
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000027 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:OrganisationRole ;
+    rdfs:comment "Same role pattern: a role of an organization (eurio:isRoleOf) in a project (eurio:isInvolvedIn). OntoAIF core places the role in the consortium that carries out the project. EURIO gives the kind of role as a string (eurio:roleLabel)."@en
+] .
+
+ontoaif:ONTOAIF_0000038 skos:broadMatch eurio:OrganisationRole .   # consortium associated partner role -> Organisation Role
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000038 ;
+    owl:annotatedProperty skos:broadMatch ;
+    owl:annotatedTarget eurio:OrganisationRole ;
+    rdfs:comment "Corresponds to an eurio:OrganisationRole with eurio:roleLabel 'associatedPartner' (checked in the CORDIS SPARQL endpoint 2026-11-16)."@en
+] .
+
+ontoaif:ONTOAIF_0000039 skos:broadMatch eurio:OrganisationRole .   # consortium third party role -> Organisation Role
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000039 ;
+    owl:annotatedProperty skos:broadMatch ;
+    owl:annotatedTarget eurio:OrganisationRole ;
+    rdfs:comment "Corresponds to an eurio:OrganisationRole with eurio:roleLabel 'thirdParty' (checked in the CORDIS SPARQL endpoint 2026-11-16)."@en
+] .
+
+ontoaif:ONTOAIF_0000010 skos:closeMatch eurio:hasRole .   # has role -> has role
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000010 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:hasRole ;
+    rdfs:comment "Relates an organization to the roles it takes. OntoAIF core 'has role' is a subproperty of RO has role."@en
+] .
+
+ontoaif:ONTOAIF_0000014 skos:closeMatch eurio:isRoleOf .   # role of -> is role of
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000014 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:isRoleOf ;
+    rdfs:comment "Relates a role to the organization that has it."@en
+] .
+
+ontoaif:ONTOAIF_0000034 skos:relatedMatch eurio:isFundedBy .   # is funded by -> is funded by
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000034 ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedTarget eurio:isFundedBy ;
+    rdfs:comment "EURIO: project is funded by a grant; OntoAIF core: consortium is funded by a project."@en
+] .
+
+ontoaif:ONTOAIF_0000036 skos:closeMatch eurio:startDate .   # has start date -> start date
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000036 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:startDate ;
+    rdfs:comment "Both: the date on which an entity starts (projects, roles)."@en
+] .
+
+ontoaif:ONTOAIF_0000037 skos:closeMatch eurio:endDate .   # has end date -> end date
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000037 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget eurio:endDate ;
+    rdfs:comment "Both: the date on which an entity ends."@en
+] .
+
+ontoaif:ONTOAIF_0000031 skos:relatedMatch eurio:hasGeographicalLocation .   # located in -> has geographical location
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000031 ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedTarget eurio:hasGeographicalLocation ;
+    rdfs:comment "EURIO locates the site of an organization in an administrative area (organisation hasSite site, site hasGeographicalLocation country); OntoAIF core locates the organization in the country directly."@en
+] .
+
+ontoaif:ONTOAIF_0000040 skos:relatedMatch eurio:isInvolvedIn .   # realizes -> is involved in
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000040 ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedTarget eurio:isInvolvedIn ;
+    rdfs:comment "EURIO relates an organisation role to the project it is involved in; OntoAIF core relates the project to the consortium member role it realizes (the inverse direction). Moved here 2026-12-01 from 'is role in' (dropped)."@en
+] .
