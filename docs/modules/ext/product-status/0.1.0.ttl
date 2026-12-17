@@ -1,0 +1,76 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix pstatus: <http://publications.europa.eu/resource/authority/product-status/> .
+
+# External submodule for the EU product-status authority table of the EU Publications Office.
+# Source: product-status-skos-20220715-0.rdf (release 20220715-0).
+# All values of the table are declared (except the internal OP_DATPRO), with their published IRIs; English and
+# Slovenian labels and the definitions are copied from the source. Each value keeps skos:inScheme of the table,
+# so the reasoner classifies it as 'availability status' (ontoaif:ONTOAIF_2000030, defined in AIF_node as 'in scheme'
+# this table).
+
+<https://w3id.org/ontoaif/ext/product-status>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/product-status/0.1.0> ;
+    owl:versionInfo "0.1.0" ;
+    owl:imports <https://w3id.org/ontoaif/ext/skos/0.1.0> , <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ;
+    rdfs:label "OntoAIF external module: EU product-status authority table"@en ;
+    rdfs:comment "Declares the values of the EU product-status authority table (EU Publications Office), the life-cycle status of a product or service."@en ;
+    dcterms:source <http://publications.europa.eu/resource/authority/product-status> ;
+    rdfs:comment "Source release: 20220715-0 (owl:versionInfo of the table), file product-status-skos-20220715-0.rdf, a snapshot from the EU Publications Office SPARQL endpoint https://publications.europa.eu/webapi/rdf/sparql (2026-11-27)."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
+
+skos:ConceptScheme a owl:Class .
+
+<http://publications.europa.eu/resource/authority/product-status> a owl:NamedIndividual , skos:ConceptScheme ;
+    rdfs:label "Product status"@en ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> .
+
+pstatus:DEVELOPMENT a owl:NamedIndividual ;
+    rdfs:label "in development"@en , "v razvoju"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:definition "The product is in the process of being developed. Its creation is still ongoing."@en .
+
+pstatus:MVP a owl:NamedIndividual ;
+    rdfs:label "minimum viable product"@en , "minimalni proizvod"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:definition "The product is in the process of providing a minimum set of features to be usable by early adopters who can then give feedback for future developments."@en .
+
+pstatus:PHASED_OUT a owl:NamedIndividual ;
+    rdfs:label "phased out"@en , "opuščen"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:definition "The product is in the process of being gradually stopped from an operational or maintenance perspectives."@en .
+
+pstatus:PRODUCTION a owl:NamedIndividual ;
+    rdfs:label "in production"@en , "v proizvodnji"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:definition "The product is deployed in a production environment for the use by anyone."@en .
+
+pstatus:PRODUCT_CONCEPT a owl:NamedIndividual ;
+    rdfs:label "product concept"@en , "koncept proizvoda"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:definition "It is a detailed idea or representation of the product that shows the benefits the product can provide to all possible users."@en .
+
+pstatus:PROTOTYPE a owl:NamedIndividual ;
+    rdfs:label "prototype"@en , "prototip"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:definition "The product is developed in its first version, which can be further extended in later forms before the product is ready to be deployed in production."@en .
+
+pstatus:TESTING a owl:NamedIndividual ;
+    rdfs:label "in test"@en , "v preizkušanju"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/product-status> ;
+    skos:definition "The product is in the process of testing in order to validate whether it meets its business and technical requirements."@en .

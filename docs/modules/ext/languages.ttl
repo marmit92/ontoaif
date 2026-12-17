@@ -1,0 +1,74 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix language: <http://publications.europa.eu/resource/authority/language/> .
+@prefix euvoc: <http://publications.europa.eu/ontology/euvoc#> .
+
+# External submodule for the EU language authority table of the EU Publications Office.
+# Source: languages-skos-20260923-0.rdf (release 20260923-0).
+# The entries keep their published IRIs and are not re-minted. Only the entries that the OntoAIF modules use are
+# listed (every IRI of the table in core/abox/aif-core-abox.ttl, aif-node/aif-node.ttl, aif/slaif/slaif-abox.ttl).
+# Labels (English, Slovenian) and codes (typed as in the source) are copied from the source.
+# Each language keeps skos:inScheme of the table, so that the reasoner classifies it as 'language code' (ontoaif:ONTOAIF_2000016, defined in AIF_node as 'in scheme' this table). DCAT-AP uses this table for dcterms:language.
+# Replaces the Library of Congress ISO 639-1 IRIs (decided 2026-11-20); each language gives its former IRI as skos:exactMatch.
+
+<https://w3id.org/ontoaif/ext/languages>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/languages/0.1.0> ;
+    owl:versionInfo "0.1.0" ;
+    owl:imports <https://w3id.org/ontoaif/ext/skos/0.1.0> , <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ;
+    rdfs:label "OntoAIF external module: EU language authority table"@en ;
+    rdfs:comment "Declares the entries of the EU language authority table (EU Publications Office) that the OntoAIF modules use."@en ;
+    dcterms:source <http://publications.europa.eu/resource/authority/language> ;
+    rdfs:comment "Source release: 20260923-0 (owl:versionInfo of the table), file languages-skos-20260923-0.rdf, SKOS_CORE distribution from https://data.europa.eu/data/datasets/language."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
+
+# Datatypes of the codes, as in the source (declared so that the module stays in OWL 2 DL).
+euvoc:ISO_639_3 a rdfs:Datatype .
+euvoc:ISO_639_1 a rdfs:Datatype .
+
+<http://publications.europa.eu/resource/authority/language> a owl:NamedIndividual , skos:ConceptScheme ;
+    rdfs:label "Language"@en ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/language> ;
+    skos:exactMatch <http://id.loc.gov/vocabulary/iso639-1> .
+[ a owl:Axiom ; owl:annotatedSource <http://publications.europa.eu/resource/authority/language> ; owl:annotatedProperty skos:exactMatch ;
+  owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1> ;
+  rdfs:comment "Former IRI: the Library of Congress ISO 639-1 scheme, replaced by this table on 2026-11-20."@en ] .
+
+skos:ConceptScheme a owl:Class .
+
+language:ENG a owl:NamedIndividual ;
+    rdfs:label "English"@en , "angleščina"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/language> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/language> ;
+    skos:notation "eng"^^euvoc:ISO_639_3 , "en"^^euvoc:ISO_639_1 ;
+    skos:exactMatch <http://id.loc.gov/vocabulary/iso639-1/en> .
+[ a owl:Axiom ; owl:annotatedSource language:ENG ; owl:annotatedProperty skos:exactMatch ;
+  owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/en> ;
+  rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ] .
+
+language:HRV a owl:NamedIndividual ;
+    rdfs:label "Croatian"@en , "hrvaščina"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/language> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/language> ;
+    skos:notation "hrv"^^euvoc:ISO_639_3 , "hr"^^euvoc:ISO_639_1 ;
+    skos:exactMatch <http://id.loc.gov/vocabulary/iso639-1/hr> .
+[ a owl:Axiom ; owl:annotatedSource language:HRV ; owl:annotatedProperty skos:exactMatch ;
+  owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/hr> ;
+  rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ] .
+
+language:SLV a owl:NamedIndividual ;
+    rdfs:label "Slovenian"@en , "slovenščina"@sl ;
+    rdfs:isDefinedBy <http://publications.europa.eu/resource/authority/language> ;
+    skos:inScheme <http://publications.europa.eu/resource/authority/language> ;
+    skos:notation "slv"^^euvoc:ISO_639_3 , "sl"^^euvoc:ISO_639_1 ;
+    skos:exactMatch <http://id.loc.gov/vocabulary/iso639-1/sl> .
+[ a owl:Axiom ; owl:annotatedSource language:SLV ; owl:annotatedProperty skos:exactMatch ;
+  owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/sl> ;
+  rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ] .

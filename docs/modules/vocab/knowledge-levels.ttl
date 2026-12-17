@@ -1,0 +1,47 @@
+# Own vocabulary, maintained by hand. Edit it in Protégé or a text editor; new values get IDs
+# from the block 3005000-3005999.
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3005001 a owl:NamedIndividual ;
+    rdfs:label "Beginner"@en ;
+    obo:IAO_0000115 "The knowledge level indicating that no or only basic prior knowledge of the subject is required."@en ;
+    rdfs:label "Začetno"@sl ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/knowledge-levels> ;
+    skos:inScheme ontoaif:ONTOAIF_3005000 .
+
+ontoaif:ONTOAIF_3005002 a owl:NamedIndividual ;
+    rdfs:label "Intermediate"@en ;
+    obo:IAO_0000115 "The knowledge level indicating that participants are expected to know the fundamentals of the subject and to have some practical experience with it."@en ;
+    rdfs:label "Srednje"@sl ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/knowledge-levels> ;
+    skos:inScheme ontoaif:ONTOAIF_3005000 .
+
+ontoaif:ONTOAIF_3005003 a owl:NamedIndividual ;
+    rdfs:label "Advanced"@en ;
+    obo:IAO_0000115 "The knowledge level indicating that participants are expected to have substantial prior knowledge and experience of the subject, and that specialised or in-depth topics are covered."@en ;
+    rdfs:label "Napredno"@sl ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/knowledge-levels> ;
+    skos:inScheme ontoaif:ONTOAIF_3005000 .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3005000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "knowledge levels"@en ;
+    obo:IAO_0000115 "The levels of prior knowledge of the participants for whom an education service offering is intended."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/knowledge-levels> .
+
+<https://w3id.org/ontoaif/vocab/knowledge-levels> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: knowledge levels"@en ;
+    dcterms:description "The levels of prior knowledge of the participants for whom an education service offering is intended. Values of knowledge level (ontoaif:ONTOAIF_2000023) in AIF_node. Maintained by hand."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/knowledge-levels/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

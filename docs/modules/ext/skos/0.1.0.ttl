@@ -1,0 +1,88 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+# External submodule for SKOS (Simple Knowledge Organization System), W3C Recommendation 2009-08-18.
+# Source: skos-2009-08-18.rdf.
+# Extracted subset: only the terms that the OntoAIF modules use are declared, with their published
+# IRIs, labels and definitions (the definition of the source, given as skos:definition).
+# The full SKOS schema is not imported, because parts of it are outside OWL 2 DL; the terms are declared as annotation properties. The mapping properties (exactMatch, ...) are used for the alignments in the other external submodules.
+
+<https://w3id.org/ontoaif/ext/skos>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/skos/0.1.0> ;
+    owl:versionInfo "0.1.0" ;
+    rdfs:label "OntoAIF external module: SKOS"@en ;
+    rdfs:comment "Declares the terms of SKOS that the OntoAIF modules use."@en ;
+    dcterms:source <http://www.w3.org/2004/02/skos/core> ,
+        <http://www.w3.org/TR/2009/REC-skos-reference-20090818/> .
+
+# Declared here as well (and not imported from ext-dcterms), because ext-dcterms imports this module.
+dcterms:source a owl:AnnotationProperty .
+
+skos:altLabel a owl:AnnotationProperty ;
+    rdfs:label "alternative label"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:comment "Used in the OntoAIF modules for alternative names (e.g. 'consortium affiliated entity role'); acronyms are given with the core data property 'has abbreviation'."@en ;
+    skos:definition "An alternative lexical label for a resource."@en .
+
+skos:definition a owl:AnnotationProperty ;
+    rdfs:label "definition"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:comment "Used in the OntoAIF modules for a definition published by an authority (e.g. the EuroHPC Regulation, CORDIS), quoted verbatim; its source is given by IAO:0000119 (definition source) on the annotation. Our own definition is IAO:0000115."@en ;
+    skos:definition "A statement or formal explanation of the meaning of a concept."@en .
+
+skos:notation a owl:AnnotationProperty ;
+    rdfs:label "notation"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:comment "Used in ext-countries for the code of a country in the EU country authority table."@en ;
+    skos:definition "A notation, also known as classification code, is a string of characters such as \"T58.5\" or \"303.4833\" used to uniquely identify a concept within the scope of a given concept scheme."@en .
+
+skos:exactMatch a owl:AnnotationProperty ;
+    rdfs:label "has exact match"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    skos:definition "skos:exactMatch is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications. skos:exactMatch is a transitive property, and is a sub-property of skos:closeMatch."@en .
+
+skos:closeMatch a owl:AnnotationProperty ;
+    rdfs:label "has close match"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    skos:definition "skos:closeMatch is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications. In order to avoid the possibility of \"compound errors\" when combining mappings across more than two concept schemes, skos:closeMatch is not declared to be a transitive property."@en .
+
+skos:broadMatch a owl:AnnotationProperty ;
+    rdfs:label "has broader match"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    skos:definition "skos:broadMatch is used to state a hierarchical mapping link between two conceptual resources in different concept schemes."@en .
+
+skos:narrowMatch a owl:AnnotationProperty ;
+    rdfs:label "has narrower match"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    skos:definition "skos:narrowMatch is used to state a hierarchical mapping link between two conceptual resources in different concept schemes."@en .
+
+skos:relatedMatch a owl:AnnotationProperty ;
+    rdfs:label "has related match"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    skos:definition "skos:relatedMatch is used to state an associative mapping link between two conceptual resources in different concept schemes."@en .
+
+skos:inScheme a owl:ObjectProperty ;
+    rdfs:label "is in scheme"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:comment "Declared as an object property because AIF_node uses it in class axioms (e.g. access type = in scheme value the EOSC access-type scheme)."@en ;
+    skos:definition "Relates a resource (for example a concept) to a concept scheme in which it is included."@en .
+
+skos:broader a owl:ObjectProperty ;
+    rdfs:label "has broader"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:comment "Used in the vocabularies of vocab/ for the hierarchy of their values (an application area under its AI vertical)."@en ;
+    skos:definition "Relates a concept to a concept that is more general in meaning."@en .
+
+skos:topConceptOf a owl:ObjectProperty ;
+    rdfs:label "is top concept in scheme"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core> ;
+    rdfs:comment "Used in aif-vocab-domains for the top values of the scheme (the AI verticals)."@en ;
+    skos:definition "Relates a concept to the concept scheme that it is a top level concept of."@en .

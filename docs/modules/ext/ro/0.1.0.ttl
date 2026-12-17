@@ -1,0 +1,58 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+# External submodule for the Relation Ontology (RO), release 2026-09-04 (relations not contained in IAO).
+# Source: ro-2026-09-04.owl.
+# Extracted subset: only the terms that the OntoAIF modules use are declared, with their published
+# IRIs, labels and definitions (the definition of the source, given as skos:definition).
+# Only RO relations that are not in IAO and that the OntoAIF modules use as parents are declared. Their logical axioms (parent relation, domain, range, characteristics) are copied where they refer to terms that IAO contains, so that they keep their RO meaning.
+
+<https://w3id.org/ontoaif/ext/ro>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/ro/0.1.0> ;
+    owl:versionInfo "0.1.0" ;
+    owl:imports <https://w3id.org/ontoaif/ext/skos/0.1.0> , <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ;
+    rdfs:label "OntoAIF external module: Relation Ontology (RO)"@en ;
+    rdfs:comment "Declares the terms of Relation Ontology (RO) that the OntoAIF modules use."@en ;
+    dcterms:source <http://purl.obolibrary.org/obo/ro.owl> ,
+        <http://purl.obolibrary.org/obo/ro/releases/2026-09-04/ro.owl> .
+
+# Declared here as well (and not imported from ext-iao), so that this module is in OWL 2 DL on its own.
+obo:BFO_0000003 a owl:Class .            # occurrent
+obo:BFO_0000015 a owl:Class .            # process
+obo:BFO_0000031 a owl:Class .            # generically dependent continuant
+obo:RO_0000057  a owl:ObjectProperty .   # has participant
+
+obo:RO_0002233 a owl:ObjectProperty ;
+    rdfs:label "has input"@en ;
+    rdfs:isDefinedBy <http://purl.obolibrary.org/obo/ro.owl> ;
+    rdfs:subPropertyOf obo:RO_0000057 ;
+    rdfs:domain obo:BFO_0000015 ;
+    skos:definition "p has input c iff: p is a process, c is a material entity, c is a participant in p, c is present at the start of p, and the state of c is modified during p."@en .
+
+obo:RO_0002234 a owl:ObjectProperty ;
+    rdfs:label "has output"@en ;
+    rdfs:isDefinedBy <http://purl.obolibrary.org/obo/ro.owl> ;
+    rdfs:subPropertyOf obo:RO_0000057 ;
+    skos:definition "p has output c iff c is a participant in p, c is present at the end of p, and c is not present in the same state at the beginning of p."@en .
+
+obo:BFO_0000063 a owl:ObjectProperty ;
+    rdfs:label "precedes"@en ;
+    rdfs:isDefinedBy <http://purl.obolibrary.org/obo/ro.owl> ;
+    rdfs:domain obo:BFO_0000003 ;
+    rdfs:range obo:BFO_0000003 ;
+    a owl:TransitiveProperty ;
+    skos:definition "x precedes y if and only if the time point at which x ends is before or equivalent to the time point at which y starts. Formally: x precedes y iff ω(x) <= α(y), where α is a function that maps a process to a start point, and ω is a function that maps a process to an end point."@en .
+
+obo:RO_0000059 a owl:ObjectProperty ;
+    rdfs:label "concretizes"@en ;
+    rdfs:isDefinedBy <http://purl.obolibrary.org/obo/ro.owl> ;
+    rdfs:range obo:BFO_0000031 ;
+    skos:definition "A relationship between a specifically dependent continuant or process and a generically dependent continuant, in which the generically dependent continuant depends on some independent continuant in virtue of the fact that the specifically dependent continuant or process also depends on that same independent continuant. Multiple specifically dependent continuants or processes can concretize the same generically dependent continuant."@en .

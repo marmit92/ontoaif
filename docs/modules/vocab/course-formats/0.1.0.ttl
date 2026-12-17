@@ -1,0 +1,107 @@
+# Own vocabulary, maintained by hand. Edit it in Protégé or a text editor; new values get IDs
+# from the block 3002000-3002999.
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3002001 a owl:NamedIndividual ;
+    rdfs:label "lectures"@en,
+        "predavanja"@sl ;
+    obo:IAO_0000115 "The course format in which an instructor presents subject matter to participants in a structured talk."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002002 a owl:NamedIndividual ;
+    rdfs:label "case studies"@en,
+        "študije primerov"@sl ;
+    obo:IAO_0000115 "The course format in which participants analyse real or realistic examples in order to apply and discuss the concepts being taught."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002003 a owl:NamedIndividual ;
+    rdfs:label "short presentations"@en,
+        "kratke predstavitve"@sl ;
+    obo:IAO_0000115 "The course format consisting of brief talks, by instructors or participants, that each introduce a single topic or result."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002004 a owl:NamedIndividual ;
+    rdfs:label "home assignments"@en,
+        "domače naloge"@sl ;
+    obo:IAO_0000115 "The course format in which participants complete assigned tasks independently, outside the scheduled sessions."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002005 a owl:NamedIndividual ;
+    rdfs:label "demonstrations"@en,
+        "demonstracije"@sl ;
+    obo:IAO_0000115 "The course format in which an instructor shows how a tool, method or system works while participants observe."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002006 a owl:NamedIndividual ;
+    rdfs:label "hands-on sessions"@en,
+        "praktične naloge"@sl ;
+    obo:IAO_0000115 "The course format in which participants carry out practical exercises themselves, using the tools or systems being taught, under guidance."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002007 a owl:NamedIndividual ;
+    rdfs:label "project assignment"@en,
+        "projektna naloga"@sl ;
+    obo:IAO_0000115 "The course format in which participants, individually or in groups, carry out a larger practical task that results in a defined deliverable."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002008 a owl:NamedIndividual ;
+    rdfs:label "interactive workshop"@en,
+        "interaktivna delavnica"@sl ;
+    obo:IAO_0000115 "The course format in which participants actively work on a topic together with the instructor through discussion and joint exercises."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002009 a owl:NamedIndividual ;
+    rdfs:label "remote assessment"@en,
+        "oddaljena evalvacija"@sl ;
+    obo:IAO_0000112 "an online test"@en,
+        "assessment of submitted work"@en ;
+    obo:IAO_0000115 "The course format in which participants' knowledge or work is assessed at a distance."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002010 a owl:NamedIndividual ;
+    rdfs:label "survey"@en,
+        "vprašalnik"@sl ;
+    obo:IAO_0000112 "a feedback survey"@en,
+        "a prior-knowledge questionnaire"@en ;
+    obo:IAO_0000115 "The course format in which participants answer a questionnaire about the training or its subject."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+ontoaif:ONTOAIF_3002011 a owl:NamedIndividual ;
+    rdfs:label "q&a"@en,
+        "vprašanja in odgovori"@sl ;
+    obo:IAO_0000115 "The course format in which participants ask questions and the instructors answer them, typically in a dedicated part of a session."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> ;
+    skos:inScheme ontoaif:ONTOAIF_3002000 .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3002000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "course formats"@en ;
+    obo:IAO_0000115 "The teaching methods and learning activities used in education service offerings."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-formats> .
+
+<https://w3id.org/ontoaif/vocab/course-formats> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: course formats"@en ;
+    dcterms:description "The teaching methods and learning activities used in education service offerings. Values of course format (ontoaif:ONTOAIF_2000005) in AIF_node. Maintained by hand."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/course-formats/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

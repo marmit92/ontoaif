@@ -1,0 +1,212 @@
+# Own vocabulary, maintained by hand (created 2026-11-23). Edit it in Protégé or a text editor; new values get IDs
+# from the block 3003000-3003999.
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3003001 a owl:NamedIndividual ;
+    rdfs:label "Agriculture"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003011 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/ee5c40f6-163b-4476-9572-cda238de8c28>,
+        <http://publications.europa.eu/resource/authority/data-theme/AGRI> ;
+    skos:definition "AI-driven precision farming integrates satellite data, UAVs, and sensors for crop monitoring, yield prediction, and optimized irrigation. AI-powered logistics reduce food waste, while decision-support tools improve sustainability."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003002 a owl:NamedIndividual ;
+    rdfs:label "Diagnostics"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003012 ;
+    skos:definition "AI analyzes biosignals (ECGs, EEGs) and medical imaging (MRI, CT scans) to detect early signs of diseases. Multi-modal AI integrates patient data for personalized and explainable diagnostics."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> .
+
+ontoaif:ONTOAIF_3003003 a owl:NamedIndividual ;
+    rdfs:label "AI in Digital Humanities"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003019 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/0627c833-88fb-4bbd-86b4-1eb20529fb17> ;
+    skos:definition "Large language models (LLMs) and vision-language models (VLMs) for research in linguistics, historiography, law, journalism etc. supporting semantic analysis, cultural evolution studies and research in complex social phenomena."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003005 a owl:NamedIndividual ;
+    rdfs:label "Drug Discovery"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003012 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/97a2bddc-7341-4a5d-95c3-b378ea8115b0> ;
+    skos:definition "HPC-enabled AI accelerates pharmaceutical research by predicting drug activity, toxicity, and synthesis, reducing costs and improving targeted treatments for rare diseases."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003006 a owl:NamedIndividual ;
+    rdfs:label "Education & Lifelong Learning"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003004 ;
+    skos:closeMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    skos:definition "AI will enable personalized tutoring, automated grading, and adaptive learning platforms, fostering innovation in education and professional development."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003007 a owl:NamedIndividual ;
+    rdfs:label "Energy"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003011 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/22ea0d5d-4358-4568-8c42-c728869ba3b9>,
+        <http://publications.europa.eu/resource/authority/data-theme/ENER> ;
+    skos:definition "AI optimizes renewable energy integration into smart grids. Reinforcement learning enhances energy storage, demand balancing, and grid stability, while predictive maintenance ensures efficiency."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003008 a owl:NamedIndividual ;
+    rdfs:label "Environment technologies"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003011 ;
+    skos:closeMatch <http://publications.europa.eu/resource/authority/data-theme/ENVI> ;
+    skos:definition "AI models process Earth observation data for real-time monitoring of water quality, biodiversity, land use, and natural disasters. Geospatial AI enhances disaster prediction and urban planning, while radar and multi-spectral data improve climate change tracking."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://data.europa.eu/8mn/euroscivoc/acfa84a9-7d59-42ba-8028-92bdad6272d1> .
+
+ontoaif:ONTOAIF_3003009 a owl:NamedIndividual ;
+    rdfs:label "Environmental Sciences and Ecology"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003019 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/36734fd7-bed0-4ac6-9445-a35869e83091> ;
+    skos:definition "Climate impact assessments, renewable energy integration, and ecosystem preservation with geospatial AI and physics-informed models for land use planning, disaster response, biodiversity conservation, and climate resilience."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/ENVI> .
+
+ontoaif:ONTOAIF_3003010 a owl:NamedIndividual ;
+    rdfs:label "Generative AI for Media & Creativity"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003004 ;
+    skos:definition "AI-assisted storytelling, bias detection, misinformation prevention, and journalist assistants will enhance content creation and media integrity."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://data.europa.eu/8mn/euroscivoc/0b3acff8-05e8-448e-ba5e-db6fee0e6d32> .
+
+ontoaif:ONTOAIF_3003013 a owl:NamedIndividual ;
+    rdfs:label "Interdisciplinary Research"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003019 ;
+    skos:definition "AI and HPC drive advancements in fields such as astrophysics, computational chemistry, and engineering, enabling breakthroughs in physical system modelling and innovative technologies while working with very large-scale datasets."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/TECH> .
+
+ontoaif:ONTOAIF_3003014 a owl:NamedIndividual ;
+    rdfs:label "Language Technologies"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003004 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/6de6dbeb-f200-40fc-b01c-09b01d153180> ;
+    skos:definition "AI will develop LLMs for Slovene and under-resourced languages, enabling automated document anonymisation, machine translation, and speech recognition for improved accessibility."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003015 a owl:NamedIndividual ;
+    rdfs:label "Life Sciences and Medicine"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003019 ;
+    skos:definition "AI-driven analyses to accelerate drug discovery, virtual screening, and personalized medicine with HPC-powered high-throughput simulations to optimize treatments and automated imaging analysis for advanced diagnostics."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://data.europa.eu/8mn/euroscivoc/495b214f-06c8-45b9-a5d2-64e2df5dc2e3>,
+        <http://publications.europa.eu/resource/authority/data-theme/HEAL> .
+
+ontoaif:ONTOAIF_3003016 a owl:NamedIndividual ;
+    rdfs:label "Materials Science"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003019 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/dc9a4100-9eb3-4956-8fd8-b67ea07a70ad> ;
+    skos:definition "Combining machine learning and HPC capabilities to facilitate discovery of new materials for energy storage, catalysis, and sustainable manufacturing, and foster predictive modelling and material development."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003017 a owl:NamedIndividual ;
+    rdfs:label "Personalized Medicine"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003012 ;
+    skos:closeMatch <http://data.europa.eu/8mn/euroscivoc/c513670f-f553-4a89-8bfd-d021f267d078> ;
+    skos:definition "AI-driven models use genomic and clinical data to tailor treatments, provide lifestyle recommendations, and improve chronic disease management."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003018 a owl:NamedIndividual ;
+    rdfs:label "Public Sector Transformation"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003004 ;
+    skos:closeMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:definition "AI-powered semantic analysis, chatbots, and policy insights will improve governance, citizen engagement, and public service accessibility."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003020 a owl:NamedIndividual ;
+    rdfs:label "Scientific Modeling and Automation"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003019 ;
+    skos:definition "Explainable AI systems and symbolic regression techniques automate the discovery and validation of scientific models and help uncover complex relationships, enhancing predictive accuracy."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/TECH> .
+
+ontoaif:ONTOAIF_3003021 a owl:NamedIndividual ;
+    rdfs:label "Simulation Tools"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003012 ;
+    skos:definition "AI-powered simulations optimize medical decision-making and enhance healthcare innovation."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> .
+
+ontoaif:ONTOAIF_3003022 a owl:NamedIndividual ;
+    rdfs:label "Smart Manufacturing"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:broader ontoaif:ONTOAIF_3003011 ;
+    skos:definition "AI-based anomaly detection, generative AI, and digital twins enhance production efficiency, reduce waste, and support circular economy goals through advanced tracking, recycling, and up-cycling solutions."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3003004 a owl:NamedIndividual ;
+    rdfs:label "AI for Digital Society"@en ;
+    skos:topConceptOf ontoaif:ONTOAIF_3003000 ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:definition "AI technologies will enhance language processing, media, public services, and education, ensuring inclusivity and digital transformation."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC>,
+        <http://publications.europa.eu/resource/authority/data-theme/GOVE>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> .
+
+ontoaif:ONTOAIF_3003011 a owl:NamedIndividual ;
+    rdfs:label "AI for Green Transition"@en ;
+    skos:topConceptOf ontoaif:ONTOAIF_3003000 ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:definition "AI-powered solutions will optimize agriculture, environmental monitoring, energy systems, and smart manufacturing for sustainability."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 ;
+    skos:relatedMatch <http://publications.europa.eu/resource/authority/data-theme/AGRI>,
+        <http://publications.europa.eu/resource/authority/data-theme/ENER>,
+        <http://publications.europa.eu/resource/authority/data-theme/ENVI> .
+
+ontoaif:ONTOAIF_3003012 a owl:NamedIndividual ;
+    rdfs:label "AI for Health and Biotechnology"@en ;
+    skos:topConceptOf ontoaif:ONTOAIF_3003000 ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:closeMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:definition "AI will transform diagnostics, personalized medicine, and drug discovery, enhancing efficiency and accessibility in healthcare."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003019 a owl:NamedIndividual ;
+    rdfs:label "AI for Science"@en ;
+    skos:topConceptOf ontoaif:ONTOAIF_3003000 ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> ;
+    skos:closeMatch <http://publications.europa.eu/resource/authority/data-theme/TECH> ;
+    skos:definition "AI and HPC accelerate discovery across scientific modeling, life sciences, materials, environment, digital humanities and interdisciplinary research."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3003000 .
+
+ontoaif:ONTOAIF_3003000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "application domains"@en ;
+    obo:IAO_0000115 "The application domains of the AI factories: AI verticals and their application areas, taken over from SLAIF."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/domains> .
+
+<https://w3id.org/ontoaif/vocab/domains> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: application domains"@en ;
+    dcterms:description "The application domains of the AI factories: AI verticals and, under each (skos:broader), its application areas. Taken over from the SLAIF website (texts copied 2026-10-05), with links to the EU Data Theme table and EuroSciVoc. Used for the values of vertical application domain (ontoaif:ONTOAIF_2000039) in AIF_node. Maintained by hand."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source "SLAIF website: AI verticals and their application areas (texts copied 2026-10-05)" ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/domains/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

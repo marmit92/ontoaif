@@ -1,0 +1,88 @@
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3008001 a owl:NamedIndividual ;
+    rdfs:label "1 - basic principles observed"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "Scientific research has led to observation and reports of basic principles which has evolved to applied research and development."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-1" .
+
+ontoaif:ONTOAIF_3008002 a owl:NamedIndividual ;
+    rdfs:label "2 - technology concept formulated"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "Practical applications for the observed basic physical principles is found and reported."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-2" .
+
+ontoaif:ONTOAIF_3008003 a owl:NamedIndividual ;
+    rdfs:label "3 - experimental proof of concept"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "The most critical functions of the new technology is validated by using both analytical and experimental methods."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-3" .
+
+ontoaif:ONTOAIF_3008004 a owl:NamedIndividual ;
+    rdfs:label "4 - technology validated in lab"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "The concept is tested to assure that the technical elements can be integrated together and achieve the desired performance, at a component and/or breadboard level."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-4" .
+
+ontoaif:ONTOAIF_3008005 a owl:NamedIndividual ;
+    rdfs:label "5 - technology validated in relevant environment"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "The components making up the concept is tested individually in realistic environment."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-5" .
+
+ontoaif:ONTOAIF_3008006 a owl:NamedIndividual ;
+    rdfs:label "6 - technology demonstrated in relevant environment"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "A model or prototype of the concept, not individual components, is tested in a relevant environment."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-6" .
+
+ontoaif:ONTOAIF_3008007 a owl:NamedIndividual ;
+    rdfs:label "7 - system prototype demonstration in operational environment"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "A prototype is tested in the environment in which the final product will operate, e.g. in the original NASA framework this meant to test the technology in space."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-7" .
+
+ontoaif:ONTOAIF_3008008 a owl:NamedIndividual ;
+    rdfs:label "8 - system complete and qualified"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "The technology is built to the specifications of the final product and is tested in the operational environment alongside all systems it will interact with."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-8" .
+
+ontoaif:ONTOAIF_3008009 a owl:NamedIndividual ;
+    rdfs:label "9 - actual system proven in operational environment"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> ;
+    skos:definition "At this level the all technology development has been completed and the technology is performing as intended in the real-world environment."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3008000 ;
+    skos:notation "trl-9" .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3008000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "technology readiness levels"@en ;
+    obo:IAO_0000115 "The nine technology readiness levels (TRL) of EOSC, from basic principles observed (1) to actual system proven in operational environment (9)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/trl> .
+
+<https://w3id.org/ontoaif/vocab/trl> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: technology readiness levels"@en ;
+    dcterms:description "The nine technology readiness levels (TRL) of EOSC, from basic principles observed (1) to actual system proven in operational environment (9). Generated from TRL.json of the vocabularies of the EOSC EU Node (technical note \"Registration of EOSC Service Catalogues in the EOSC EU Node's Resource Catalogue\" v7.2, 2026-10-20; github.com/EOSC-Lot-1/een-resource-catalogue-docs, commit e1f8686); EOSC publishes no IRIs for its vocabularies, so the IRIs are minted by the OntoAIF ontology, the EOSC ID is kept as skos:notation and the EOSC name and description are copied unchanged. Used for the values of technology readiness level (ontoaif:ONTOAIF_2000037) in AIF_node."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source "https://github.com/EOSC-Lot-1/een-resource-catalogue-docs/blob/e1f8686352a72973fd0b48972a2ff65ab74330e5/vocabularies/TRL.json" ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/trl/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

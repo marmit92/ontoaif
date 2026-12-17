@@ -1,0 +1,68 @@
+# Own vocabulary, maintained by hand. Edit it in Protégé or a text editor; new values get IDs
+# from the block 3006000-3006999.
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3006001 a owl:NamedIndividual ;
+    rdfs:label "Model"@en ;
+    obo:IAO_0000115 "The service type indicating that the service offering is delivered as a trained artificial intelligence or machine-learning model."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3006000 .
+
+ontoaif:ONTOAIF_3006002 a owl:NamedIndividual ;
+    rdfs:label "Pipeline"@en ;
+    obo:IAO_0000115 "The service type indicating that the service offering is delivered as a pipeline, i.e. a sequence of connected processing steps that transforms input into output."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3006000 .
+
+ontoaif:ONTOAIF_3006003 a owl:NamedIndividual ;
+    rdfs:label "Platform"@en ;
+    obo:IAO_0000115 "The service type indicating that the service offering is delivered as a platform, i.e. an integrated environment through which users access and combine several tools or services."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3006000 .
+
+ontoaif:ONTOAIF_3006004 a owl:NamedIndividual ;
+    rdfs:label "Framework"@en ;
+    obo:IAO_0000115 "The service type indicating that the service offering is delivered as a framework, i.e. a reusable software structure that users extend with their own code to build applications."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3006000 .
+
+ontoaif:ONTOAIF_3006005 a owl:NamedIndividual ;
+    rdfs:label "Library"@en ;
+    obo:IAO_0000115 "The service type indicating that the service offering is delivered as a library, i.e. a collection of reusable software functions that users call from their own code."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3006000 .
+
+ontoaif:ONTOAIF_3006006 a owl:NamedIndividual ;
+    rdfs:label "Dataset"@en ;
+    obo:IAO_0000115 "The service type indicating that the service offering is delivered as a dataset, i.e. a structured collection of data."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3006000 .
+
+ontoaif:ONTOAIF_3006007 a owl:NamedIndividual ;
+    rdfs:label "Connector"@en ;
+    obo:IAO_0000115 "The service type indicating that the service offering is delivered as a connector, i.e. a software component that links systems or data sources so that data can be exchanged between them."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3006000 .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3006000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "service types"@en ;
+    obo:IAO_0000115 "The kinds of deliverable through which a service offering is provided."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/service-types> .
+
+<https://w3id.org/ontoaif/vocab/service-types> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: service types"@en ;
+    dcterms:description "The kinds of deliverable through which a service offering is provided. Values of service type (ontoaif:ONTOAIF_2000040) in AIF_node. Maintained by hand."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/service-types/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

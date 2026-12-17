@@ -1,0 +1,59 @@
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3000001 a owl:NamedIndividual ;
+    rdfs:label "Mail-In"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/access-types> ;
+    skos:definition "Samples are sent in to for e.g. analysis and the results are returned to the user without the user actually accessing the RI."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3000000 ;
+    skos:notation "access_type-mail_in" .
+
+ontoaif:ONTOAIF_3000002 a owl:NamedIndividual ;
+    rdfs:label "Other"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/access-types> ;
+    skos:inScheme ontoaif:ONTOAIF_3000000 ;
+    skos:notation "access_type-other" .
+
+ontoaif:ONTOAIF_3000003 a owl:NamedIndividual ;
+    rdfs:label "Physical"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/access-types> ;
+    skos:definition "Resources require a physical presence of the user. The user can only access the RI if he is physically present in the specific location that the RI is offered."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3000000 ;
+    skos:notation "access_type-physical" .
+
+ontoaif:ONTOAIF_3000004 a owl:NamedIndividual ;
+    rdfs:label "Remote"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/access-types> ;
+    skos:definition "Resources are delivered remotely with the use of a physical infrastructure. The user is able to remotely work with the physical RI without the need of physical presence."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3000000 ;
+    skos:notation "access_type-remote" .
+
+ontoaif:ONTOAIF_3000005 a owl:NamedIndividual ;
+    rdfs:label "Virtual"@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/access-types> ;
+    skos:definition "The Resource is delivered through a virtual infrastructure that the use may access virtually through the web or an intranet."@en ;
+    skos:inScheme ontoaif:ONTOAIF_3000000 ;
+    skos:notation "access_type-virtual" .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3000000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "access types"@en ;
+    obo:IAO_0000115 "The ways in which a computer, consulting, data or model service offering is accessed by its consumers: physically, remotely, virtually, by mail-in or other."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/access-types> .
+
+<https://w3id.org/ontoaif/vocab/access-types> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: access types"@en ;
+    dcterms:description "The ways in which a computer, consulting, data or model service offering is accessed by its consumers: physically, remotely, virtually, by mail-in or other. Own vocabulary of the AI factories: the official EOSC EU Node Service record has no field for it. Its values were taken from ACCESS_TYPE.json of the EOSC Resource Catalogue software documentation \"v6.4.0\" (github.com/madgeek-arc/resource-catalogue-docs, commit c31b710); EOSC publishes no IRIs for its vocabularies, so the IRIs are minted by the OntoAIF ontology, the EOSC ID is kept as skos:notation and the EOSC name and description are copied unchanged. Used for the values of access type (ontoaif:ONTOAIF_2000009) in AIF_node."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source "https://github.com/madgeek-arc/resource-catalogue-docs/blob/c31b710/vocabularies/ACCESS_TYPE.json" ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/access-types/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

@@ -1,0 +1,51 @@
+# Own vocabulary, maintained by hand. Edit it in Protégé or a text editor; new values get IDs
+# from the block 3004000-3004999.
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3004001 a owl:NamedIndividual ;
+    rdfs:label "Failed"@en ;
+    obo:IAO_0000115 "The job execution status indicating that the job terminated without completing successfully."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/job-statuses> ;
+    skos:inScheme ontoaif:ONTOAIF_3004000 .
+
+ontoaif:ONTOAIF_3004002 a owl:NamedIndividual ;
+    rdfs:label "Pending"@en ;
+    obo:IAO_0000112 "a job waiting in the scheduler queue"@en ;
+    obo:IAO_0000115 "The job execution status indicating that the job has been submitted but has not yet started."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/job-statuses> ;
+    skos:inScheme ontoaif:ONTOAIF_3004000 .
+
+ontoaif:ONTOAIF_3004003 a owl:NamedIndividual ;
+    rdfs:label "Running"@en ;
+    obo:IAO_0000115 "The job execution status indicating that the job has started and is currently being executed."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/job-statuses> ;
+    skos:inScheme ontoaif:ONTOAIF_3004000 .
+
+ontoaif:ONTOAIF_3004004 a owl:NamedIndividual ;
+    rdfs:label "Succeeded"@en ;
+    obo:IAO_0000115 "The job execution status indicating that the job has completed successfully."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/job-statuses> ;
+    skos:inScheme ontoaif:ONTOAIF_3004000 .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3004000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "job execution statuses"@en ;
+    obo:IAO_0000115 "The states of a job during its execution."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/job-statuses> .
+
+<https://w3id.org/ontoaif/vocab/job-statuses> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: job execution statuses"@en ;
+    dcterms:description "The states of a job during its execution. Values of job execution status (ontoaif:ONTOAIF_2000034) in AIF_node. Maintained by hand."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/job-statuses/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

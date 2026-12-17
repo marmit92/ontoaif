@@ -1,0 +1,11 @@
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/ontoaif/slaif/tbox> a owl:Ontology ;
+    rdfs:label "SLAIF TBox"@en ;
+    rdfs:comment "SLAIF-specific classes and properties. None yet."@en ;
+    owl:imports <https://w3id.org/ontoaif/node/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/slaif/tbox/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+

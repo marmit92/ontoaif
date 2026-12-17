@@ -1,0 +1,43 @@
+# Own vocabulary, maintained by hand. Edit it in Protégé or a text editor; new values get IDs
+# from the block 3001000-3001999.
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3001002 a owl:NamedIndividual ;
+    rdfs:label "On-site"@en, "V živo"@sl ;
+    obo:IAO_0000115 "The course delivery mode in which an education service offering is delivered in person, at a physical location."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-delivery-modes> ;
+    skos:inScheme ontoaif:ONTOAIF_3001001 .
+
+ontoaif:ONTOAIF_3001003 a owl:NamedIndividual ;
+    rdfs:label "Online"@en, "Na daljavo"@sl ;
+    obo:IAO_0000115 "The course delivery mode in which an education service offering is delivered remotely, over the internet."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-delivery-modes> ;
+    skos:inScheme ontoaif:ONTOAIF_3001001 .
+
+ontoaif:ONTOAIF_3001000 a owl:NamedIndividual ;
+    rdfs:label "Hybrid"@en, "Hibridno"@sl ;
+    obo:IAO_0000115 "The course delivery mode in which an education service offering is delivered on site and online at the same time, so that some participants attend in person and others remotely."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-delivery-modes> ;
+    skos:inScheme ontoaif:ONTOAIF_3001001 .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3001001 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "course delivery modes"@en ;
+    obo:IAO_0000115 "The ways in which an education service offering is delivered to its participants: on site, online, or both at the same time (hybrid)."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/course-delivery-modes> .
+
+<https://w3id.org/ontoaif/vocab/course-delivery-modes> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: course delivery modes"@en ;
+    dcterms:description "The ways in which an education service offering is delivered to its participants. Values of course delivery mode (ontoaif:ONTOAIF_2000094) in AIF_node. Maintained by hand."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/course-delivery-modes/0.1.0> ;
+    owl:versionInfo "0.1.0" .

@@ -1,0 +1,113 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix eurio: <http://data.europa.eu/s66#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+# External submodule for The Organization Ontology (ORG), W3C Recommendation 2014-01-16.
+# Source: org-2014-01-16.ttl.
+# Extracted subset: only the terms that the OntoAIF modules use are declared, with their published
+# IRIs, labels and definitions (the definition of the source, given as skos:definition).
+# Only the ORG terms that OntoAIF terms are aligned to are declared. The alignments are SKOS mapping annotations, not logical axioms: ORG treats organizations and memberships as agents and n-ary records, OntoAIF core as BFO object aggregates and roles.
+
+<https://w3id.org/ontoaif/ext/org>
+    a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/ontoaif/ext/org/0.1.0> ;
+    owl:versionInfo "0.1.0" ;
+    owl:imports <https://w3id.org/ontoaif/ext/skos/0.1.0> , <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ;
+    rdfs:label "OntoAIF external module: W3C Organization Ontology (ORG)"@en ;
+    rdfs:comment "Declares the terms of W3C Organization Ontology (ORG) that the OntoAIF modules use, and the alignments of OntoAIF terms to them."@en ;
+    dcterms:source <http://www.w3.org/ns/org#> ,
+        <http://www.w3.org/TR/2014/REC-vocab-org-20140116/> .
+
+org:FormalOrganization a owl:Class ;
+    rdfs:label "Formal Organization"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/org#> ;
+    skos:definition "An Organization which is recognized in the world at large, in particular in legal jurisdictions, with associated rights and responsibilities. Examples include a Corporation, Charity, Government or Church. Note that this is a super class of `gr:BusinessEntity` and it is recommended to use the GoodRelations vocabulary to denote Business classifications such as DUNS or NAICS."@en .
+
+org:OrganizationalCollaboration a owl:Class ;
+    rdfs:label "Endeavour"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/org#> ;
+    skos:definition "A collaboration between two or more Organizations such as a project. It meets the criteria for being an Organization in that it has an identity and defining purpose independent of its particular members but is neither a formally recognized legal entity nor a sub-unit within some larger organization. Might typically have a shorter lifetime than the Organizations within it, but not necessarily. All members are `org:Organization`s rather than individuals and those Organizations can play particular roles within the venture. Alternative names: _Project_ _Venture_  _Endeavour_ _Consortium_ _Endeavour_"@en .
+
+org:Membership a owl:Class ;
+    rdfs:label "Membership"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/org#> ;
+    skos:definition "Indicates the nature of an Agent's membership of an organization. Represents an n-ary relation between an Agent, an Organization and a Role. It is possible to directly indicate membership, independent of the specific Role, through use of the `org:memberOf` property."@en .
+
+org:member a owl:ObjectProperty ;
+    rdfs:label "member"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/org#> ;
+    skos:definition "Indicates the Person (or other Agent including Organization) involved in the Membership relationship. Inverse of `org:hasMembership`"@en .
+
+org:hasMember a owl:ObjectProperty ;
+    rdfs:label "has member"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/org#> ;
+    skos:definition "Indicates a person who is a member of the subject Organization. Inverse of `org:memberOf`, see that property for further clarification. Provided for compatibility with `foaf:member`."@en .
+
+org:memberDuring a owl:ObjectProperty ;
+    rdfs:label "member During"@en ;
+    rdfs:isDefinedBy <http://www.w3.org/ns/org#> ;
+    skos:definition "Optional property to indicate the interval for which the membership is/was valid."@en .
+
+# Alignments of OntoAIF terms
+
+ontoaif:ONTOAIF_0000002 skos:closeMatch org:FormalOrganization .   # organization -> Formal Organization
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000002 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget org:FormalOrganization ;
+    rdfs:comment "Both are legally recognised organizations; ORG treats them as agents, OntoAIF core as BFO object aggregates."@en
+] .
+
+ontoaif:ONTOAIF_0000024 skos:closeMatch org:OrganizationalCollaboration .   # consortium -> Endeavour
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000024 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget org:OrganizationalCollaboration ;
+    rdfs:comment "ORG: a collaboration between two or more organizations such as a project, not itself a legal entity. Matches the consortium of a node's project; ORG treats it as an agent."@en
+] .
+
+ontoaif:ONTOAIF_0000027 skos:closeMatch org:Membership .   # consortium member role -> Membership
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000027 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget org:Membership ;
+    rdfs:comment "One role per organization and consortium, as one org:Membership per agent and organization. OntoAIF core: a BFO role borne by the organization; ORG: an n-ary relation record. The kind of membership (host, participant, ...) corresponds to org:role."@en
+] .
+
+ontoaif:ONTOAIF_0000014 skos:closeMatch org:member .   # role of -> member
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000014 ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget org:member ;
+    rdfs:comment "Links the membership (role) to the organization that is the member."@en
+] .
+
+ontoaif:ONTOAIF_0000007 skos:narrowMatch org:hasMember .   # has member -> has member
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000007 ;
+    owl:annotatedProperty skos:narrowMatch ;
+    owl:annotatedTarget org:hasMember ;
+    rdfs:comment "org:hasMember relates an organization to a member; 'has member' relates any collection to a member."@en
+] .
+
+ontoaif:ONTOAIF_0000036 skos:relatedMatch org:memberDuring .   # has start date -> member During
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000036 ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedTarget org:memberDuring ;
+    rdfs:comment "ORG gives the period of a membership as a time interval (memberDuring); OntoAIF core gives its start and end date."@en
+] .
+
+ontoaif:ONTOAIF_0000037 skos:relatedMatch org:memberDuring .   # has end date -> member During
+[ a owl:Axiom ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000037 ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedTarget org:memberDuring ;
+    rdfs:comment "See 'has start date'."@en
+] .

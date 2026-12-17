@@ -1,0 +1,71 @@
+# Own vocabulary, maintained by hand. Edit it in Protégé or a text editor; new values get IDs
+# from the block 3007000-3007999.
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ontoaif:ONTOAIF_3007001 a owl:NamedIndividual ;
+    rdfs:label "General public"@en ;
+    obo:IAO_0000115 "The target user group consisting of members of the public who use a service offering as private individuals rather than in a professional capacity."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> ;
+    skos:inScheme ontoaif:ONTOAIF_3007000 .
+
+ontoaif:ONTOAIF_3007002 a owl:NamedIndividual ;
+    rdfs:label "Industry"@en ;
+    obo:IAO_0000115 "The target user group consisting of companies and other commercial organizations of any size."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> ;
+    skos:inScheme ontoaif:ONTOAIF_3007000 .
+
+ontoaif:ONTOAIF_3007003 a owl:NamedIndividual ;
+    rdfs:label "Public administration"@en ;
+    obo:IAO_0000112 "government agencies"@en,
+        "local authorities"@en,
+        "ministries"@en ;
+    obo:IAO_0000115 "The target user group consisting of public-sector bodies and their staff."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> ;
+    skos:inScheme ontoaif:ONTOAIF_3007000 .
+
+ontoaif:ONTOAIF_3007004 a owl:NamedIndividual ;
+    rdfs:label "Researchers"@en ;
+    obo:IAO_0000115 "The target user group consisting of persons who conduct scientific research, i.e. organized and systematic investigation using scientific methods."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> ;
+    skos:inScheme ontoaif:ONTOAIF_3007000 .
+
+ontoaif:ONTOAIF_3007005 a owl:NamedIndividual ;
+    rdfs:label "Students"@en ;
+    obo:IAO_0000115 "The target user group consisting of persons who are studying at a university or another institution of higher education."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> ;
+    skos:inScheme ontoaif:ONTOAIF_3007000 .
+
+ontoaif:ONTOAIF_3007006 a owl:NamedIndividual ;
+    rdfs:label "SMEs"@en ;
+    obo:IAO_0000115 "The target user group consisting of micro, small and medium-sized enterprises, i.e. enterprises that employ fewer than 250 persons and meet the EU turnover or balance-sheet thresholds."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> ;
+    skos:inScheme ontoaif:ONTOAIF_3007000 .
+
+ontoaif:ONTOAIF_3007007 a owl:NamedIndividual ;
+    rdfs:label "HPC administration"@en ;
+    obo:IAO_0000115 "The target user group consisting of staff who operate, maintain and administer high-performance computing systems."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> ;
+    skos:inScheme ontoaif:ONTOAIF_3007000 .
+
+skos:ConceptScheme a owl:Class .
+
+ontoaif:ONTOAIF_3007000 a owl:NamedIndividual,
+        skos:ConceptScheme ;
+    rdfs:label "target users"@en ;
+    obo:IAO_0000115 "The groups of users for whom a service offering is intended."@en ;
+    rdfs:isDefinedBy <https://w3id.org/ontoaif/vocab/target-users> .
+
+<https://w3id.org/ontoaif/vocab/target-users> a owl:Ontology ;
+    rdfs:label "OntoAIF vocabulary: target users"@en ;
+    dcterms:description "The groups of users for whom a service offering is intended. Values of target user (ontoaif:ONTOAIF_2000036) in AIF_node. Maintained by hand."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:imports <https://w3id.org/ontoaif/ext/dcterms/0.1.0>,
+        <https://w3id.org/ontoaif/ext/iao/0.1.0> ;
+    owl:versionIRI <https://w3id.org/ontoaif/vocab/target-users/0.1.0> ;
+    owl:versionInfo "0.1.0" .
+
