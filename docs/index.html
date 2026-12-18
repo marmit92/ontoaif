@@ -14,10 +14,11 @@
 	<dark-mode-toggle class="slider"></dark-mode-toggle>
 </div>
  <title>OntoAIF: An Ontology for Describing AI Factory Services</title>
+<link rel="icon" type="image/png" href="resources/favicon.png">
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/ontoaif/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/ontoaif/","name":"OntoAIF: An Ontology for Describing AI Factory Services", "headline":"Document describing the ontology https://w3id.org/ontoaif/", "datePublished":"Thu Dec 17 22:32:38 CET 2026", "version":"0.2.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Panče Panov","url":"https://orcid.org/0000-0002-7685-9140"},{"@type":"Person","name":"Teodora Kocevska","url":"https://orcid.org/0000-0002-9262-1079"},{"@type":"Person","name":"Sašo Džeroski","url":"https://orcid.org/0000-0003-2363-712X"},{"@type":"Person","name":"Martin Mitev","url":"https://orcid.org/0009-0004-7697-7536"},{"@type":"Person","name":"Špela Bernardič","url":"https://orcid.org/0009-0007-3437-195X"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/ontoaif/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/ontoaif/","name":"OntoAIF: An Ontology for Describing AI Factory Services", "headline":"Document describing the ontology https://w3id.org/ontoaif/", "datePublished":"Fri Dec 18 14:57:03 CET 2026", "version":"0.2.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Panče Panov","url":"https://orcid.org/0000-0002-7685-9140"},{"@type":"Person","name":"Teodora Kocevska","url":"https://orcid.org/0000-0002-9262-1079"},{"@type":"Person","name":"Sašo Džeroski","url":"https://orcid.org/0000-0003-2363-712X"},{"@type":"Person","name":"Martin Mitev","url":"https://orcid.org/0009-0004-7697-7536"},{"@type":"Person","name":"Špela Bernardič","url":"https://orcid.org/0009-0007-3437-195X"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="https://cdn.jsdelivr.net/npm/marked@18.0.1/lib/marked.umd.min.js"></script> 
@@ -878,7 +879,139 @@ This ontology has the following classes and properties.</span>
 <!--DESCRIPTION SECTION-->
     <div id="description"><h2 id="desc" class="list">OntoAIF: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 
-<span class="markdown">An ontology for describing AI Factory resources and services.</span></div>
+<span class="markdown">OntoAIF is a modular OWL 2 DL ontology for describing the European network of **AI Factories** and **AI Factory Antennas**, established under the EuroHPC Joint Undertaking, and the **services** they offer: access to AI-optimised computing infrastructure, data and model services, consulting and training. It is grounded in BFO, IAO and RO, uses SKOS concept schemes for controlled values, and annotates its terms with the corresponding fields of the EOSC EU Node Service record. It is the semantic foundation of the [SLAIF Semantic Catalogue](https://www.slaif.si/services) of the Slovenian AI Factory.
+
+### Why OntoAIF?
+
+The AI Factories present their services in very different ways: as separate catalogue entries, as predefined packages, or as tailored packages agreed with each applicant. This makes it hard to discover and compare offerings across the network and to integrate them into a common catalogue. OntoAIF provides:
+
+- **A distinction between service, service offering and service execution** — the same service can be offered by different providers, under different conditions or in different versions, and each offering can be executed many times.
+- **A model of the AI Factory network** — AI Factories and Antennas, their consortia, member organisations and consortium roles, supercomputers, data centres and service catalogues.
+- **Shared controlled vocabularies** — nine SKOS concept schemes (71 concepts) for target users, access types, service types, application domains, technology readiness levels and course attributes.
+- **A modular architecture** — each AI Factory or Antenna describes its own portfolio in its own module, while reusing the shared network and service modules.
+- **Interoperability** — 47 terms are annotated with the matching field of the EOSC EU Node Service record, and correspondences with ORG, EURIO and DCMI Terms are stated with SKOS mapping properties.
+
+### Ontology at a glance
+
+| | Network | Service | SLAIF | Vocabularies |
+|---|---:|---:|---:|---:|
+| Classes | 21 | 42 | 0 | – |
+| Object properties | 16 | 24 | 0 | – |
+| Data properties | 4 | 28 | 0 | – |
+| Annotation properties | 0 | 2 | 0 | – |
+| Individuals | 682 | – | 576 | 71 |
+
+The ontology with all imports is in the OWL 2 DL profile, has the DL expressivity SROIQ(D), and is consistent with no unsatisfiable classes (HermiT). The network ABox describes 19 AI Factories, 13 Antennas, 31 consortia and 232 organisations; the SLAIF module describes 177 service offerings (81 non-educational and 96 educational).
+
+### Modules
+
+| Module | IRI | Version | Content |
+|---|---|---|---|
+| Network module (AIF core) | `https://w3id.org/ontoaif/core` | 0.2.0 | AI Factories, Antennas, consortia, roles and computing infrastructure |
+| Network ABox | `https://w3id.org/ontoaif/core-abox` | 0.2.0 | The AI Factories and Antennas of the EuroHPC network |
+| Service module (AIF node) | `https://w3id.org/ontoaif/node` | 0.1.0 | Services, offerings, execution, licences and policies |
+| SLAIF module | `https://w3id.org/ontoaif/slaif` | 0.1.0 | Service offerings of the Slovenian AI Factory |
+| Controlled vocabularies | `https://w3id.org/ontoaif/vocab/{name}` | 0.1.0 | Nine SKOS concept schemes |
+| External modules | `https://w3id.org/ontoaif/ext/{name}` | 0.1.0–0.2.0 | Terms reused from BFO/IAO, RO, SKOS, DCMI Terms, ORG, EURIO, the EU authority tables and SPDX |
+
+The service module imports the network module. Each factory module, such as SLAIF, imports the service module and the network ABox, and links its offerings to the organisations described in the network ABox. Each module has its own version IRI of the form `{module IRI}/{version}`.
+
+### Design and foundations
+
+- **Upper-level alignment.** Services are *plan specifications*, offerings and catalogues are *information content entities*, executions are *planned processes*, consortium roles are *roles*, and organisations and consortia are *object aggregates*. BFO and RO relations are specialised through subproperty axioms where appropriate.
+- **Class restrictions instead of global domains and ranges.** Properties are constrained where they are used, so that they can be reused in other contexts.
+- **Controlled values as defined classes.** For each SKOS concept scheme, an OWL class is defined as the set of concepts in that scheme, so a reasoner classifies the values automatically.
+- **Mappings without new axioms.** Correspondences with external vocabularies are expressed with SKOS mapping properties, so they add no subsumption or equivalence axioms.
+- **Identifiers.** All identifiers are opaque (`ONTOAIF_nnnnnnn`), so they stay stable when labels or module assignments change. Every class and property has an English label and a definition (`IAO:0000115`).
+
+### Structure of the ontology
+
+Classes of the network and service modules under their BFO and IAO parents:
+
+```
+information content entity (IAO)
+├── service offering
+│   └── computer, consulting, data, education and model service offering
+├── service catalogue
+├── service specification, resource specification, version specification
+└── controlled values: access type, availability status, course delivery mode, course format,
+    job execution status, knowledge level, language code, service type, target user,
+    technology readiness level, vertical application domain
+textual entity (IAO)
+└── educational and non-educational service offering specification
+plan specification (IAO)
+├── service
+│   └── computer, consulting, data, education and model service
+├── service part
+└── program resource: runtime environment resource, software artifact resource
+directive information entity (IAO)
+└── licence, policy
+document (IAO)
+└── agreement: antenna agreement, consortium agreement
+planned process (COB)
+└── service execution process, job, project
+material entity (BFO)
+├── AI factory network node
+│   ├── AI factory
+│   └── AI factory antenna
+└── support facility
+object (BFO)
+└── AI factory optimised supercomputer, data center, person
+object aggregate (BFO)
+└── AI factory network, consortium, organization, department
+role (BFO)
+└── consortium member role
+    ├── consortium host role
+    └── consortium participant role
+        └── consortium associated partner role, consortium third party role
+independent continuant (BFO)
+└── infrastructure resource: computer, network and storage resource
+generically dependent continuant (BFO)
+└── data resource
+site (BFO)
+└── country
+```
+
+### How a service offering is modelled
+
+Every service offering is an information content entity about a service, provided by a network node and listed in a catalogue (abridged, Manchester syntax):
+
+```
+Class: 'service offering'
+    SubClassOf: 'information content entity',
+                'is about' some service,
+                'is provided by' some 'AI factory network node',
+                'is listed in' some 'service catalogue',
+                'has version' some 'version specification',
+                'has status' some 'availability status',
+                'has target user' some 'target user',
+                'has licence' some licence, …
+```
+
+The network nodes are distinguished by the supercomputers they operate, so a reasoner classifies them:
+
+```
+Class: 'AI factory'
+    EquivalentTo: 'AI factory network node' and (operates exactly 1 'AI factory optimised supercomputer')
+
+Class: 'AI factory antenna'
+    EquivalentTo: 'AI factory network node' and not (operates some 'AI factory optimised supercomputer')
+```
+
+### Known limitations
+
+- Charges and payment terms are not yet modelled.
+- Offerings are not yet linked directly to the computing system used to deliver them.
+- SLAIF is the only factory module so far; reuse by other AI Factories has not yet been evaluated.
+- Terms have English labels and definitions only.
+
+### About this page
+
+This page documents the classes and properties of the network and service modules and the values of the controlled vocabularies. The serialisations available for download (Turtle, RDF/XML, JSON-LD, N-Triples) contain the complete ontology, including the network ABox and the SLAIF data. Source files, example queries, issues and releases are on [GitHub](https://github.com/marmit92/ontoaif). Please cite OntoAIF as [doi:10.5281/zenodo.25024830](https://doi.org/10.5281/zenodo.25024830).
+
+### Contact
+
+Špela Bernardič (spela.bernardic@ijs.si), Martin Mitev (martin.mitev@ijs.si), Teodora Kocevska (teodora.kocevska@ijs.si), Sašo Džeroski (saso.dzeroski@ijs.si) and Panče Panov (pance.panov@ijs.si), Jožef Stefan Institute, Ljubljana, Slovenia. Questions and proposals for new terms can also be submitted as [GitHub issues](https://github.com/marmit92/ontoaif/issues).</span></div>
    
 
 <!--CROSSREF SECTION-->

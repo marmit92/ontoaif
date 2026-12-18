@@ -1,7 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this ontology, please cite it as below."
 title: "OntoAIF: An Ontology for Describing AI Factory Services"
-abstract: "An ontology for describing AI Factory resources and services."
+abstract: |-
+  OntoAIF is a modular OWL 2 DL ontology for describing the European network of AI Factories and AI Factory Antennas, established under the EuroHPC Joint Undertaking, and the services they offer: access to AI-optimised computing infrastructure, data and model services, consulting and training.
+
+  The network module represents AI Factories and Antennas, their consortia, member organisations and consortium roles, and their computing infrastructure. The service module distinguishes services, service offerings and service execution processes. Factory-specific modules allow each AI Factory to describe its own service portfolio while reusing the shared terminology. OntoAIF builds on BFO, IAO and RO, uses nine SKOS concept schemes for controlled values, and annotates 47 terms with the corresponding fields of the EOSC EU Node Service record.
+
+  Version 0.2.0 contains the network and service modules (63 classes, 40 object properties, 32 data properties), a knowledge graph of 19 AI Factories, 13 Antennas, 31 consortia and 232 organisations, and the knowledge graph of the Slovenian AI Factory (SLAIF) with 177 service offerings, which underpins the SLAIF Semantic Catalogue (https://www.slaif.si/services).
 authors:
   - given-names: "Špela"
     family-names: "Bernardič"
@@ -31,3 +36,8 @@ keywords:
   - OWL
   - AI Factory
   - EuroHPC
+  - knowledge graph
+  - service catalogue
+  - EOSC
+  - SKOS
+  - BFO
