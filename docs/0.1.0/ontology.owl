@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:schema="https://schema.org/"
+>
+  <rdf:Description rdf:about="https://w3id.org/ontoaif/">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcterms:bibliographicCitation xml:lang="en">Bernardič, Š., Mitev, M., Kocevska, T., Džeroski, S., Panov, P.: OntoAIF: An Ontology for Describing AI Factory Services. https://w3id.org/ontoaif/</dcterms:bibliographicCitation>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-7685-9140"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-9262-1079"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0009-0004-7697-7536"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0009-0007-3437-195X"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0003-2363-712X"/>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title xml:lang="en">OntoAIF: An Ontology for Describing AI Factory Services</dcterms:title>
+    <rdfs:comment xml:lang="en">An ontology for describing AI Factory resources and services.</rdfs:comment>
+    <rdfs:label>OntoAIF</rdfs:label>
+    <owl:versionInfo>draft</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://orcid.org/0009-0004-7697-7536">
+    <schema:name>Martin Mitev</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/bibliographicCitation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://orcid.org/0000-0002-7685-9140">
+    <schema:name>Panče Panov</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://orcid.org/0000-0002-9262-1079">
+    <schema:name>Teodora Kocevska</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://orcid.org/0009-0007-3437-195X">
+    <schema:name>Špela Bernardič</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://orcid.org/0000-0003-2363-712X">
+    <schema:name>Sašo Džeroski</schema:name>
+  </rdf:Description>
+</rdf:RDF>

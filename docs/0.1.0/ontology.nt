@@ -1,0 +1,22 @@
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://w3id.org/ontoaif/> <http://www.w3.org/2002/07/owl#versionInfo> "draft" .
+<https://orcid.org/0009-0004-7697-7536> <https://schema.org/name> "Martin Mitev" .
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/title> "OntoAIF: An Ontology for Describing AI Factory Services"@en .
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-7697-7536> .
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-9262-1079> .
+<https://schema.org/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/ontoaif/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0003-2363-712X> .
+<http://purl.org/dc/terms/bibliographicCitation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/bibliographicCitation> "Bernardič, Š., Mitev, M., Kocevska, T., Džeroski, S., Panov, P.: OntoAIF: An Ontology for Describing AI Factory Services. https://w3id.org/ontoaif/"@en .
+<https://w3id.org/ontoaif/> <http://www.w3.org/2000/01/rdf-schema#comment> "An ontology for describing AI Factory resources and services."@en .
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://orcid.org/0000-0002-7685-9140> <https://schema.org/name> "Panče Panov" .
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0007-3437-195X> .
+<https://w3id.org/ontoaif/> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0002-7685-9140> .
+<https://orcid.org/0000-0002-9262-1079> <https://schema.org/name> "Teodora Kocevska" .
+<https://orcid.org/0009-0007-3437-195X> <https://schema.org/name> "Špela Bernardič" .
+<https://orcid.org/0000-0003-2363-712X> <https://schema.org/name> "Sašo Džeroski" .
+<https://w3id.org/ontoaif/> <http://www.w3.org/2000/01/rdf-schema#label> "OntoAIF" .
