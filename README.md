@@ -21,7 +21,8 @@ of the Slovenian AI Factory, whose 177 service offerings are included as the fir
 | Ontology IRI | <https://w3id.org/ontoaif/> |
 | Documentation | <https://marmit92.github.io/ontoaif/> |
 | DOI (all versions) | [10.5281/zenodo.25024830](https://doi.org/10.5281/zenodo.25024830) |
-| Current version | 0.2.0 |
+| FAIRsharing record | <https://fairsharing.org/9545> |
+| Current version | 0.3.0 |
 | Application | [SLAIF Semantic Catalogue](https://www.slaif.si/services) |
 | Contact | Špela Bernardič (spela.bernardic@ijs.si), Martin Mitev (martin.mitev@ijs.si), Teodora Kocevska (teodora.kocevska@ijs.si), Sašo Džeroski (saso.dzeroski@ijs.si), Panče Panov (pance.panov@ijs.si) |
 
@@ -81,7 +82,7 @@ OntoAIF addresses this by providing:
 
 | Path | Description |
 |------|-------------|
-| [`OntoAIF.ttl`](OntoAIF.ttl) | The ontology `https://w3id.org/ontoaif/` (version 0.2.0). Imports the network, service and SLAIF modules. |
+| [`OntoAIF.ttl`](OntoAIF.ttl) | The ontology `https://w3id.org/ontoaif/` (version 0.3.0). Imports the network, service and SLAIF modules. |
 | [`core/aif-core.ttl`](core/aif-core.ttl) | Network module (AIF core): AI Factories, Antennas, consortia, roles and infrastructure. |
 | [`core/abox/aif-core-abox.ttl`](core/abox/aif-core-abox.ttl) | Network ABox: the AI Factories and Antennas of the EuroHPC network. |
 | [`aif-node/aif-node.ttl`](aif-node/aif-node.ttl) | Service module (AIF node): services, offerings, execution, licences and policies. |
@@ -150,17 +151,17 @@ curl -L -H "Accept: application/n-triples" https://w3id.org/ontoaif/
 | Object properties | 16 | 24 | 0 | – |
 | Data properties | 4 | 28 | 0 | – |
 | Annotation properties | 0 | 2 | 0 | – |
-| Individuals | 682 | – | 576 | 71 |
+| Individuals | 682 | – | 566 | 71 |
 | Object property assertions | 1,221 | – | 2,170 | – |
-| Data property assertions | 716 | – | 2,126 | – |
+| Data property assertions | 716 | – | 2,116 | – |
 
 | Whole ontology (`OntoAIF.ttl` with all imports) | |
 |---|---|
 | OWL 2 profile | OWL 2 DL (OWL API profile checker) |
 | DL expressivity | SROIQ(D) |
 | Logical consistency | consistent, no unsatisfiable classes (HermiT) |
-| Axioms | 18,897, of which 8,714 logical axioms |
-| Triples (merged file) | 20,107 |
+| Axioms | 18,879, of which 8,684 logical axioms |
+| Triples (merged file) | 20,089 |
 
 *The first table counts the terms and individuals defined in each module. The second table includes
 all imported modules. Counts computed from the files in this repository.*
@@ -233,18 +234,18 @@ Arrows point from an imported module to the module that imports it.
 
 | Module | Ontology IRI | Version | File |
 |---|---|---|---|
-| OntoAIF | `https://w3id.org/ontoaif/` | 0.2.0 | [`OntoAIF.ttl`](OntoAIF.ttl) |
-| Network module (AIF core) | `https://w3id.org/ontoaif/core` | 0.2.0 | [`core/aif-core.ttl`](core/aif-core.ttl) |
-| Network ABox | `https://w3id.org/ontoaif/core-abox` | 0.2.0 | [`core/abox/aif-core-abox.ttl`](core/abox/aif-core-abox.ttl) |
-| Service module (AIF node) | `https://w3id.org/ontoaif/node` | 0.1.0 | [`aif-node/aif-node.ttl`](aif-node/aif-node.ttl) |
-| SLAIF module | `https://w3id.org/ontoaif/slaif` | 0.1.0 | [`aif/slaif/slaif.ttl`](aif/slaif/slaif.ttl) |
-| SLAIF TBox | `https://w3id.org/ontoaif/slaif/tbox` | 0.1.0 | [`aif/slaif/slaif-tbox.ttl`](aif/slaif/slaif-tbox.ttl) |
-| SLAIF ABox | `https://w3id.org/ontoaif/slaif/abox` | 0.1.0 | [`aif/slaif/slaif-abox.ttl`](aif/slaif/slaif-abox.ttl) |
+| OntoAIF | `https://w3id.org/ontoaif/` | 0.3.0 | [`OntoAIF.ttl`](OntoAIF.ttl) |
+| Network module (AIF core) | `https://w3id.org/ontoaif/core` | 0.2.1 | [`core/aif-core.ttl`](core/aif-core.ttl) |
+| Network ABox | `https://w3id.org/ontoaif/core-abox` | 0.2.1 | [`core/abox/aif-core-abox.ttl`](core/abox/aif-core-abox.ttl) |
+| Service module (AIF node) | `https://w3id.org/ontoaif/node` | 0.1.1 | [`aif-node/aif-node.ttl`](aif-node/aif-node.ttl) |
+| SLAIF module | `https://w3id.org/ontoaif/slaif` | 0.2.0 | [`aif/slaif/slaif.ttl`](aif/slaif/slaif.ttl) |
+| SLAIF TBox | `https://w3id.org/ontoaif/slaif/tbox` | 0.1.1 | [`aif/slaif/slaif-tbox.ttl`](aif/slaif/slaif-tbox.ttl) |
+| SLAIF ABox | `https://w3id.org/ontoaif/slaif/abox` | 0.2.0 | [`aif/slaif/slaif-abox.ttl`](aif/slaif/slaif-abox.ttl) |
 | Controlled vocabularies | `https://w3id.org/ontoaif/vocab/{name}` | 0.1.0 | [`vocab/`](vocab/) |
 | External modules | `https://w3id.org/ontoaif/ext/{name}` | 0.1.0–0.2.0 | [`external/`](external/) |
 
 Each module has its own version IRI of the form `{module IRI}/{version}`, for example
-`https://w3id.org/ontoaif/core/0.2.0`.
+`https://w3id.org/ontoaif/core/0.2.1`.
 
 ---
 
@@ -396,8 +397,7 @@ Class: 'education service offering'
                 'has knowledge level' only 'knowledge level'
 ```
 
-The network nodes are distinguished by the supercomputers they operate, so a reasoner classifies
-them:
+The network nodes are distinguished by the supercomputers they operate:
 
 ```
 Class: 'AI factory'
@@ -430,10 +430,10 @@ Class: 'service execution process'
    values to OntoAIF identifiers and updates the RDF description of the offering in an Apache Jena
    Fuseki triple store using SPARQL Update. The catalogue offers free-text search, faceted
    navigation and a JSON-LD export that keeps the ontology identifiers.
-2. **Combining offerings with the network.** The ten SLAIF partner organisations are linked with
-   `owl:sameAs` to the same organisations in the network ABox. Starting from an offering, one can
-   find its provider and the provider's role in the SLAIF consortium; starting from an
-   organisation, all offerings it is responsible for.
+2. **Combining offerings with the network.** The SLAIF module refers to its ten partner
+   organisations by their identifiers in the network ABox. Starting from an offering, one can find
+   its provider and the provider's role in the SLAIF consortium; starting from an organisation, all
+   offerings it is responsible for.
 3. **Export to the EOSC EU Node.** The *maps to EOSC term* annotations are the basis for exporting
    service descriptions to the EOSC EU Node and for finding fields that the catalogue does not yet
    collect.
@@ -498,16 +498,14 @@ SLAIF service offerings, their providers and the providers' consortium roles:
 
 ```sparql
 PREFIX ontoaif: <https://w3id.org/ontoaif/>
-PREFIX owl:     <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
 
 SELECT ?title ?providerLabel ?roleTypeLabel WHERE {
   ?offering ontoaif:ONTOAIF_0000013 ?provider ;          # is provided by
             ontoaif:ONTOAIF_2000088 ?title .             # has service title
   ?provider a ontoaif:ONTOAIF_0000002 ;                  # organization
-            rdfs:label ?providerLabel .
-  ?provider (owl:sameAs|^owl:sameAs)? ?networkOrg .      # same organisation in the network ABox
-  ?networkOrg ontoaif:ONTOAIF_0000010 ?role .            # has role
+            rdfs:label ?providerLabel ;
+            ontoaif:ONTOAIF_0000010 ?role .              # has role
   ?role a ?roleType .
   ?roleType rdfs:subClassOf* ontoaif:ONTOAIF_0000027 ;   # consortium member role
             rdfs:label ?roleTypeLabel .
@@ -572,6 +570,8 @@ OntoAIF follows [semantic versioning](https://semver.org/):
 
 Each module carries its own version IRI and version number. Deprecated terms keep their identifiers
 and are marked with `owl:deprecated` and, where applicable, *term replaced by* (`IAO:0100001`).
+Version 0.3.0 deprecates the ten SLAIF identifiers of partner organisations that the network ABox
+already describes.
 Every release is archived on [Zenodo](https://doi.org/10.5281/zenodo.25024830) with a DOI of its
 own; the concept DOI always resolves to the latest version.
 

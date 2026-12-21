@@ -1,0 +1,642 @@
+@prefix : <https://w3id.org/ontoaif/> .
+@prefix ontoaif: <https://w3id.org/ontoaif/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@base <https://w3id.org/ontoaif/> .
+
+<https://w3id.org/ontoaif/core> rdf:type owl:Ontology ;
+                                 owl:versionIRI <https://w3id.org/ontoaif/core/0.2.1> ;
+                                 owl:imports <https://w3id.org/ontoaif/ext/iao/0.1.0> ,
+                             <https://w3id.org/ontoaif/ext/skos/0.1.0> ,
+                             <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ,
+                             <https://w3id.org/ontoaif/ext/org/0.1.0> ,
+                             <https://w3id.org/ontoaif/ext/eurio/0.1.0> ;
+                                 dcterms:description "The general, AI-Factory-independent description of EuroHPC AI Factories and AI Factory Antennas, their consortia, agreements and infrastructure, and how each is integrated into the AI Factory network. Part of the modular SLAIF ontology."@en ;
+                                 dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                                 dcterms:title "OntoAIF core: AI Factory network ontology"@en ;
+                                 rdfs:label "OntoAIF core ontology"@en ;
+                                 owl:versionInfo "0.2.1" .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000006
+ontoaif:ONTOAIF_0000006 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:BFO_0000050 ;
+                owl:inverseOf ontoaif:ONTOAIF_0000008 ;
+                rdf:type owl:TransitiveProperty ;
+                obo:IAO_0000112 "an AI factory is part of an AI factory network"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a part to the whole of which it is a part, and that is the inverse of 'has part'."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "part of"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000007
+ontoaif:ONTOAIF_0000007 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0002351 ;
+                rdf:type owl:IrreflexiveProperty ;
+                obo:IAO_0000112 "a consortium has member an organization"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a collection to an item that is a member of that collection."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has member"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000008
+ontoaif:ONTOAIF_0000008 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:BFO_0000051 ;
+                rdf:type owl:TransitiveProperty ;
+                obo:IAO_0000112 "an AI factory network has part an AI factory"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a whole to one of its parts, and that is the inverse of 'part of'."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has part"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000009
+ontoaif:ONTOAIF_0000009 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000112 "an antenna agreement has party an AI factory"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an agreement to an entity that is a party to that agreement."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has party"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000010
+ontoaif:ONTOAIF_0000010 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0000087 ;
+                owl:inverseOf ontoaif:ONTOAIF_0000014 ;
+                obo:IAO_0000112 "an organization has role a consortium host role"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an independent continuant, such as an organization, to a role that it bears, and that is the inverse of 'role of'."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has role"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000011
+ontoaif:ONTOAIF_0000011 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:IAO_0000136 ;
+                obo:IAO_0000112 "the SLAIF service catalogue is about the SLAIF AI factory"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an information content entity to the entity that it describes."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "is about"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000012
+ontoaif:ONTOAIF_0000012 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000112 "a GPU compute service offering is listed in the SLAIF service catalogue"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering to a service catalogue in which the offering is listed."@en ;
+                obo:IAO_0000116 "An offering may be listed in more than one catalogue, e.g. an AI factory offering also listed in the catalogue of a linked antenna."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "is listed in"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000013
+ontoaif:ONTOAIF_0000013 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000112 "a training service offering is provided by an AI factory antenna"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a service offering or a service catalogue to the entity, such as an AI factory network node or an organization, that makes it available."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "is provided by"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000014
+ontoaif:ONTOAIF_0000014 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0000081 ;
+                obo:IAO_0000112 "a consortium member role is role of an organization"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a role to the independent continuant, such as an organization, that bears it, and that is the inverse of 'has role'."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "role of"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000030
+ontoaif:ONTOAIF_0000030 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000112 "the SLAIF AI factory has consortium the SLAIF consortium"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an AI factory network node to the consortium that runs it."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has consortium"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000031
+ontoaif:ONTOAIF_0000031 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0001025 ;
+                rdf:type owl:TransitiveProperty ;
+                obo:IAO_0000112 "a data center is located in a country"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an independent continuant to another independent continuant, such as a country, in which it is located."@en ;
+                obo:IAO_0000116 "Subproperty of RO 'located in' so that it can be merged with it later. Inherits its domain and range: both sides must be independent continuants."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "located in"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000032
+ontoaif:ONTOAIF_0000032 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000112 "an AI factory network node operates a support facility"@en ,
+                                "an AI factory operates an AI factory optimised supercomputer"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an AI factory network node to a facility or system that it runs and is responsible for."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "operates"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000033
+ontoaif:ONTOAIF_0000033 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:RO_0001015 ;
+                obo:IAO_0000112 "a data center hosts an AI factory optimised supercomputer"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a data center to a computer system that is physically installed and run in it."@en ;
+                obo:IAO_0000116 "Subproperty of RO 'location of': a hosted supercomputer is located in its data center."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "hosts"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000034
+ontoaif:ONTOAIF_0000034 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000112 "the SLAIF consortium is funded by the SLAIF project"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a consortium to the funded project that finances its work."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "is funded by"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000035
+ontoaif:ONTOAIF_0000035 rdf:type owl:ObjectProperty ;
+                obo:IAO_0000112 "a project has agreement the grant agreement that governs it"@en ,
+                                "the SLAIF consortium has agreement the SLAIF consortium agreement"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates an entity to an agreement that constitutes it or that sets out the terms under which it acts, such as a consortium to its consortium agreement."@en ;
+                obo:IAO_0000116 "General relation: each class that uses it states the kind of agreement with a restriction. Not the same as 'has party' (agreement to party): the subject of 'has agreement' need not be a party, e.g. a consortium is constituted by an agreement signed by its members."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has agreement"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000040
+ontoaif:ONTOAIF_0000040 rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf obo:BFO_0000055 ;
+                obo:IAO_0000112 "the SLAIF project realizes the consortium host role of IZUM"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object property that relates a process, such as a project, to a role that is realized in that process, such as the consortium member role of an organization in the consortium that the project funds."@en ;
+                obo:IAO_0000116 "The consortium of a member role is found through the project that realizes it: the consortium funded by that project. Subproperty of BFO 'realizes'."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "realizes"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000015
+ontoaif:ONTOAIF_0000015 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "the Jožef Stefan Institute has abbreviation JSI"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an organization, an AI factory network node, a project, a service catalogue or a service offering to a string that is a short form or acronym of its name."@en ;
+                obo:IAO_0000116 "Acronyms are given with this property, not with skos:altLabel; skos:altLabel is used for other alternative names."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has abbreviation"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000016
+ontoaif:ONTOAIF_0000016 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an organization, an AI factory network node, a service catalogue or a service offering to the URI of an image file containing its logo."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has logo"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000036
+ontoaif:ONTOAIF_0000036 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "a consortium member role has start date 2025-09-01T00:00:00"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an entity to the first date on which it exists or is in effect."@en ;
+                obo:IAO_0000116 "Values are written as xsd:dateTime with time 00:00:00 and no time zone, because xsd:date is not in the OWL 2 datatype map; only the date part is meaningful."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has start date"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000037
+ontoaif:ONTOAIF_0000037 rdf:type owl:DatatypeProperty ;
+                obo:IAO_0000112 "a consortium member role has end date 2028-08-31T00:00:00"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A data property that relates an entity to the last date on which it exists or is in effect."@en ;
+                obo:IAO_0000116 "Values are written as xsd:dateTime with time 00:00:00 and no time zone, because xsd:date is not in the OWL 2 datatype map; only the date part is meaningful."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "has end date"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000000
+ontoaif:ONTOAIF_0000000 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000310 ;
+                obo:IAO_0000112 "a consortium agreement"@en ,
+                                "an antenna agreement"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A document that has two or more parties and that records the terms the parties have agreed to."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "agreement"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000001
+ontoaif:ONTOAIF_0000001 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000011 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000018
+                                ] ;
+                obo:IAO_0000112 "the SLAIF service catalogue"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that is about an AI factory network node and that lists the service offerings made available through that node."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "service catalogue"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000002
+ontoaif:ONTOAIF_0000002 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000027 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000031 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000005
+                                ] ;
+                obo:IAO_0000112 "a company"@en ,
+                                "a research institute"@en ,
+                                "a university"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object aggregate whose members are persons, that acts as a legal or institutional entity, and that is located in a country."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "organization"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000003
+ontoaif:ONTOAIF_0000003 rdf:type owl:Class ;
+                rdfs:subClassOf obo:COB_0000082 ;
+                obo:IAO_0000112 "an EU-funded research project"@en ,
+                                "the SLAIF project"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A planned process that is governed by an agreement and in which organizations and persons work together to achieve defined objectives within a defined period."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "project"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000004
+ontoaif:ONTOAIF_0000004 rdf:type owl:Class ;
+                rdfs:subClassOf obo:IAO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000012 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000001
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000013 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000018
+                                ] ;
+                obo:IAO_0000112 "a GPU compute service offering of an AI factory"@en ,
+                                "a training service offering of an AI factory antenna"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An information content entity that describes a service, by which an AI factory network node makes that service available to potential users, and that is listed in a service catalogue."@en ;
+                obo:IAO_0000116 "An AI factory's compute offering is provided by the AI factory; an antenna gives access to it and may list it in its own catalogue."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "service offering"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000005
+ontoaif:ONTOAIF_0000005 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000029 ;
+                obo:IAO_0000112 "Slovenia"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A site that is the territory of a sovereign state, as identified in the EU Publications Office country authority table."@en ;
+                obo:IAO_0000116 "The individual countries are taken from the EU Publications Office country authority table (external module ext-countries), not minted here."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "country"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000017
+ontoaif:ONTOAIF_0000017 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000027 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000008 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000018
+                                ] ;
+                obo:IAO_0000112 "the EuroHPC network of AI factories"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object aggregate whose members are AI factory network nodes that are connected and coordinated as one network."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "AI factory network"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000018
+ontoaif:ONTOAIF_0000018 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000040 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000030 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000024
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000031 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000005
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty [ owl:inverseOf ontoaif:ONTOAIF_0000013
+                                                 ] ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000004
+                                ] ;
+                obo:IAO_0000112 "an AI factory"@en ,
+                                "an AI factory antenna"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A material entity that is part of an AI factory network, that is run by a consortium, that is located in a country and that provides at least one service offering."@en ;
+                rdfs:comment "Not to be confused with the AIF_node module (the general service model of the OntoAIF ontology)."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "AI factory network node"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000019
+ontoaif:ONTOAIF_0000019 rdf:type owl:Class ;
+                owl:equivalentClass _:genid10 ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000018 ;
+                owl:disjointWith ontoaif:ONTOAIF_0000020 ;
+                obo:IAO_0000112 "SLAIF, the Slovenian AI Factory"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An AI factory network node that operates exactly one AI factory optimised supercomputer and provides AI services."@en ;
+                rdfs:comment "An AI factory may also operate other computing systems (e.g. IT4LIA); only one of them is its AI factory optimised supercomputer, the one named in its project agreement."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "AI factory"@en ;
+                skos:definition "a centralised or distributed entity providing an Artificial Intelligence supercomputing service infrastructure which is composed of an Artificial Intelligence-optimised supercomputer or Artificial Intelligence partition of supercomputer, an associated data centre, dedicated access and artificial intelligence-oriented supercomputing services and attracting and pooling talent to provide the competences required in using the supercomputers for Artificial Intelligence"@en .
+
+_:genid10 owl:intersectionOf ( ontoaif:ONTOAIF_0000018
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000032 ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onClass ontoaif:ONTOAIF_0000021
+                                ]
+                              ) ;
+           rdf:type owl:Class .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000019 ;
+   owl:annotatedProperty skos:definition ;
+   owl:annotatedTarget "a centralised or distributed entity providing an Artificial Intelligence supercomputing service infrastructure which is composed of an Artificial Intelligence-optimised supercomputer or Artificial Intelligence partition of supercomputer, an associated data centre, dedicated access and artificial intelligence-oriented supercomputing services and attracting and pooling talent to provide the competences required in using the supercomputers for Artificial Intelligence"@en ;
+   obo:IAO_0000119 <http://data.europa.eu/eli/reg/2024/1732/oj> ;
+   rdfs:comment "Definition of 'Artificial Intelligence Factory' in the EuroHPC Regulation: Council Regulation (EU) 2021/1173, Article 2(3b), inserted by Council Regulation (EU) 2024/1732. Wording taken from the Council text ST 9700/24 (checked 2026-11-16); later consolidated versions word it differently."@en
+ ] .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000020
+ontoaif:ONTOAIF_0000020 rdf:type owl:Class ;
+                owl:equivalentClass [ owl:intersectionOf ( ontoaif:ONTOAIF_0000018
+                                                           [ rdf:type owl:Class ;
+                                                             owl:complementOf [ rdf:type owl:Restriction ;
+                                                                                owl:onProperty ontoaif:ONTOAIF_0000032 ;
+                                                                                owl:someValuesFrom ontoaif:ONTOAIF_0000021
+                                                                              ]
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000018 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty [ owl:inverseOf ontoaif:ONTOAIF_0000009
+                                                 ] ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000026
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An AI factory network node that operates no AI factory optimised supercomputer."@en ;
+                obo:IAO_0000116 "Each antenna is a party to at least one antenna agreement with an AI factory (restriction: inverse of 'has party' some antenna agreement), through which it gives access to that factory's supercomputer. The EuroHPC call requires 'a (pre-agreed) association with an established AI Factory', and the antenna 'will also have to ensure access to supercomputing resources from an established AI Factory'. Several antennas are linked to more than one AI factory, e.g. BE-AIFA (Belgium) with LUMI and JUPITER, and HEARTS (Switzerland) with LUMI, BSC, the Sweden AI Factory and IT4LIA. The link is formalised in a Memorandum of Understanding that antennas and their linked AI factories were to sign by mid-2026; the antenna agreement corresponds to that MoU. Hence 'at least one', not 'exactly one'. Sources (checked 2026-11-13): https://eurohpc-ju.europa.eu/call-selection-entities-or-consortia-entities-establish-ai-factory-antennas-linked-selected-ai_en ; https://www.eurohpc-ju.europa.eu/ai-factory-antennas_en ; https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-ai-factory-antennas-broaden-ai-factories-initiative-2025-10-13_en"@en ;
+                rdfs:comment "An antenna may run smaller-scale AI computing resources of its own (e.g. for fine-tuning, testing and validation; AIFA-ICE has a small test system, HunAIFA uses the local HUN-REN Cloud). Such systems must not be typed as 'AI factory optimised supercomputer': a node asserted to be an antenna would then make the ontology inconsistent."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "AI factory antenna"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000021
+ontoaif:ONTOAIF_0000021 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty [ owl:inverseOf ontoaif:ONTOAIF_0000033
+                                                 ] ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000022
+                                ] ;
+                obo:IAO_0000112 "the AI-optimised supercomputer of SLAIF hosted by IZUM in Maribor"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object that is a supercomputer optimised for artificial intelligence workloads, that is operated by an AI factory and that is hosted by a data center."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "AI factory optimised supercomputer"@en ;
+                skos:definition "a supercomputer that is primarily designed for training large scale, general-purpose artificial intelligence models and emerging artificial intelligence applications"@en .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000021 ;
+   owl:annotatedProperty skos:definition ;
+   owl:annotatedTarget "a supercomputer that is primarily designed for training large scale, general-purpose artificial intelligence models and emerging artificial intelligence applications"@en ;
+   obo:IAO_0000119 <http://data.europa.eu/eli/reg/2024/1732/oj> ;
+   rdfs:comment "Definition of 'Artificial Intelligence-optimised supercomputer' in the EuroHPC Regulation: Council Regulation (EU) 2021/1173, Article 2(3a), inserted by Council Regulation (EU) 2024/1732. Wording taken from the Council text ST 9700/24 (checked 2026-11-16)."@en
+ ] .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000022
+ontoaif:ONTOAIF_0000022 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000030 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000031 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000005
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object that is a facility built to house and run computer systems, and that is located in a country."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "data center"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000023
+ontoaif:ONTOAIF_0000023 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000040 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty [ owl:inverseOf ontoaif:ONTOAIF_0000032
+                                                 ] ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000018
+                                ] ;
+                obo:IAO_0000112 "co-working office"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A material entity that is a facility operated by an AI factory network node to support its users."@en ;
+                obo:IAO_0000116 "Each support facility is operated by some AI factory network node; a node need not operate one."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "support facility"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000024
+ontoaif:ONTOAIF_0000024 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000027 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000007 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000002
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000034 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000003
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000035 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000025
+                                ] ;
+                obo:IAO_0000112 "the SLAIF consortium of 10 partners coordinated by IZUM"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An object aggregate whose members are organizations that have joined together under a consortium agreement to carry out a funded project."@en ;
+                obo:IAO_0000116 "Not the same as the EuroHPC 'hosting consortium' (Council Regulation (EU) 2021/1173, Article 2(12), http://data.europa.eu/eli/reg/2021/1173/oj): 'a group of Participating States or a consortium of private partners that have agreed to contribute to the acquisition and operation of a EuroHPC supercomputer'. Its members are states or private partners that pay for a supercomputer; the members of a consortium here are the organizations of a node's project."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "consortium"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000025
+ontoaif:ONTOAIF_0000025 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000000 ;
+                obo:IAO_0000112 "the SLAIF consortium agreement"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An agreement between the members of a consortium that constitutes the consortium and sets out the rights and obligations of its members."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "consortium agreement"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000026
+ontoaif:ONTOAIF_0000026 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000000 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000009 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000019
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000009 ;
+                                  owl:someValuesFrom ontoaif:ONTOAIF_0000020
+                                ] ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "An agreement that has as parties an AI factory and an AI factory antenna, and that sets out how the antenna is connected to the AI factory."@en ;
+                obo:IAO_0000116 "Corresponds to the Memorandum of Understanding (MoU) that each EuroHPC AI factory antenna and its linked AI factories were to sign by mid-2026 to set out the terms of their collaboration. An antenna can have antenna agreements with more than one AI factory (e.g. BE-AIFA with LUMI and JUPITER). Source (checked 2026-11-13): https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-ai-factory-antennas-broaden-ai-factories-initiative-2025-10-13_en"@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "antenna agreement"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000027
+ontoaif:ONTOAIF_0000027 rdf:type owl:Class ;
+                rdfs:subClassOf obo:BFO_0000023 ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty ontoaif:ONTOAIF_0000014 ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onClass ontoaif:ONTOAIF_0000002
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty [ owl:inverseOf ontoaif:ONTOAIF_0000040 ] ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onClass ontoaif:ONTOAIF_0000003
+                                ] ;
+                owl:disjointUnionOf ( ontoaif:ONTOAIF_0000028
+                                      ontoaif:ONTOAIF_0000029
+                                    ) ;
+                obo:IAO_0000112 "the role of IZUM as host of the SLAIF consortium"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A role that is borne by an organization because it is a member of a particular consortium, that exists for as long as that membership lasts, and that is either a consortium host role or a consortium participant role."@en ;
+                obo:IAO_0000116 "Each role instance belongs to exactly one organization and is realized in exactly one project, the project that funds its consortium. Its start date and end date give the period of the membership."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "consortium member role"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000028
+ontoaif:ONTOAIF_0000028 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000027 ;
+                obo:IAO_0000112 "the role of IZUM as host of the SLAIF consortium"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A consortium member role that is borne by the organization that hosts the AI factory optimised supercomputer operated by the node of the consortium."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "consortium host role"@en ;
+                skos:definition "a legal entity which includes facilities to host and operate a EuroHPC supercomputer and which is established in a Participating State that is a Member State"@en .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000028 ;
+   owl:annotatedProperty skos:definition ;
+   owl:annotatedTarget "a legal entity which includes facilities to host and operate a EuroHPC supercomputer and which is established in a Participating State that is a Member State"@en ;
+   obo:IAO_0000119 <http://data.europa.eu/eli/reg/2021/1173/oj> ;
+   rdfs:comment "Definition of 'hosting entity' (the bearer of this role) in the EuroHPC Regulation: Council Regulation (EU) 2021/1173, Article 2(13). Checked 2026-11-16 against secondary copies of the consolidated text (EUR-Lex refused automated access); to be verified on EUR-Lex."@en
+ ] .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000029
+ontoaif:ONTOAIF_0000029 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000027 ;
+                obo:IAO_0000112 "the role of a partner organization as participant in the SLAIF consortium"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A consortium member role that is borne by an organization that takes part in the consortium without hosting it."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "consortium participant role"@en .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000038
+ontoaif:ONTOAIF_0000038 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000029 ;
+                owl:disjointWith ontoaif:ONTOAIF_0000039 ;
+                obo:IAO_0000112 "the role of Technoport SA as associated partner in the L-AIF consortium"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A consortium participant role that is borne by a partner organisation that contributes to the implementation of the action (the project of the consortium), but does not sign the Grant Agreement."@en ;
+                obo:IAO_0000116 "CORDIS lists these organizations as 'Partner' (type associatedPartner in the CORDIS data). The European Commission calls them associated partners: they contribute to the project but cannot claim costs, and do not sign the Grant Agreement (EU Funding & Tenders Portal Online Manual, https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/om_en.pdf)."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "consortium associated partner role"@en ;
+                skos:definition "Partner organisations contribute to the implementation of the action, but do not sign the Grant Agreement."@en .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000038 ;
+   owl:annotatedProperty obo:IAO_0000115 ;
+   owl:annotatedTarget "A consortium participant role that is borne by a partner organisation that contributes to the implementation of the action (the project of the consortium), but does not sign the Grant Agreement."@en ;
+   obo:IAO_0000119 <https://cordis.europa.eu/project/id/101234366>
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000038 ;
+   owl:annotatedProperty skos:definition ;
+   owl:annotatedTarget "Partner organisations contribute to the implementation of the action, but do not sign the Grant Agreement."@en ;
+   obo:IAO_0000119 <https://cordis.europa.eu/project/id/101234366> ;
+   rdfs:comment "Definition of 'Partner' (associated partner) shown on CORDIS project pages, e.g. L-AIF (checked 2026-11-16)."@en
+ ] .
+
+
+###  https://w3id.org/ontoaif/ONTOAIF_0000039
+ontoaif:ONTOAIF_0000039 rdf:type owl:Class ;
+                rdfs:subClassOf ontoaif:ONTOAIF_0000029 ;
+                obo:IAO_0000112 "the role of CEA as third party in the AI2F consortium"@en ;
+                obo:IAO_0000114 obo:IAO_0000125 ;
+                obo:IAO_0000115 "A consortium participant role that is borne by a legal entity other than a subcontractor which is affiliated or legally linked to a participant, which carries out work under the conditions laid down in the Grant Agreement, supplies goods or provides services for the action, but did not sign the Grant Agreement."@en ;
+                obo:IAO_0000116 "CORDIS lists these organizations as 'Third party' (type thirdParty in the CORDIS data). The European Commission now calls them affiliated entities (former linked third parties): entities with a permanent legal or capital link to a beneficiary, or members of an association, that take full part in the grant and may claim costs, but do not sign the Grant Agreement (EU Funding & Tenders Portal Online Manual, https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/om_en.pdf)."@en ;
+                rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
+                rdfs:label "consortium third party role"@en ;
+                skos:altLabel "consortium affiliated entity role"@en ;
+                skos:definition "Legal entity other than a subcontractor which is affiliated or legally linked to a participant. The entity carries out work under the conditions laid down in the Grant Agreement, supplies goods or provides services for the action, but did not sign the Grant Agreement. A third party abides by the rules applicable to its related participant under the Grant Agreement with regard to eligibility of costs and control of expenditure."@en .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000039 ;
+   owl:annotatedProperty obo:IAO_0000115 ;
+   owl:annotatedTarget "A consortium participant role that is borne by a legal entity other than a subcontractor which is affiliated or legally linked to a participant, which carries out work under the conditions laid down in the Grant Agreement, supplies goods or provides services for the action, but did not sign the Grant Agreement."@en ;
+   obo:IAO_0000119 <https://cordis.europa.eu/project/id/101263280>
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000039 ;
+   owl:annotatedProperty skos:altLabel ;
+   owl:annotatedTarget "consortium affiliated entity role"@en ;
+   obo:IAO_0000119 <https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/om_en.pdf> ;
+   rdfs:comment "The European Commission's current name for this kind of participant: 'affiliated entity'."@en
+ ] .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontoaif:ONTOAIF_0000039 ;
+   owl:annotatedProperty skos:definition ;
+   owl:annotatedTarget "Legal entity other than a subcontractor which is affiliated or legally linked to a participant. The entity carries out work under the conditions laid down in the Grant Agreement, supplies goods or provides services for the action, but did not sign the Grant Agreement. A third party abides by the rules applicable to its related participant under the Grant Agreement with regard to eligibility of costs and control of expenditure."@en ;
+   obo:IAO_0000119 <https://cordis.europa.eu/project/id/101263280> ;
+   rdfs:comment "Definition of 'Third party' shown on CORDIS project pages, e.g. SAIFA (checked 2026-11-16)."@en
+ ] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

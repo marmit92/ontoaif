@@ -11,7 +11,7 @@
 @base <https://w3id.org/ontoaif/> .
 
 <https://w3id.org/ontoaif/core> rdf:type owl:Ontology ;
-                                 owl:versionIRI <https://w3id.org/ontoaif/core/0.2.0> ;
+                                 owl:versionIRI <https://w3id.org/ontoaif/core/0.2.1> ;
                                  owl:imports <https://w3id.org/ontoaif/ext/iao/0.1.0> ,
                              <https://w3id.org/ontoaif/ext/skos/0.1.0> ,
                              <https://w3id.org/ontoaif/ext/dcterms/0.1.0> ,
@@ -21,7 +21,7 @@
                                  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                  dcterms:title "OntoAIF core: AI Factory network ontology"@en ;
                                  rdfs:label "OntoAIF core ontology"@en ;
-                                 owl:versionInfo "0.2.0" .
+                                 owl:versionInfo "0.2.1" .
 
 #################################################################
 #    Object Properties
@@ -413,7 +413,7 @@ ontoaif:ONTOAIF_0000020 rdf:type owl:Class ;
                 obo:IAO_0000114 obo:IAO_0000125 ;
                 obo:IAO_0000115 "An AI factory network node that operates no AI factory optimised supercomputer."@en ;
                 obo:IAO_0000116 "Each antenna is a party to at least one antenna agreement with an AI factory (restriction: inverse of 'has party' some antenna agreement), through which it gives access to that factory's supercomputer. The EuroHPC call requires 'a (pre-agreed) association with an established AI Factory', and the antenna 'will also have to ensure access to supercomputing resources from an established AI Factory'. Several antennas are linked to more than one AI factory, e.g. BE-AIFA (Belgium) with LUMI and JUPITER, and HEARTS (Switzerland) with LUMI, BSC, the Sweden AI Factory and IT4LIA. The link is formalised in a Memorandum of Understanding that antennas and their linked AI factories were to sign by mid-2026; the antenna agreement corresponds to that MoU. Hence 'at least one', not 'exactly one'. Sources (checked 2026-11-13): https://eurohpc-ju.europa.eu/call-selection-entities-or-consortia-entities-establish-ai-factory-antennas-linked-selected-ai_en ; https://www.eurohpc-ju.europa.eu/ai-factory-antennas_en ; https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-ai-factory-antennas-broaden-ai-factories-initiative-2025-10-13_en"@en ;
-                rdfs:comment "An antenna may run smaller-scale AI computing resources of its own (e.g. for fine-tuning, testing and validation; AIFA-ICE has a small test system, HunAIFA uses the local HUN-REN Cloud). Such systems must not be typed as 'AI factory optimised supercomputer': a node asserted to be an antenna would then make the ontology inconsistent, and an unasserted node would be classified as an AI factory."@en ;
+                rdfs:comment "An antenna may run smaller-scale AI computing resources of its own (e.g. for fine-tuning, testing and validation; AIFA-ICE has a small test system, HunAIFA uses the local HUN-REN Cloud). Such systems must not be typed as 'AI factory optimised supercomputer': a node asserted to be an antenna would then make the ontology inconsistent."@en ;
                 rdfs:isDefinedBy <https://w3id.org/ontoaif/core> ;
                 rdfs:label "AI factory antenna"@en .
 

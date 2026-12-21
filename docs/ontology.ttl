@@ -141,6 +141,9 @@ obo:IAO_0000412 a owl:AnnotationProperty .
 
 obo:IAO_0010000 a owl:AnnotationProperty .
 
+obo:IAO_0100001 a owl:AnnotationProperty ;
+    rdfs:label "term replaced by"@en .
+
 obo:OBI_0000299 a owl:ObjectProperty ;
     rdfs:label "has specified output"@en ;
     obo:IAO_0000111 "has specified output" ;
@@ -5194,8 +5197,8 @@ ontoaif: a owl:Ontology ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:title "OntoAIF: An Ontology for Describing AI Factory Services"@en ;
     rdfs:comment "An ontology for describing AI Factory resources and services."@en ;
-    owl:versionIRI ontoaif:0.2.0 ;
-    owl:versionInfo "0.2.0" .
+    owl:versionIRI ontoaif:0.3.0 ;
+    owl:versionInfo "0.3.0" .
 
 ontoaif:ONTOAIF_0000016 a owl:DatatypeProperty ;
     rdfs:label "has logo"@en ;
@@ -8467,11 +8470,15 @@ slaif:ONTOAIF_5010438 a owl:NamedIndividual,
         "Fakulteta za naravoslovje"@sl ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010412 .
 
+slaif:ONTOAIF_5010439 rdfs:label "obsolete Academic and Research Network of Slovenia"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000100 ;
+    owl:deprecated true .
+
 slaif:ONTOAIF_5010440 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Faculty of Computer and Information Science"@en,
         "Fakulteta za računalništvo in informatiko"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000101 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010327,
         slaif:ONTOAIF_5010331,
         slaif:ONTOAIF_5010341,
@@ -8499,7 +8506,7 @@ slaif:ONTOAIF_5010441 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Faculty of Electrical Engineering"@en,
         "Fakulteta za elektrotehniko"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000101 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010370,
         slaif:ONTOAIF_5010372 ;
     ontoaif:ONTOAIF_0000015 "FE" .
@@ -8507,14 +8514,14 @@ slaif:ONTOAIF_5010441 a owl:NamedIndividual,
 slaif:ONTOAIF_5010442 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Komunikacijski sistemi"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
     ontoaif:ONTOAIF_0000015 "E6" .
 
 slaif:ONTOAIF_5010443 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Network Infrastructure Centre"@en,
         "Center za mrežno infrastrukturo"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010332,
         slaif:ONTOAIF_5010336,
         slaif:ONTOAIF_5010360,
@@ -8528,7 +8535,7 @@ slaif:ONTOAIF_5010443 a owl:NamedIndividual,
 slaif:ONTOAIF_5010444 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Eksperimentalna fizika osnovnih delcev"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010352 ;
     ontoaif:ONTOAIF_0000015 "F9" .
 
@@ -8536,7 +8543,7 @@ slaif:ONTOAIF_5010445 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Department of Knowledge Technologies"@en,
         "Tehnologije znanja"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010375,
         slaif:ONTOAIF_5010401 ;
     ontoaif:ONTOAIF_0000015 "E8" .
@@ -8544,7 +8551,7 @@ slaif:ONTOAIF_5010445 a owl:NamedIndividual,
 slaif:ONTOAIF_5010446 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Umetna inteligenca"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010379 ;
     ontoaif:ONTOAIF_0000015 "E3" .
 
@@ -8552,7 +8559,7 @@ slaif:ONTOAIF_5010447 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Faculty of Electrical Engineering and Computer Science"@en,
         "Fakulteta za elektrotehniko, računalništvo in informatiko"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000102 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010329,
         slaif:ONTOAIF_5010337,
         slaif:ONTOAIF_5010343,
@@ -8577,7 +8584,7 @@ slaif:ONTOAIF_5010448 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Faculty of Mathematics, Natural Sciences and Information Technologies"@en,
         "Fakulteta za matematiko, naravoslovje in informacijske tehnologije"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000105 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010385 ;
     ontoaif:ONTOAIF_0000015 "FAMNIT" .
 
@@ -8597,6 +8604,14 @@ slaif:ONTOAIF_5010452 a owl:NamedIndividual ;
     rdfs:label "Visoka strokovna šola Dortmund"@sl ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010415 .
 
+slaif:ONTOAIF_5010453 rdfs:label "obsolete Chamber of Commerce and Industry of Slovenia"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000106 ;
+    owl:deprecated true .
+
+slaif:ONTOAIF_5010454 rdfs:label "obsolete Technology park Ljubljana"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000107 ;
+    owl:deprecated true .
+
 slaif:ONTOAIF_5010455 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Faculty of Health Sciences"@en,
@@ -8612,16 +8627,44 @@ slaif:ONTOAIF_5010458 a owl:NamedIndividual,
     rdfs:label "Service_execution_process_1"@sl ;
     ontoaif:ONTOAIF_2000059 slaif:ONTOAIF_5010349 .
 
+slaif:ONTOAIF_5010459 rdfs:label "obsolete University of Ljubljana"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000101 ;
+    owl:deprecated true .
+
+slaif:ONTOAIF_5010460 rdfs:label "obsolete Jožef Stefan Institute"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000099 ;
+    owl:deprecated true .
+
+slaif:ONTOAIF_5010461 rdfs:label "obsolete Institute of Information Science"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000098 ;
+    owl:deprecated true .
+
+slaif:ONTOAIF_5010462 rdfs:label "obsolete University of Maribor"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000102 ;
+    owl:deprecated true .
+
+slaif:ONTOAIF_5010463 rdfs:label "obsolete University of Novo Mesto, Faculty of Information Studies"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000103 ;
+    owl:deprecated true .
+
+slaif:ONTOAIF_5010464 rdfs:label "obsolete University of Nova Gorica"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000104 ;
+    owl:deprecated true .
+
+slaif:ONTOAIF_5010465 rdfs:label "obsolete University of Primorska"@en ;
+    obo:IAO_0100001 aifcab:ONTOAIF_1000105 ;
+    owl:deprecated true .
+
 slaif:ONTOAIF_5010477 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Mednarodni raziskovalni center za umetno inteligenco"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010398 .
 
 slaif:ONTOAIF_5010478 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000010 ;
     rdfs:label "Računalniški sistemi"@sl ;
-    ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010333,
         slaif:ONTOAIF_5010426 .
 
@@ -10153,96 +10196,6 @@ aifcab:ONTOAIF_1000097 a owl:NamedIndividual,
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000499 ;
     ontoaif:ONTOAIF_0000015 "NCU" ;
     ontoaif:ONTOAIF_0000031 country:POL .
-
-aifcab:ONTOAIF_1000098 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Institut informacijskih znanosti"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010461 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000500 ;
-    ontoaif:ONTOAIF_0000015 "IZUM" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000099 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Institut Jozef Stefan"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010460 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000501 ;
-    ontoaif:ONTOAIF_0000015 "JSI (IJS)" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000100 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Akademska in raziskovalna mreza Slovenije"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010439 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000502 ;
-    ontoaif:ONTOAIF_0000015 "ARNES" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000101 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Ljubljani"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010459 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000503 ;
-    ontoaif:ONTOAIF_0000015 "UL" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000102 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Mariboru"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010462 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000504 ;
-    ontoaif:ONTOAIF_0000015 "UM" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000103 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Novem mestu, Fakulteta za informacijske studije"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010463 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000505 ;
-    ontoaif:ONTOAIF_0000015 "FIS" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000104 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Novi Gorici"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010464 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000506 ;
-    ontoaif:ONTOAIF_0000015 "UNG" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000105 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza na Primorskem"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010465 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000507 ;
-    ontoaif:ONTOAIF_0000015 "UP" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000106 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Gospodarska zbornica Slovenije"@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010453 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000508 ;
-    ontoaif:ONTOAIF_0000015 "GZS" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
-
-aifcab:ONTOAIF_1000107 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Tehnoloski park Ljubljana d.o.o."@en ;
-    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
-    owl:sameAs slaif:ONTOAIF_5010454 ;
-    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000509 ;
-    ontoaif:ONTOAIF_0000015 "TPLJ" ;
-    ontoaif:ONTOAIF_0000031 country:SVN .
 
 aifcab:ONTOAIF_1000108 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
@@ -12580,8 +12533,8 @@ slaif:ONTOAIF_5010000 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_13"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003018 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12600,8 +12553,8 @@ slaif:ONTOAIF_5010001 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_14"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003009 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -12618,8 +12571,8 @@ slaif:ONTOAIF_5010002 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_15"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12637,8 +12590,8 @@ slaif:ONTOAIF_5010003 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_16"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12658,8 +12611,8 @@ slaif:ONTOAIF_5010004 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_17"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007004,
@@ -12676,8 +12629,8 @@ slaif:ONTOAIF_5010005 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_18"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007003,
@@ -12695,8 +12648,8 @@ slaif:ONTOAIF_5010006 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_19"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010461 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000098,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007004,
@@ -12714,8 +12667,8 @@ slaif:ONTOAIF_5010007 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_20"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003001,
         ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
@@ -12734,8 +12687,8 @@ slaif:ONTOAIF_5010008 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_21"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010461 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000098,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12754,8 +12707,8 @@ slaif:ONTOAIF_5010009 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_22"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010461 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000098,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007004,
@@ -12773,8 +12726,8 @@ slaif:ONTOAIF_5010010 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_23"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12793,8 +12746,8 @@ slaif:ONTOAIF_5010011 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_24"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12813,8 +12766,8 @@ slaif:ONTOAIF_5010012 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_25"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010461 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000098,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007004,
@@ -12832,8 +12785,8 @@ slaif:ONTOAIF_5010013 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_26"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003020 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12851,8 +12804,8 @@ slaif:ONTOAIF_5010014 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_27"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003021 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12870,8 +12823,8 @@ slaif:ONTOAIF_5010015 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_28"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003021 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12888,8 +12841,8 @@ slaif:ONTOAIF_5010016 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_29"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003005 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12906,8 +12859,8 @@ slaif:ONTOAIF_5010017 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_30"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:PRODUCTION ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007004,
@@ -12925,8 +12878,8 @@ slaif:ONTOAIF_5010018 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_34"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12945,8 +12898,8 @@ slaif:ONTOAIF_5010019 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_35"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12966,8 +12919,8 @@ slaif:ONTOAIF_5010020 a owl:NamedIndividual,
     rdfs:label "Service_Offering_48"@en ;
     obo:IAO_0000116 "'is currently available' = true: the prototype is available."@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:PROTOTYPE ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -12984,8 +12937,8 @@ slaif:ONTOAIF_5010021 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_49"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13002,8 +12955,8 @@ slaif:ONTOAIF_5010022 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_50"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003017 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13020,8 +12973,8 @@ slaif:ONTOAIF_5010023 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_51"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003017 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13039,8 +12992,8 @@ slaif:ONTOAIF_5010024 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_52"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014,
         ontoaif:ONTOAIF_3003018 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
@@ -13058,8 +13011,8 @@ slaif:ONTOAIF_5010025 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_53"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003006 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13077,8 +13030,8 @@ slaif:ONTOAIF_5010026 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_54"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007003,
@@ -13096,8 +13049,8 @@ slaif:ONTOAIF_5010027 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_55"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010463 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000103,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003018 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13115,8 +13068,8 @@ slaif:ONTOAIF_5010028 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_56"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010464 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000104,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003022 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13134,8 +13087,8 @@ slaif:ONTOAIF_5010029 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_57"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010463 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000103,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003007 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13153,8 +13106,8 @@ slaif:ONTOAIF_5010030 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_58"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003007 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13172,8 +13125,8 @@ slaif:ONTOAIF_5010031 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_59"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13190,8 +13143,8 @@ slaif:ONTOAIF_5010032 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_60"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13209,8 +13162,8 @@ slaif:ONTOAIF_5010033 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_61"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010463 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000103,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13228,8 +13181,8 @@ slaif:ONTOAIF_5010034 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_62"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003001 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13247,8 +13200,8 @@ slaif:ONTOAIF_5010035 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_63"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010464 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000104,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003022 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13266,8 +13219,8 @@ slaif:ONTOAIF_5010036 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_64"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003001 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13284,8 +13237,8 @@ slaif:ONTOAIF_5010037 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_65"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13304,8 +13257,8 @@ slaif:ONTOAIF_5010038 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_66"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003007 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -13321,8 +13274,8 @@ slaif:ONTOAIF_5010039 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_67"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003017 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13339,8 +13292,8 @@ slaif:ONTOAIF_5010040 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_68"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003007 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007003,
@@ -13358,8 +13311,8 @@ slaif:ONTOAIF_5010041 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_69"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13376,8 +13329,8 @@ slaif:ONTOAIF_5010042 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_70"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13395,8 +13348,8 @@ slaif:ONTOAIF_5010043 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_71"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13413,8 +13366,8 @@ slaif:ONTOAIF_5010044 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_72"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13431,8 +13384,8 @@ slaif:ONTOAIF_5010045 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_73"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007004 ;
@@ -13448,8 +13401,8 @@ slaif:ONTOAIF_5010046 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_74"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003001 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13468,8 +13421,8 @@ slaif:ONTOAIF_5010047 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_75"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13487,8 +13440,8 @@ slaif:ONTOAIF_5010048 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_76"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003006 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007003,
@@ -13506,8 +13459,8 @@ slaif:ONTOAIF_5010049 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_77"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007003,
@@ -13524,8 +13477,8 @@ slaif:ONTOAIF_5010050 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_78"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -13541,8 +13494,8 @@ slaif:ONTOAIF_5010051 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_79"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -13559,8 +13512,8 @@ slaif:ONTOAIF_5010052 a owl:NamedIndividual,
     rdfs:label "Service_Offering_80"@en ;
     obo:IAO_0000116 "'is currently available' = false: the offering is in test and not available yet."@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:TESTING ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -13578,8 +13531,8 @@ slaif:ONTOAIF_5010053 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_81"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003007 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007003,
@@ -13597,8 +13550,8 @@ slaif:ONTOAIF_5010135 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_101" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010461 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000098,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -13620,8 +13573,8 @@ slaif:ONTOAIF_5010136 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_102" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010461 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000098,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -13643,8 +13596,8 @@ slaif:ONTOAIF_5010137 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_103" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010453 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000106,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
@@ -13660,8 +13613,8 @@ slaif:ONTOAIF_5010138 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_104" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010453 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000106,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
@@ -13677,8 +13630,8 @@ slaif:ONTOAIF_5010139 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_105" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010453 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000106,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
@@ -13694,8 +13647,8 @@ slaif:ONTOAIF_5010140 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_106" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -13710,8 +13663,8 @@ slaif:ONTOAIF_5010141 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_107" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -13726,8 +13679,8 @@ slaif:ONTOAIF_5010142 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_108" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002006 ;
     ontoaif:ONTOAIF_2000064 6 ;
@@ -13747,8 +13700,8 @@ slaif:ONTOAIF_5010143 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_109" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002006 ;
     ontoaif:ONTOAIF_2000064 6 ;
@@ -13769,8 +13722,8 @@ slaif:ONTOAIF_5010144 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_110" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
@@ -13789,8 +13742,8 @@ slaif:ONTOAIF_5010145 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_111" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002004,
@@ -13809,8 +13762,8 @@ slaif:ONTOAIF_5010146 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_112" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002004,
@@ -13830,8 +13783,8 @@ slaif:ONTOAIF_5010147 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_113" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
@@ -13849,8 +13802,8 @@ slaif:ONTOAIF_5010148 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_114" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -13869,8 +13822,8 @@ slaif:ONTOAIF_5010149 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_115" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003,
         ontoaif:ONTOAIF_3002006 ;
@@ -13887,8 +13840,8 @@ slaif:ONTOAIF_5010150 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_116" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002003,
@@ -13908,8 +13861,8 @@ slaif:ONTOAIF_5010151 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_117" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002004,
@@ -13929,8 +13882,8 @@ slaif:ONTOAIF_5010152 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_118" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -13947,8 +13900,8 @@ slaif:ONTOAIF_5010153 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_119" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002003,
@@ -13967,8 +13920,8 @@ slaif:ONTOAIF_5010154 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_120" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -13987,8 +13940,8 @@ slaif:ONTOAIF_5010155 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_121" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002003,
@@ -14007,8 +13960,8 @@ slaif:ONTOAIF_5010156 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_122" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14028,8 +13981,8 @@ slaif:ONTOAIF_5010157 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_123" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14050,8 +14003,8 @@ slaif:ONTOAIF_5010158 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_124" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002003,
@@ -14072,8 +14025,8 @@ slaif:ONTOAIF_5010159 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_125" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14090,8 +14043,8 @@ slaif:ONTOAIF_5010160 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_126" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14109,8 +14062,8 @@ slaif:ONTOAIF_5010161 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_127" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14127,8 +14080,8 @@ slaif:ONTOAIF_5010162 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_128" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14149,8 +14102,8 @@ slaif:ONTOAIF_5010163 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_129" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14170,8 +14123,8 @@ slaif:ONTOAIF_5010164 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_130" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14189,8 +14142,8 @@ slaif:ONTOAIF_5010165 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_131" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14211,8 +14164,8 @@ slaif:ONTOAIF_5010166 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_132" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
@@ -14229,8 +14182,8 @@ slaif:ONTOAIF_5010167 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_133" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14248,8 +14201,8 @@ slaif:ONTOAIF_5010168 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_134" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14269,8 +14222,8 @@ slaif:ONTOAIF_5010169 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_135" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14287,8 +14240,8 @@ slaif:ONTOAIF_5010170 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_136" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003,
@@ -14308,8 +14261,8 @@ slaif:ONTOAIF_5010171 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_137" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14328,8 +14281,8 @@ slaif:ONTOAIF_5010172 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_138" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010439 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000100,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14346,8 +14299,8 @@ slaif:ONTOAIF_5010173 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_139" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010439 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000100,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002005,
@@ -14366,8 +14319,8 @@ slaif:ONTOAIF_5010174 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_140" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010439 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000100,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14384,8 +14337,8 @@ slaif:ONTOAIF_5010175 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_141" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010439 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000100,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14402,8 +14355,8 @@ slaif:ONTOAIF_5010176 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_142" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010439 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000100,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14420,8 +14373,8 @@ slaif:ONTOAIF_5010177 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_143" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010464 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000104,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14439,8 +14392,8 @@ slaif:ONTOAIF_5010178 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_144" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
@@ -14455,8 +14408,8 @@ slaif:ONTOAIF_5010179 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_145" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002003,
@@ -14474,8 +14427,8 @@ slaif:ONTOAIF_5010180 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_146" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -14492,8 +14445,8 @@ slaif:ONTOAIF_5010181 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_147" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002004,
@@ -14515,8 +14468,8 @@ slaif:ONTOAIF_5010182 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_148" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
@@ -14535,8 +14488,8 @@ slaif:ONTOAIF_5010183 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_149" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
@@ -14553,8 +14506,8 @@ slaif:ONTOAIF_5010184 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_150" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
@@ -14573,8 +14526,8 @@ slaif:ONTOAIF_5010185 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_151" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14594,8 +14547,8 @@ slaif:ONTOAIF_5010186 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_152" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14613,8 +14566,8 @@ slaif:ONTOAIF_5010187 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_153" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14632,8 +14585,8 @@ slaif:ONTOAIF_5010188 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_154" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010463 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000103,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14655,8 +14608,8 @@ slaif:ONTOAIF_5010189 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_155" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010463 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000103,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14678,8 +14631,8 @@ slaif:ONTOAIF_5010190 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_156" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010463 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000103,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14701,8 +14654,8 @@ slaif:ONTOAIF_5010191 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_157" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010463 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000103,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14724,8 +14677,8 @@ slaif:ONTOAIF_5010192 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_158" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:HRV,
         language:SLV ;
@@ -14745,8 +14698,8 @@ slaif:ONTOAIF_5010193 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_159" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14767,8 +14720,8 @@ slaif:ONTOAIF_5010194 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_160" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -14785,8 +14738,8 @@ slaif:ONTOAIF_5010195 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_161" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14804,8 +14757,8 @@ slaif:ONTOAIF_5010196 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_162" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14823,8 +14776,8 @@ slaif:ONTOAIF_5010197 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_163" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010465 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000105,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -14842,8 +14795,8 @@ slaif:ONTOAIF_5010198 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_164" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14860,8 +14813,8 @@ slaif:ONTOAIF_5010199 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_165" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14878,8 +14831,8 @@ slaif:ONTOAIF_5010200 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_166" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14896,8 +14849,8 @@ slaif:ONTOAIF_5010201 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_167" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14914,8 +14867,8 @@ slaif:ONTOAIF_5010202 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_168" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14932,8 +14885,8 @@ slaif:ONTOAIF_5010203 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_169" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14950,8 +14903,8 @@ slaif:ONTOAIF_5010204 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_170" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14968,8 +14921,8 @@ slaif:ONTOAIF_5010205 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_171" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -14986,8 +14939,8 @@ slaif:ONTOAIF_5010206 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_172" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -15004,8 +14957,8 @@ slaif:ONTOAIF_5010207 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_173" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010454 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000107,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -15022,8 +14975,8 @@ slaif:ONTOAIF_5010208 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_174" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003,
         ontoaif:ONTOAIF_3002006,
@@ -15040,8 +14993,8 @@ slaif:ONTOAIF_5010209 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_175" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003,
         ontoaif:ONTOAIF_3002006 ;
@@ -15057,8 +15010,8 @@ slaif:ONTOAIF_5010210 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_176" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002004,
@@ -15080,8 +15033,8 @@ slaif:ONTOAIF_5010211 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_177" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002002,
@@ -15102,8 +15055,8 @@ slaif:ONTOAIF_5010212 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_178" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 4 ;
@@ -15121,8 +15074,8 @@ slaif:ONTOAIF_5010213 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_179" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 8 ;
@@ -15141,8 +15094,8 @@ slaif:ONTOAIF_5010214 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_180" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -15160,8 +15113,8 @@ slaif:ONTOAIF_5010215 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_181" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -15179,8 +15132,8 @@ slaif:ONTOAIF_5010216 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_182" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003,
         ontoaif:ONTOAIF_3002006 ;
@@ -15198,8 +15151,8 @@ slaif:ONTOAIF_5010217 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_183" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002002,
@@ -15221,8 +15174,8 @@ slaif:ONTOAIF_5010218 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_184" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002004,
@@ -15244,8 +15197,8 @@ slaif:ONTOAIF_5010219 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_185" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 4 ;
@@ -15263,8 +15216,8 @@ slaif:ONTOAIF_5010220 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_186" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -15282,8 +15235,8 @@ slaif:ONTOAIF_5010221 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_187" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -15301,8 +15254,8 @@ slaif:ONTOAIF_5010222 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_188" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -15320,8 +15273,8 @@ slaif:ONTOAIF_5010223 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_189" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003,
         ontoaif:ONTOAIF_3002006,
@@ -15342,8 +15295,8 @@ slaif:ONTOAIF_5010224 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_190" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -15364,8 +15317,8 @@ slaif:ONTOAIF_5010225 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_191" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003,
@@ -15387,8 +15340,8 @@ slaif:ONTOAIF_5010226 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_192" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
     ontoaif:ONTOAIF_2000064 2 ;
@@ -15407,8 +15360,8 @@ slaif:ONTOAIF_5010227 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_193" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002004,
@@ -15429,8 +15382,8 @@ slaif:ONTOAIF_5010228 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_194" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -15447,8 +15400,8 @@ slaif:ONTOAIF_5010229 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_195" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
         ontoaif:ONTOAIF_3002006 ;
@@ -15464,8 +15417,8 @@ slaif:ONTOAIF_5010230 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000012 ;
     rdfs:label "Service_Offering_196" ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000042 language:ENG,
         language:SLV ;
     ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001,
@@ -15528,8 +15481,8 @@ slaif:ONTOAIF_5010466 a owl:NamedIndividual,
     ontoaif:ONTOAIF_0000011 slaif:ONTOAIF_5010349,
         slaif:ONTOAIF_5010456 ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003022 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15547,8 +15500,8 @@ slaif:ONTOAIF_5010467 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000004 ;
     rdfs:label "Service_Offering_02"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15566,8 +15519,8 @@ slaif:ONTOAIF_5010468 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000004 ;
     rdfs:label "Service_Offering_03"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15585,8 +15538,8 @@ slaif:ONTOAIF_5010469 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000004 ;
     rdfs:label "Service_Offering_04"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15603,8 +15556,8 @@ slaif:ONTOAIF_5010470 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000004 ;
     rdfs:label "Service_Offering_05"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007004,
@@ -15622,9 +15575,9 @@ slaif:ONTOAIF_5010471 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_06"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460,
-        slaif:ONTOAIF_5010461 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000098,
+        aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15641,8 +15594,8 @@ slaif:ONTOAIF_5010472 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_07"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15661,8 +15614,8 @@ slaif:ONTOAIF_5010473 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000002 ;
     rdfs:label "Service_Offering_08"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15679,8 +15632,8 @@ slaif:ONTOAIF_5010474 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_09"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -15696,8 +15649,8 @@ slaif:ONTOAIF_5010475 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_10"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -15715,8 +15668,8 @@ slaif:ONTOAIF_5010476 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_11"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007003,
@@ -16382,8 +16335,8 @@ slaif:ONTOAIF_5010560 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000008 ;
     rdfs:label "Service_Offering_12"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010462 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000102,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003013 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -16399,8 +16352,8 @@ slaif:ONTOAIF_5010561 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_31"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16419,8 +16372,8 @@ slaif:ONTOAIF_5010562 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_32"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16438,8 +16391,8 @@ slaif:ONTOAIF_5010563 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_33"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16457,8 +16410,8 @@ slaif:ONTOAIF_5010564 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_36"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16476,8 +16429,8 @@ slaif:ONTOAIF_5010565 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_37"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003022 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16495,8 +16448,8 @@ slaif:ONTOAIF_5010566 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_38"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003002 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16514,8 +16467,8 @@ slaif:ONTOAIF_5010567 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_39"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16537,8 +16490,8 @@ slaif:ONTOAIF_5010568 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_40"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16558,8 +16511,8 @@ slaif:ONTOAIF_5010569 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_41"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -16575,8 +16528,8 @@ slaif:ONTOAIF_5010570 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_42"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003020 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16593,8 +16546,8 @@ slaif:ONTOAIF_5010571 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_43"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16613,8 +16566,8 @@ slaif:ONTOAIF_5010572 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_44"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002 ;
@@ -16630,8 +16583,8 @@ slaif:ONTOAIF_5010573 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_45"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003014 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16650,8 +16603,8 @@ slaif:ONTOAIF_5010574 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_46"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010459 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000101,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -16669,8 +16622,8 @@ slaif:ONTOAIF_5010575 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000019 ;
     rdfs:label "Service_Offering_47"@en ;
     ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
-    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302,
-        slaif:ONTOAIF_5010460 ;
+    ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000099,
+        aifcab:ONTOAIF_1000302 ;
     ontoaif:ONTOAIF_2000044 ontoaif:ONTOAIF_3003008 ;
     ontoaif:ONTOAIF_2000052 pstatus:DEVELOPMENT ;
     ontoaif:ONTOAIF_2000054 ontoaif:ONTOAIF_3007002,
@@ -20485,21 +20438,6 @@ slaif:ONTOAIF_5010437 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000021 ;
     rdfs:label "Živa Štebljaj" .
 
-slaif:ONTOAIF_5010453 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Chamber of Commerce and Industry of Slovenia"@en,
-        "Gospodarska zbornica Slovenije"@sl ;
-    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010334 ;
-    ontoaif:ONTOAIF_0000015 "GZS" .
-
-slaif:ONTOAIF_5010464 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "University of Nova Gorica"@en,
-        "Univerza v Novi Gorici"@sl ;
-    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010361,
-        slaif:ONTOAIF_5010412 ;
-    ontoaif:ONTOAIF_0000015 "UNG" .
-
 obo:BFO_0000001 a owl:Class ;
     rdfs:label "entity"@en ;
     obo:BFO_0000179 "entity" ;
@@ -20615,6 +20553,27 @@ ontoaif:ONTOAIF_3007005 a owl:NamedIndividual ;
     skos:inScheme ontoaif:ONTOAIF_3007000 ;
     ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-students (Students)"@en ;
     ontoaif:ONTOAIF_2000086 "skos:exactMatch. EOSC field targetUsers. Same definition (persons studying at a university or higher education)."@en .
+
+aifcab:ONTOAIF_1000104 a owl:NamedIndividual,
+        ontoaif:ONTOAIF_0000002 ;
+    rdfs:label "University of Nova Gorica"@en,
+        "Univerza v Novi Gorici"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
+    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010361,
+        slaif:ONTOAIF_5010412 ;
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000506 ;
+    ontoaif:ONTOAIF_0000015 "UNG" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
+
+aifcab:ONTOAIF_1000106 a owl:NamedIndividual,
+        ontoaif:ONTOAIF_0000002 ;
+    rdfs:label "Chamber of Commerce and Industry of Slovenia"@en,
+        "Gospodarska zbornica Slovenije"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
+    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010334 ;
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000508 ;
+    ontoaif:ONTOAIF_0000015 "GZS" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
 
 aifcab:ONTOAIF_1000395 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000020 ;
@@ -20840,14 +20799,6 @@ slaif:ONTOAIF_5010428 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000021 ;
     rdfs:label "Uroš Mlakar" .
 
-slaif:ONTOAIF_5010439 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Academic and Research Network of Slovenia"@en,
-        "Akademska in raziskovalna mreža Slovenije"@sl ;
-    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010378,
-        slaif:ONTOAIF_5010381 ;
-    ontoaif:ONTOAIF_0000015 "ARNES" .
-
 country:HUN a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000005 ;
     rdfs:label "Hungary"@en,
@@ -20914,6 +20865,17 @@ obo:IAO_0000225 a owl:Class ;
     rdfs:subClassOf obo:IAO_0000102 ;
     owl:equivalentClass [ a owl:Class ;
             owl:oneOf ( obo:IAO_0000103 obo:IAO_0000226 obo:IAO_0000227 obo:IAO_0000228 obo:IAO_0000229 obo:OMO_0001000 ) ] .
+
+aifcab:ONTOAIF_1000100 a owl:NamedIndividual,
+        ontoaif:ONTOAIF_0000002 ;
+    rdfs:label "Academic and Research Network of Slovenia"@en,
+        "Akademska in raziskovalna mreža Slovenije"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
+    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010378,
+        slaif:ONTOAIF_5010381 ;
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000502 ;
+    ontoaif:ONTOAIF_0000015 "ARNES" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
 
 slaif:ONTOAIF_5010345 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000021 ;
@@ -21126,28 +21088,6 @@ slaif:ONTOAIF_5010385 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000021 ;
     rdfs:label "Marko Tkalčič" .
 
-slaif:ONTOAIF_5010461 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Institute of Information Science"@en,
-        "Institut informacijskih znanosti"@sl ;
-    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010347,
-        slaif:ONTOAIF_5010353,
-        slaif:ONTOAIF_5010410,
-        slaif:ONTOAIF_5010411,
-        slaif:ONTOAIF_5010422,
-        slaif:ONTOAIF_5010436 ;
-    ontoaif:ONTOAIF_0000015 "IZUM" .
-
-slaif:ONTOAIF_5010463 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "University of Novo Mesto, Faculty of Information Studies"@en,
-        "Univerza v Novem mestu, Fakulteta za informacijske študije"@sl ;
-    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010338,
-        slaif:ONTOAIF_5010405,
-        slaif:ONTOAIF_5010409,
-        slaif:ONTOAIF_5010418 ;
-    ontoaif:ONTOAIF_0000015 "UNM FIŠ" .
-
 <urn:swrl:var#e> a ns1:Variable .
 
 country:LTU a owl:NamedIndividual,
@@ -21282,6 +21222,34 @@ ontoaif:ONTOAIF_3007007 a owl:NamedIndividual ;
     skos:inScheme ontoaif:ONTOAIF_3007000 ;
     ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-research_infrastructure_managers (Research Infrastructure Managers)"@en ;
     ontoaif:ONTOAIF_2000086 "skos:relatedMatch. EOSC field targetUsers. Staff who operate HPC systems; nearest EOSC values are Research Infrastructure Managers or Providers."@en .
+
+aifcab:ONTOAIF_1000098 a owl:NamedIndividual,
+        ontoaif:ONTOAIF_0000002 ;
+    rdfs:label "Institute of Information Science"@en,
+        "Institut informacijskih znanosti"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
+    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010347,
+        slaif:ONTOAIF_5010353,
+        slaif:ONTOAIF_5010410,
+        slaif:ONTOAIF_5010411,
+        slaif:ONTOAIF_5010422,
+        slaif:ONTOAIF_5010436 ;
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000500 ;
+    ontoaif:ONTOAIF_0000015 "IZUM" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
+
+aifcab:ONTOAIF_1000103 a owl:NamedIndividual,
+        ontoaif:ONTOAIF_0000002 ;
+    rdfs:label "University of Novo Mesto, Faculty of Information Studies"@en,
+        "Univerza v Novem mestu, Fakulteta za informacijske študije"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
+    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010338,
+        slaif:ONTOAIF_5010405,
+        slaif:ONTOAIF_5010409,
+        slaif:ONTOAIF_5010418 ;
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000505 ;
+    ontoaif:ONTOAIF_0000015 "FIS" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
 
 country:CYP a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000005 ;
@@ -21456,24 +21424,6 @@ slaif:ONTOAIF_5010330 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000021 ;
     rdfs:label "Aleš Pevc" .
 
-slaif:ONTOAIF_5010454 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Technology park Ljubljana"@en,
-        "Tehnološki park Ljubljana"@sl ;
-    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010330 ;
-    ontoaif:ONTOAIF_0000015 "TP LJ" .
-
-slaif:ONTOAIF_5010465 a owl:NamedIndividual,
-        ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "University of Primorska"@en,
-        "Univerza na Primorskem"@sl ;
-    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010335,
-        slaif:ONTOAIF_5010359,
-        slaif:ONTOAIF_5010385,
-        slaif:ONTOAIF_5010419,
-        slaif:ONTOAIF_5010429 ;
-    ontoaif:ONTOAIF_0000015 "UP" .
-
 <urn:swrl:var#d> a ns1:Variable .
 
 country:DEU a owl:NamedIndividual,
@@ -21511,6 +21461,30 @@ ontoaif:ONTOAIF_2000010 a owl:Class ;
             owl:allValuesFrom ontoaif:ONTOAIF_2000021 ;
             owl:onProperty ontoaif:ONTOAIF_0000007 ],
         obo:BFO_0000027 .
+
+aifcab:ONTOAIF_1000105 a owl:NamedIndividual,
+        ontoaif:ONTOAIF_0000002 ;
+    rdfs:label "University of Primorska"@en,
+        "Univerza na Primorskem"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
+    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010335,
+        slaif:ONTOAIF_5010359,
+        slaif:ONTOAIF_5010385,
+        slaif:ONTOAIF_5010419,
+        slaif:ONTOAIF_5010429 ;
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000507 ;
+    ontoaif:ONTOAIF_0000015 "UP" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
+
+aifcab:ONTOAIF_1000107 a owl:NamedIndividual,
+        ontoaif:ONTOAIF_0000002 ;
+    rdfs:label "Technology park Ljubljana"@en,
+        "Tehnološki park Ljubljana"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
+    ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010330 ;
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000509 ;
+    ontoaif:ONTOAIF_0000015 "TPLJ" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
 
 country:AUT a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000005 ;
@@ -21597,7 +21571,7 @@ ontoaif:ONTOAIF_0000020 a owl:Class ;
     obo:IAO_0000114 obo:IAO_0000125 ;
     obo:IAO_0000115 "An AI factory network node that operates no AI factory optimised supercomputer."@en ;
     obo:IAO_0000116 "Each antenna is a party to at least one antenna agreement with an AI factory (restriction: inverse of 'has party' some antenna agreement), through which it gives access to that factory's supercomputer. The EuroHPC call requires 'a (pre-agreed) association with an established AI Factory', and the antenna 'will also have to ensure access to supercomputing resources from an established AI Factory'. Several antennas are linked to more than one AI factory, e.g. BE-AIFA (Belgium) with LUMI and JUPITER, and HEARTS (Switzerland) with LUMI, BSC, the Sweden AI Factory and IT4LIA. The link is formalised in a Memorandum of Understanding that antennas and their linked AI factories were to sign by mid-2026; the antenna agreement corresponds to that MoU. Hence 'at least one', not 'exactly one'. Sources (checked 2026-11-13): https://eurohpc-ju.europa.eu/call-selection-entities-or-consortia-entities-establish-ai-factory-antennas-linked-selected-ai_en ; https://www.eurohpc-ju.europa.eu/ai-factory-antennas_en ; https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-ai-factory-antennas-broaden-ai-factories-initiative-2025-10-13_en"@en ;
-    rdfs:comment "An antenna may run smaller-scale AI computing resources of its own (e.g. for fine-tuning, testing and validation; AIFA-ICE has a small test system, HunAIFA uses the local HUN-REN Cloud). Such systems must not be typed as 'AI factory optimised supercomputer': a node asserted to be an antenna would then make the ontology inconsistent, and an unasserted node would be classified as an AI factory."@en ;
+    rdfs:comment "An antenna may run smaller-scale AI computing resources of its own (e.g. for fine-tuning, testing and validation; AIFA-ICE has a small test system, HunAIFA uses the local HUN-REN Cloud). Such systems must not be typed as 'AI factory optimised supercomputer': a node asserted to be an antenna would then make the ontology inconsistent."@en ;
     rdfs:isDefinedBy ontoaif:core ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty [ owl:inverseOf ontoaif:ONTOAIF_0000009 ] ;
@@ -21952,10 +21926,11 @@ ontoaif:ONTOAIF_3007006 a owl:NamedIndividual ;
     ontoaif:ONTOAIF_2000085 "EOSC EU Node Service: targetUsers = target_user-businesses (Businesses)"@en ;
     ontoaif:ONTOAIF_2000086 "skos:broadMatch. EOSC field targetUsers. SMEs are businesses; EOSC has no SME value, so Businesses is the broader value."@en .
 
-slaif:ONTOAIF_5010459 a owl:NamedIndividual,
+aifcab:ONTOAIF_1000101 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
     rdfs:label "University of Ljubljana"@en,
         "Univerza v Ljubljani"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010327,
         slaif:ONTOAIF_5010331,
         slaif:ONTOAIF_5010341,
@@ -21979,12 +21954,15 @@ slaif:ONTOAIF_5010459 a owl:NamedIndividual,
         slaif:ONTOAIF_5010424,
         slaif:ONTOAIF_5010427,
         slaif:ONTOAIF_5010437 ;
-    ontoaif:ONTOAIF_0000015 "UL" .
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000503 ;
+    ontoaif:ONTOAIF_0000015 "UL" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
 
-slaif:ONTOAIF_5010462 a owl:NamedIndividual,
+aifcab:ONTOAIF_1000102 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
     rdfs:label "University of Maribor"@en,
         "Univerza v Mariboru"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010329,
         slaif:ONTOAIF_5010337,
         slaif:ONTOAIF_5010343,
@@ -22004,7 +21982,9 @@ slaif:ONTOAIF_5010462 a owl:NamedIndividual,
         slaif:ONTOAIF_5010432,
         slaif:ONTOAIF_5010434,
         slaif:ONTOAIF_5010435 ;
-    ontoaif:ONTOAIF_0000015 "UM" .
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000504 ;
+    ontoaif:ONTOAIF_0000015 "UM" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
 
 spdx:CC-BY-4.0 a owl:NamedIndividual,
         ontoaif:ONTOAIF_2000017 ;
@@ -22061,10 +22041,11 @@ ontoaif:ONTOAIF_0000039 a owl:Class ;
     skos:broadMatch eurio:OrganisationRole ;
     skos:definition "Legal entity other than a subcontractor which is affiliated or legally linked to a participant. The entity carries out work under the conditions laid down in the Grant Agreement, supplies goods or provides services for the action, but did not sign the Grant Agreement. A third party abides by the rules applicable to its related participant under the Grant Agreement with regard to eligibility of costs and control of expenditure."@en .
 
-slaif:ONTOAIF_5010460 a owl:NamedIndividual,
+aifcab:ONTOAIF_1000099 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
     rdfs:label "Jožef Stefan Institute"@en,
         "Institut Jožef Stefan"@sl ;
+    dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010328,
         slaif:ONTOAIF_5010332,
         slaif:ONTOAIF_5010333,
@@ -22092,7 +22073,9 @@ slaif:ONTOAIF_5010460 a owl:NamedIndividual,
         slaif:ONTOAIF_5010421,
         slaif:ONTOAIF_5010426,
         slaif:ONTOAIF_5010431 ;
-    ontoaif:ONTOAIF_0000015 "JSI" .
+    ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000501 ;
+    ontoaif:ONTOAIF_0000015 "JSI (IJS)" ;
+    ontoaif:ONTOAIF_0000031 country:SVN .
 
 ontoaif:ONTOAIF_3007002 a owl:NamedIndividual ;
     rdfs:label "Industry"@en ;
@@ -22314,10 +22297,28 @@ ontoaif:ONTOAIF_2000017 a owl:Class ;
     rdfs:subClassOf obo:IAO_0000033 .
 
 [] a owl:Axiom ;
-    rdfs:comment "Both relate a resource to a language of it, with values from the EU language authority table as in DCAT-AP. dcterms:language is broader: any resource, here only service offerings (added 2026-12-01)."@en ;
-    owl:annotatedProperty skos:broadMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_2000042 ;
-    owl:annotatedTarget dcterms:language .
+    rdfs:comment "Former IRI: the Library of Congress ISO 639-1 scheme, replaced by this table on 2026-11-20."@en ;
+    owl:annotatedProperty skos:exactMatch ;
+    owl:annotatedSource <http://publications.europa.eu/resource/authority/language> ;
+    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1> .
+
+[] a owl:Axiom ;
+    rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ;
+    owl:annotatedProperty skos:exactMatch ;
+    owl:annotatedSource language:ENG ;
+    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/en> .
+
+[] a owl:Axiom ;
+    rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ;
+    owl:annotatedProperty skos:exactMatch ;
+    owl:annotatedSource language:HRV ;
+    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/hr> .
+
+[] a owl:Axiom ;
+    rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ;
+    owl:annotatedProperty skos:exactMatch ;
+    owl:annotatedSource language:SLV ;
+    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/sl> .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 <http://data.europa.eu/eli/reg/2024/1732/oj> ;
@@ -22372,147 +22373,6 @@ ontoaif:ONTOAIF_2000017 a owl:Class ;
     owl:annotatedProperty skos:definition ;
     owl:annotatedSource ontoaif:ONTOAIF_0000039 ;
     owl:annotatedTarget "Legal entity other than a subcontractor which is affiliated or legally linked to a participant. The entity carries out work under the conditions laid down in the Grant Agreement, supplies goods or provides services for the action, but did not sign the Grant Agreement. A third party abides by the rules applicable to its related participant under the Grant Agreement with regard to eligibility of costs and control of expenditure."@en .
-
-[] a owl:Axiom ;
-    rdfs:comment "The projects of the core ABox are CORDIS projects (EURIO Project). OntoAIF core: a COB planned process."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000003 ;
-    owl:annotatedTarget eurio:Project .
-
-[] a owl:Axiom ;
-    rdfs:comment "Both: the date on which an entity starts (projects, roles)."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000036 ;
-    owl:annotatedTarget eurio:startDate .
-
-[] a owl:Axiom ;
-    rdfs:comment "Both: the date on which an entity ends."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000037 ;
-    owl:annotatedTarget eurio:endDate .
-
-[] a owl:Axiom ;
-    rdfs:comment "EURIO locates the site of an organization in an administrative area (organisation hasSite site, site hasGeographicalLocation country); OntoAIF core locates the organization in the country directly."@en ;
-    owl:annotatedProperty skos:relatedMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000031 ;
-    owl:annotatedTarget eurio:hasGeographicalLocation .
-
-[] a owl:Axiom ;
-    rdfs:comment "EURIO relates an organisation role to the project it is involved in; OntoAIF core relates the project to the consortium member role it realizes (the inverse direction). Moved here 2026-12-01 from 'is role in' (dropped)."@en ;
-    owl:annotatedProperty skos:relatedMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000040 ;
-    owl:annotatedTarget eurio:isInvolvedIn .
-
-[] a owl:Axiom ;
-    rdfs:comment "Same organizations as the CORDIS participants; EURIO limits Organisation to those that take part in CORDIS projects."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000002 ;
-    owl:annotatedTarget eurio:Organisation .
-
-[] a owl:Axiom ;
-    rdfs:comment "EURIO Country is an administrative area; OntoAIF core: a BFO site. Both use countries of the EU country authority table in practice."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000005 ;
-    owl:annotatedTarget eurio:Country .
-
-[] a owl:Axiom ;
-    rdfs:comment "Same role pattern: a role of an organization (eurio:isRoleOf) in a project (eurio:isInvolvedIn). OntoAIF core places the role in the consortium that carries out the project. EURIO gives the kind of role as a string (eurio:roleLabel)."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000027 ;
-    owl:annotatedTarget eurio:OrganisationRole .
-
-[] a owl:Axiom ;
-    rdfs:comment "Corresponds to an eurio:OrganisationRole with eurio:roleLabel 'associatedPartner' (checked in the CORDIS SPARQL endpoint 2026-11-16)."@en ;
-    owl:annotatedProperty skos:broadMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000038 ;
-    owl:annotatedTarget eurio:OrganisationRole .
-
-[] a owl:Axiom ;
-    rdfs:comment "Corresponds to an eurio:OrganisationRole with eurio:roleLabel 'thirdParty' (checked in the CORDIS SPARQL endpoint 2026-11-16)."@en ;
-    owl:annotatedProperty skos:broadMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000039 ;
-    owl:annotatedTarget eurio:OrganisationRole .
-
-[] a owl:Axiom ;
-    rdfs:comment "Relates an organization to the roles it takes. OntoAIF core 'has role' is a subproperty of RO has role."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000010 ;
-    owl:annotatedTarget eurio:hasRole .
-
-[] a owl:Axiom ;
-    rdfs:comment "Relates a role to the organization that has it."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000014 ;
-    owl:annotatedTarget eurio:isRoleOf .
-
-[] a owl:Axiom ;
-    rdfs:comment "EURIO: project is funded by a grant; OntoAIF core: consortium is funded by a project."@en ;
-    owl:annotatedProperty skos:relatedMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000034 ;
-    owl:annotatedTarget eurio:isFundedBy .
-
-[] a owl:Axiom ;
-    rdfs:comment "Both are legally recognised organizations; ORG treats them as agents, OntoAIF core as BFO object aggregates."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000002 ;
-    owl:annotatedTarget org:FormalOrganization .
-
-[] a owl:Axiom ;
-    rdfs:comment "ORG: a collaboration between two or more organizations such as a project, not itself a legal entity. Matches the consortium of a node's project; ORG treats it as an agent."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000024 ;
-    owl:annotatedTarget org:OrganizationalCollaboration .
-
-[] a owl:Axiom ;
-    rdfs:comment "One role per organization and consortium, as one org:Membership per agent and organization. OntoAIF core: a BFO role borne by the organization; ORG: an n-ary relation record. The kind of membership (host, participant, ...) corresponds to org:role."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000027 ;
-    owl:annotatedTarget org:Membership .
-
-[] a owl:Axiom ;
-    rdfs:comment "Links the membership (role) to the organization that is the member."@en ;
-    owl:annotatedProperty skos:closeMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000014 ;
-    owl:annotatedTarget org:member .
-
-[] a owl:Axiom ;
-    rdfs:comment "org:hasMember relates an organization to a member; 'has member' relates any collection to a member."@en ;
-    owl:annotatedProperty skos:narrowMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000007 ;
-    owl:annotatedTarget org:hasMember .
-
-[] a owl:Axiom ;
-    rdfs:comment "ORG gives the period of a membership as a time interval (memberDuring); OntoAIF core gives its start and end date."@en ;
-    owl:annotatedProperty skos:relatedMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000036 ;
-    owl:annotatedTarget org:memberDuring .
-
-[] a owl:Axiom ;
-    rdfs:comment "See 'has start date'."@en ;
-    owl:annotatedProperty skos:relatedMatch ;
-    owl:annotatedSource ontoaif:ONTOAIF_0000037 ;
-    owl:annotatedTarget org:memberDuring .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue false ;
-            owl:onProperty ontoaif:ONTOAIF_2000091 ] ;
-    owl:hasValue pstatus:DEVELOPMENT ;
-    owl:onProperty ontoaif:ONTOAIF_2000052 .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue true ;
-            owl:onProperty ontoaif:ONTOAIF_2000091 ] ;
-    owl:hasValue pstatus:PRODUCTION ;
-    owl:onProperty ontoaif:ONTOAIF_2000052 .
-
-[] a owl:Restriction ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue false ;
-            owl:onProperty ontoaif:ONTOAIF_2000091 ] ;
-    owl:hasValue pstatus:PRODUCT_CONCEPT ;
-    owl:onProperty ontoaif:ONTOAIF_2000052 .
 
 [] a owl:AllDifferent ;
     owl:distinctMembers ( obo:IAO_0000120 obo:IAO_0000121 obo:IAO_0000122 obo:IAO_0000123 obo:IAO_0000124 obo:IAO_0000125 obo:IAO_0000423 obo:IAO_0000428 ) .
@@ -23006,26 +22866,149 @@ ontoaif:ONTOAIF_2000017 a owl:Class ;
     owl:annotatedTarget "(forall (x) (if (and (Entity x) (exists (y t) (and (MaterialEntity y) (continuantPartOfAt y x t)))) (MaterialEntity x))) // axiom label in BFO2 CLIF: [020-002] " .
 
 [] a owl:Axiom ;
-    rdfs:comment "Former IRI: the Library of Congress ISO 639-1 scheme, replaced by this table on 2026-11-20."@en ;
-    owl:annotatedProperty skos:exactMatch ;
-    owl:annotatedSource <http://publications.europa.eu/resource/authority/language> ;
-    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1> .
+    rdfs:comment "Both are legally recognised organizations; ORG treats them as agents, OntoAIF core as BFO object aggregates."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000002 ;
+    owl:annotatedTarget org:FormalOrganization .
 
 [] a owl:Axiom ;
-    rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ;
-    owl:annotatedProperty skos:exactMatch ;
-    owl:annotatedSource language:ENG ;
-    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/en> .
+    rdfs:comment "ORG: a collaboration between two or more organizations such as a project, not itself a legal entity. Matches the consortium of a node's project; ORG treats it as an agent."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000024 ;
+    owl:annotatedTarget org:OrganizationalCollaboration .
 
 [] a owl:Axiom ;
-    rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ;
-    owl:annotatedProperty skos:exactMatch ;
-    owl:annotatedSource language:HRV ;
-    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/hr> .
+    rdfs:comment "One role per organization and consortium, as one org:Membership per agent and organization. OntoAIF core: a BFO role borne by the organization; ORG: an n-ary relation record. The kind of membership (host, participant, ...) corresponds to org:role."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000027 ;
+    owl:annotatedTarget org:Membership .
 
 [] a owl:Axiom ;
-    rdfs:comment "Former IRI: Library of Congress ISO 639-1 IRI of the same language (replaced by the EU table IRI on 2026-11-20)."@en ;
-    owl:annotatedProperty skos:exactMatch ;
-    owl:annotatedSource language:SLV ;
-    owl:annotatedTarget <http://id.loc.gov/vocabulary/iso639-1/sl> .
+    rdfs:comment "Links the membership (role) to the organization that is the member."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000014 ;
+    owl:annotatedTarget org:member .
+
+[] a owl:Axiom ;
+    rdfs:comment "org:hasMember relates an organization to a member; 'has member' relates any collection to a member."@en ;
+    owl:annotatedProperty skos:narrowMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000007 ;
+    owl:annotatedTarget org:hasMember .
+
+[] a owl:Axiom ;
+    rdfs:comment "ORG gives the period of a membership as a time interval (memberDuring); OntoAIF core gives its start and end date."@en ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000036 ;
+    owl:annotatedTarget org:memberDuring .
+
+[] a owl:Axiom ;
+    rdfs:comment "See 'has start date'."@en ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000037 ;
+    owl:annotatedTarget org:memberDuring .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue false ;
+            owl:onProperty ontoaif:ONTOAIF_2000091 ] ;
+    owl:hasValue pstatus:DEVELOPMENT ;
+    owl:onProperty ontoaif:ONTOAIF_2000052 .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue true ;
+            owl:onProperty ontoaif:ONTOAIF_2000091 ] ;
+    owl:hasValue pstatus:PRODUCTION ;
+    owl:onProperty ontoaif:ONTOAIF_2000052 .
+
+[] a owl:Restriction ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue false ;
+            owl:onProperty ontoaif:ONTOAIF_2000091 ] ;
+    owl:hasValue pstatus:PRODUCT_CONCEPT ;
+    owl:onProperty ontoaif:ONTOAIF_2000052 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Both relate a resource to a language of it, with values from the EU language authority table as in DCAT-AP. dcterms:language is broader: any resource, here only service offerings (added 2026-12-01)."@en ;
+    owl:annotatedProperty skos:broadMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_2000042 ;
+    owl:annotatedTarget dcterms:language .
+
+[] a owl:Axiom ;
+    rdfs:comment "The projects of the core ABox are CORDIS projects (EURIO Project). OntoAIF core: a COB planned process."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000003 ;
+    owl:annotatedTarget eurio:Project .
+
+[] a owl:Axiom ;
+    rdfs:comment "Both: the date on which an entity starts (projects, roles)."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000036 ;
+    owl:annotatedTarget eurio:startDate .
+
+[] a owl:Axiom ;
+    rdfs:comment "Both: the date on which an entity ends."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000037 ;
+    owl:annotatedTarget eurio:endDate .
+
+[] a owl:Axiom ;
+    rdfs:comment "EURIO locates the site of an organization in an administrative area (organisation hasSite site, site hasGeographicalLocation country); OntoAIF core locates the organization in the country directly."@en ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000031 ;
+    owl:annotatedTarget eurio:hasGeographicalLocation .
+
+[] a owl:Axiom ;
+    rdfs:comment "EURIO relates an organisation role to the project it is involved in; OntoAIF core relates the project to the consortium member role it realizes (the inverse direction). Moved here 2026-12-01 from 'is role in' (dropped)."@en ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000040 ;
+    owl:annotatedTarget eurio:isInvolvedIn .
+
+[] a owl:Axiom ;
+    rdfs:comment "Same organizations as the CORDIS participants; EURIO limits Organisation to those that take part in CORDIS projects."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000002 ;
+    owl:annotatedTarget eurio:Organisation .
+
+[] a owl:Axiom ;
+    rdfs:comment "EURIO Country is an administrative area; OntoAIF core: a BFO site. Both use countries of the EU country authority table in practice."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000005 ;
+    owl:annotatedTarget eurio:Country .
+
+[] a owl:Axiom ;
+    rdfs:comment "Same role pattern: a role of an organization (eurio:isRoleOf) in a project (eurio:isInvolvedIn). OntoAIF core places the role in the consortium that carries out the project. EURIO gives the kind of role as a string (eurio:roleLabel)."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000027 ;
+    owl:annotatedTarget eurio:OrganisationRole .
+
+[] a owl:Axiom ;
+    rdfs:comment "Corresponds to an eurio:OrganisationRole with eurio:roleLabel 'associatedPartner' (checked in the CORDIS SPARQL endpoint 2026-11-16)."@en ;
+    owl:annotatedProperty skos:broadMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000038 ;
+    owl:annotatedTarget eurio:OrganisationRole .
+
+[] a owl:Axiom ;
+    rdfs:comment "Corresponds to an eurio:OrganisationRole with eurio:roleLabel 'thirdParty' (checked in the CORDIS SPARQL endpoint 2026-11-16)."@en ;
+    owl:annotatedProperty skos:broadMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000039 ;
+    owl:annotatedTarget eurio:OrganisationRole .
+
+[] a owl:Axiom ;
+    rdfs:comment "Relates an organization to the roles it takes. OntoAIF core 'has role' is a subproperty of RO has role."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000010 ;
+    owl:annotatedTarget eurio:hasRole .
+
+[] a owl:Axiom ;
+    rdfs:comment "Relates a role to the organization that has it."@en ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000014 ;
+    owl:annotatedTarget eurio:isRoleOf .
+
+[] a owl:Axiom ;
+    rdfs:comment "EURIO: project is funded by a grant; OntoAIF core: consortium is funded by a project."@en ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedSource ontoaif:ONTOAIF_0000034 ;
+    owl:annotatedTarget eurio:isFundedBy .
 

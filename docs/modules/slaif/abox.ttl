@@ -12,76 +12,16 @@
 @base <https://w3id.org/ontoaif/slaif/abox> .
 
 <https://w3id.org/ontoaif/slaif/abox> rdf:type owl:Ontology ;
-                                   owl:versionIRI <https://w3id.org/ontoaif/slaif/abox/0.1.0> ;
-                                   owl:imports <https://w3id.org/ontoaif/core-abox/0.2.0> ,
-                                               <https://w3id.org/ontoaif/node/0.1.0> ;
+                                   owl:versionIRI <https://w3id.org/ontoaif/slaif/abox/0.2.0> ;
+                                   owl:imports <https://w3id.org/ontoaif/core-abox/0.2.1> ,
+                                               <https://w3id.org/ontoaif/node/0.1.1> ;
                                    dcterms:description "The individuals of the Slovenian AI Factory (SLAIF): its service offerings with their specifications, versions, availabilities and agreements, its organizations, departments and people, and their roles."@en ;
                                    rdfs:label "SLAIF ABox"@en ;
-                                   owl:versionInfo "0.1.0" .
+                                   owl:versionInfo "0.2.0" .
 
 #################################################################
 #    Individuals
 #################################################################
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000098
-aifcab:ONTOAIF_1000098 owl:sameAs slaif:ONTOAIF_5010461 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010461
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000099
-aifcab:ONTOAIF_1000099 owl:sameAs slaif:ONTOAIF_5010460 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010460
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000100
-aifcab:ONTOAIF_1000100 owl:sameAs slaif:ONTOAIF_5010439 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010439
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000101
-aifcab:ONTOAIF_1000101 owl:sameAs slaif:ONTOAIF_5010459 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010459
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000102
-aifcab:ONTOAIF_1000102 owl:sameAs slaif:ONTOAIF_5010462 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010462
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000103
-aifcab:ONTOAIF_1000103 owl:sameAs slaif:ONTOAIF_5010463 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010463
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000104
-aifcab:ONTOAIF_1000104 owl:sameAs slaif:ONTOAIF_5010464 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010464
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000105
-aifcab:ONTOAIF_1000105 owl:sameAs slaif:ONTOAIF_5010465 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010465
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000106
-aifcab:ONTOAIF_1000106 owl:sameAs slaif:ONTOAIF_5010453 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010453
-
-###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000107
-aifcab:ONTOAIF_1000107 owl:sameAs slaif:ONTOAIF_5010454 .
-
-
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010454
 
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010000
 slaif:ONTOAIF_5010000 rdf:type owl:NamedIndividual ,
@@ -95,7 +35,7 @@ slaif:ONTOAIF_5010000 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010491 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006007 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/data-management-sharing-services-connectors-for-trusted-sharing/"^^xsd:anyURI ;
@@ -114,7 +54,7 @@ slaif:ONTOAIF_5010001 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010492 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ,
                                   ontoaif:ONTOAIF_3006005 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
@@ -136,7 +76,7 @@ slaif:ONTOAIF_5010002 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010493 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/data-processing-services/"^^xsd:anyURI ;
@@ -157,7 +97,7 @@ slaif:ONTOAIF_5010003 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010494 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ,
                                   ontoaif:ONTOAIF_3006006 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ,
@@ -179,7 +119,7 @@ slaif:ONTOAIF_5010004 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010495 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006006 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/facebook-pe-video-with-slovenian-annotations/"^^xsd:anyURI ;
@@ -200,7 +140,7 @@ slaif:ONTOAIF_5010005 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010496 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/fair-compliant-metadata-management-and-discovery-service/"^^xsd:anyURI ;
@@ -221,7 +161,7 @@ slaif:ONTOAIF_5010006 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010497 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010461 ;
+                                  aifcab:ONTOAIF_1000098 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/fast-parallel-storage/"^^xsd:anyURI ;
@@ -243,7 +183,7 @@ slaif:ONTOAIF_5010007 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010498 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/foundation-model-assisted-dataset-bootstrapping-from-uncurated-visual-data-auto-/"^^xsd:anyURI ;
@@ -265,7 +205,7 @@ slaif:ONTOAIF_5010008 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010499 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010461 ;
+                                  aifcab:ONTOAIF_1000098 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/hpc-accelerated-compute-service/"^^xsd:anyURI ;
@@ -286,7 +226,7 @@ slaif:ONTOAIF_5010009 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010500 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010461 ;
+                                  aifcab:ONTOAIF_1000098 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/hpc-compute-service/"^^xsd:anyURI ;
@@ -308,7 +248,7 @@ slaif:ONTOAIF_5010010 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010501 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/mid--and-long-term-storage/"^^xsd:anyURI ;
@@ -330,7 +270,7 @@ slaif:ONTOAIF_5010011 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010502 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/mid--and-long-term-s3-storage/"^^xsd:anyURI ;
@@ -351,7 +291,7 @@ slaif:ONTOAIF_5010012 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010503 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010461 ;
+                                  aifcab:ONTOAIF_1000098 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/monitoring-services/"^^xsd:anyURI ;
@@ -372,7 +312,7 @@ slaif:ONTOAIF_5010013 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010504 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/orchestration-services/"^^xsd:anyURI ;
@@ -393,7 +333,7 @@ slaif:ONTOAIF_5010014 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010505 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/synthetic-data-services/"^^xsd:anyURI ;
@@ -413,7 +353,7 @@ slaif:ONTOAIF_5010015 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010506 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/synthetic-genetic-material-data-generation/"^^xsd:anyURI ;
@@ -433,7 +373,7 @@ slaif:ONTOAIF_5010016 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010507 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/transformation-and-processing-pipeline-for-genetic-material-data/"^^xsd:anyURI ;
@@ -454,7 +394,7 @@ slaif:ONTOAIF_5010017 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010508 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/user-software-repository/"^^xsd:anyURI ;
@@ -476,7 +416,7 @@ slaif:ONTOAIF_5010018 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010512 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/adaptation-of-a-large-language-model-for-a-specfic-task-using-parameter-efficien/"^^xsd:anyURI ;
@@ -498,7 +438,7 @@ slaif:ONTOAIF_5010019 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010513 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/adaptation-of-a-large-language-model-for-sentiment-and-emotion-classification-us/"^^xsd:anyURI ;
@@ -518,7 +458,7 @@ slaif:ONTOAIF_5010020 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010526 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/GPL-3.0-or-later> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/visual-and-interactive-ai-workflows-orangeweb/"^^xsd:anyURI ;
@@ -539,7 +479,7 @@ slaif:ONTOAIF_5010021 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010527 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/GPL-3.0-or-later> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/visual-and-interactive-ai-workflows-orangeweb-for-green-transition/"^^xsd:anyURI ;
@@ -559,7 +499,7 @@ slaif:ONTOAIF_5010022 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010528 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/GPL-3.0-or-later> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/visual-and-interactive-ai-workflows-orangeweb-for-health-and-biotechnology/"^^xsd:anyURI ;
@@ -579,7 +519,7 @@ slaif:ONTOAIF_5010023 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010529 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ,
                                   <http://spdx.org/licenses/MIT> ;
@@ -601,7 +541,7 @@ slaif:ONTOAIF_5010024 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010530 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/agentic-rag-for-administration/"^^xsd:anyURI ;
@@ -622,7 +562,7 @@ slaif:ONTOAIF_5010025 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010531 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/ai-assisted-workflow-for-grading-scanned-handwritten-stem-exams/"^^xsd:anyURI ;
@@ -643,7 +583,7 @@ slaif:ONTOAIF_5010026 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010532 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/ai-based-human-pose-estimation-and-kinematic-analysis/"^^xsd:anyURI ;
@@ -664,7 +604,7 @@ slaif:ONTOAIF_5010027 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010533 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010463 ;
+                                  aifcab:ONTOAIF_1000103 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/ai-based-predictive-analytics-for-strategic-resource-and-trend-forecasting/"^^xsd:anyURI ;
@@ -685,7 +625,7 @@ slaif:ONTOAIF_5010028 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010534 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010464 ;
+                                  aifcab:ONTOAIF_1000104 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/ai-based-visual-defect-detection-and-quality-assessment-for-industrial-pro/"^^xsd:anyURI ;
@@ -705,7 +645,7 @@ slaif:ONTOAIF_5010029 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010535 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010463 ;
+                                  aifcab:ONTOAIF_1000103 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ,
                                   <http://spdx.org/licenses/MIT> ;
@@ -726,7 +666,7 @@ slaif:ONTOAIF_5010030 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010536 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
@@ -747,7 +687,7 @@ slaif:ONTOAIF_5010031 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010537 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/ai-for-health-and-biotechnology-ai-assisted-lab-blood-test-interpretation/"^^xsd:anyURI ;
@@ -767,7 +707,7 @@ slaif:ONTOAIF_5010032 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010538 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
@@ -788,7 +728,7 @@ slaif:ONTOAIF_5010033 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010539 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010463 ;
+                                  aifcab:ONTOAIF_1000103 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ,
                                   <http://spdx.org/licenses/MIT> ;
@@ -810,7 +750,7 @@ slaif:ONTOAIF_5010034 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010540 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/aida-agricultural-intelligence-and-decision-assistant/"^^xsd:anyURI ;
@@ -831,7 +771,7 @@ slaif:ONTOAIF_5010035 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010541 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010464 ;
+                                  aifcab:ONTOAIF_1000104 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/automated-classification-and-feature-extraction-for-experimental-materials/"^^xsd:anyURI ;
@@ -851,7 +791,7 @@ slaif:ONTOAIF_5010036 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010542 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/crop-growth-monitoring-and-analytics-services/"^^xsd:anyURI ;
@@ -872,7 +812,7 @@ slaif:ONTOAIF_5010037 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010543 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
@@ -892,7 +832,7 @@ slaif:ONTOAIF_5010038 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010544 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/energy-distribution-optimisation/"^^xsd:anyURI ;
@@ -912,7 +852,7 @@ slaif:ONTOAIF_5010039 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010545 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/foodyllm-ai-copilot-for-food-nutrition-intelligence/"^^xsd:anyURI ;
@@ -933,7 +873,7 @@ slaif:ONTOAIF_5010040 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010546 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/irradiance-prediction-service-for-energy-modelling/"^^xsd:anyURI ;
@@ -953,7 +893,7 @@ slaif:ONTOAIF_5010041 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010547 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/multi-label-classification-for-microbial-data/"^^xsd:anyURI ;
@@ -974,7 +914,7 @@ slaif:ONTOAIF_5010042 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010548 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/multilingual-idiom-semantic-search-and-translation-system/"^^xsd:anyURI ;
@@ -994,7 +934,7 @@ slaif:ONTOAIF_5010043 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010549 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/observable-cue-mental-health-risk-prediction-screening-toolbox/"^^xsd:anyURI ;
@@ -1014,7 +954,7 @@ slaif:ONTOAIF_5010044 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010550 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/open-model-for-slovenian-acoustic-prosody-annotation/"^^xsd:anyURI ;
@@ -1033,7 +973,7 @@ slaif:ONTOAIF_5010045 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010551 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/pre-and-post-surgery-primary-brain-tumour-volume-estimation/"^^xsd:anyURI ;
@@ -1055,7 +995,7 @@ slaif:ONTOAIF_5010046 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010552 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/rag-retrieval-augmented-generation-system-for-bees-and-beekeeping/"^^xsd:anyURI ;
@@ -1076,7 +1016,7 @@ slaif:ONTOAIF_5010047 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010553 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/rag-retrieval-augmented-generation-system-for-historical-computing-documentation/"^^xsd:anyURI ;
@@ -1097,7 +1037,7 @@ slaif:ONTOAIF_5010048 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010554 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/rag-retrieval-augmented-generation-system-for-student-information/"^^xsd:anyURI ;
@@ -1117,7 +1057,7 @@ slaif:ONTOAIF_5010049 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010555 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/services-for-evaluating-environmental-indices/"^^xsd:anyURI ;
@@ -1136,7 +1076,7 @@ slaif:ONTOAIF_5010050 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010556 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/svila-slovenian-vision-language-assistant/"^^xsd:anyURI ;
@@ -1155,7 +1095,7 @@ slaif:ONTOAIF_5010051 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010557 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/telecom-specific-multilingual-pii-detection-anonymization/"^^xsd:anyURI ;
@@ -1176,7 +1116,7 @@ slaif:ONTOAIF_5010052 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010558 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/usv-obstacle-detection-via-anomaly-detection/"^^xsd:anyURI ;
@@ -1198,7 +1138,7 @@ slaif:ONTOAIF_5010053 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010559 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/wind-flow-prediction-service-for-energy-modelling/"^^xsd:anyURI ;
@@ -2112,7 +2052,7 @@ slaif:ONTOAIF_5010135 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010461 ;
+                                  aifcab:ONTOAIF_1000098 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010347 ,
                                   slaif:ONTOAIF_5010353 ,
                                   slaif:ONTOAIF_5010410 ,
@@ -2137,7 +2077,7 @@ slaif:ONTOAIF_5010136 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001000 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010461 ;
+                                  aifcab:ONTOAIF_1000098 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010347 ,
                                   slaif:ONTOAIF_5010353 ,
                                   slaif:ONTOAIF_5010410 ,
@@ -2159,7 +2099,7 @@ slaif:ONTOAIF_5010137 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010453 ;
+                                  aifcab:ONTOAIF_1000106 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010334 ,
                                   slaif:ONTOAIF_5010384 ,
                                   slaif:ONTOAIF_5010394 ;
@@ -2178,7 +2118,7 @@ slaif:ONTOAIF_5010138 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010453 ;
+                                  aifcab:ONTOAIF_1000106 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010334 ,
                                   slaif:ONTOAIF_5010384 ,
                                   slaif:ONTOAIF_5010394 ;
@@ -2197,7 +2137,7 @@ slaif:ONTOAIF_5010139 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010453 ;
+                                  aifcab:ONTOAIF_1000106 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010334 ,
                                   slaif:ONTOAIF_5010384 ,
                                   slaif:ONTOAIF_5010394 ;
@@ -2215,7 +2155,7 @@ slaif:ONTOAIF_5010140 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010383 ;
                   ontoaif:ONTOAIF_2000064 2 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2233,7 +2173,7 @@ slaif:ONTOAIF_5010141 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010383 ;
                   ontoaif:ONTOAIF_2000064 2 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2251,7 +2191,7 @@ slaif:ONTOAIF_5010142 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010331 ,
                                   slaif:ONTOAIF_5010357 ,
                                   slaif:ONTOAIF_5010383 ,
@@ -2274,7 +2214,7 @@ slaif:ONTOAIF_5010143 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010331 ,
                                   slaif:ONTOAIF_5010357 ,
                                   slaif:ONTOAIF_5010383 ,
@@ -2301,7 +2241,7 @@ slaif:ONTOAIF_5010144 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010379 ,
                                   slaif:ONTOAIF_5010398 ;
                   ontoaif:ONTOAIF_2000064 3 ;
@@ -2322,7 +2262,7 @@ slaif:ONTOAIF_5010145 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010327 ,
                                   slaif:ONTOAIF_5010341 ;
                   ontoaif:ONTOAIF_2000064 14 ;
@@ -2344,7 +2284,7 @@ slaif:ONTOAIF_5010146 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010327 ,
                                   slaif:ONTOAIF_5010341 ,
                                   slaif:ONTOAIF_5010386 ,
@@ -2366,7 +2306,7 @@ slaif:ONTOAIF_5010147 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010344 ,
                                   slaif:ONTOAIF_5010346 ,
                                   slaif:ONTOAIF_5010356 ;
@@ -2388,7 +2328,7 @@ slaif:ONTOAIF_5010148 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010344 ,
                                   slaif:ONTOAIF_5010346 ,
                                   slaif:ONTOAIF_5010356 ;
@@ -2409,7 +2349,7 @@ slaif:ONTOAIF_5010149 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010340 ,
                                   slaif:ONTOAIF_5010374 ;
                   ontoaif:ONTOAIF_2000064 6 ;
@@ -2432,7 +2372,7 @@ slaif:ONTOAIF_5010150 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001002 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010370 ,
                                   slaif:ONTOAIF_5010372 ;
                   ontoaif:ONTOAIF_2000064 8 ;
@@ -2456,7 +2396,7 @@ slaif:ONTOAIF_5010151 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001002 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010370 ;
                   ontoaif:ONTOAIF_2000064 8 ;
                   ontoaif:ONTOAIF_2000065 17 ;
@@ -2476,7 +2416,7 @@ slaif:ONTOAIF_5010152 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010385 ;
                   ontoaif:ONTOAIF_2000064 3 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2498,7 +2438,7 @@ slaif:ONTOAIF_5010153 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001002 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010328 ;
                   ontoaif:ONTOAIF_2000064 6 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2518,7 +2458,7 @@ slaif:ONTOAIF_5010154 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010366 ,
                                   slaif:ONTOAIF_5010379 ,
                                   slaif:ONTOAIF_5010398 ;
@@ -2542,7 +2482,7 @@ slaif:ONTOAIF_5010155 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001002 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010328 ;
                   ontoaif:ONTOAIF_2000064 6 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2563,7 +2503,7 @@ slaif:ONTOAIF_5010156 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010350 ,
                                   slaif:ONTOAIF_5010427 ;
                   ontoaif:ONTOAIF_2000064 10 ;
@@ -2586,7 +2526,7 @@ slaif:ONTOAIF_5010157 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010350 ,
                                   slaif:ONTOAIF_5010396 ,
                                   slaif:ONTOAIF_5010427 ;
@@ -2609,7 +2549,7 @@ slaif:ONTOAIF_5010158 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010342 ,
                                   slaif:ONTOAIF_5010393 ,
                                   slaif:ONTOAIF_5010402 ,
@@ -2633,7 +2573,7 @@ slaif:ONTOAIF_5010159 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001002 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010426 ;
                   ontoaif:ONTOAIF_2000064 12 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2653,7 +2593,7 @@ slaif:ONTOAIF_5010160 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001002 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010333 ,
                                   slaif:ONTOAIF_5010426 ;
                   ontoaif:ONTOAIF_2000064 6 ;
@@ -2674,7 +2614,7 @@ slaif:ONTOAIF_5010161 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001002 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010426 ;
                   ontoaif:ONTOAIF_2000064 6 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2694,7 +2634,7 @@ slaif:ONTOAIF_5010162 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010335 ,
                                   slaif:ONTOAIF_5010359 ,
                                   slaif:ONTOAIF_5010385 ,
@@ -2719,7 +2659,7 @@ slaif:ONTOAIF_5010163 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010417 ,
                                   slaif:ONTOAIF_5010423 ;
                   ontoaif:ONTOAIF_2000064 16 ;
@@ -2741,7 +2681,7 @@ slaif:ONTOAIF_5010164 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010417 ,
                                   slaif:ONTOAIF_5010423 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -2763,7 +2703,7 @@ slaif:ONTOAIF_5010165 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010397 ,
                                   slaif:ONTOAIF_5010417 ,
                                   slaif:ONTOAIF_5010423 ;
@@ -2786,7 +2726,7 @@ slaif:ONTOAIF_5010166 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010339 ,
                                   slaif:ONTOAIF_5010342 ,
                                   slaif:ONTOAIF_5010414 ;
@@ -2806,7 +2746,7 @@ slaif:ONTOAIF_5010167 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010351 ,
                                   slaif:ONTOAIF_5010417 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -2826,7 +2766,7 @@ slaif:ONTOAIF_5010168 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010342 ,
                                   slaif:ONTOAIF_5010393 ,
                                   slaif:ONTOAIF_5010414 ,
@@ -2852,7 +2792,7 @@ slaif:ONTOAIF_5010169 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010404 ;
                   ontoaif:ONTOAIF_2000064 6 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -2870,7 +2810,7 @@ slaif:ONTOAIF_5010170 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010355 ,
                                   slaif:ONTOAIF_5010385 ,
                                   slaif:ONTOAIF_5010390 ,
@@ -2893,7 +2833,7 @@ slaif:ONTOAIF_5010171 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010342 ,
                                   slaif:ONTOAIF_5010393 ,
                                   slaif:ONTOAIF_5010403 ;
@@ -2916,7 +2856,7 @@ slaif:ONTOAIF_5010172 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010439 ;
+                                  aifcab:ONTOAIF_1000100 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010378 ,
                                   slaif:ONTOAIF_5010381 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -2938,7 +2878,7 @@ slaif:ONTOAIF_5010173 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010439 ;
+                                  aifcab:ONTOAIF_1000100 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010378 ,
                                   slaif:ONTOAIF_5010381 ;
                   ontoaif:ONTOAIF_2000064 3 ;
@@ -2958,7 +2898,7 @@ slaif:ONTOAIF_5010174 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010439 ;
+                                  aifcab:ONTOAIF_1000100 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010378 ,
                                   slaif:ONTOAIF_5010381 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -2978,7 +2918,7 @@ slaif:ONTOAIF_5010175 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010439 ;
+                                  aifcab:ONTOAIF_1000100 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010378 ,
                                   slaif:ONTOAIF_5010381 ;
                   ontoaif:ONTOAIF_2000064 3 ;
@@ -2998,7 +2938,7 @@ slaif:ONTOAIF_5010176 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010439 ;
+                                  aifcab:ONTOAIF_1000100 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010378 ,
                                   slaif:ONTOAIF_5010381 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3018,7 +2958,7 @@ slaif:ONTOAIF_5010177 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010464 ;
+                                  aifcab:ONTOAIF_1000104 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010361 ,
                                   slaif:ONTOAIF_5010412 ;
                   ontoaif:ONTOAIF_2000064 12 ;
@@ -3037,7 +2977,7 @@ slaif:ONTOAIF_5010178 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010362 ,
                                   slaif:ONTOAIF_5010399 ;
                   ontoaif:ONTOAIF_2000064 2 ;
@@ -3056,7 +2996,7 @@ slaif:ONTOAIF_5010179 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010373 ,
                                   slaif:ONTOAIF_5010399 ;
                   ontoaif:ONTOAIF_2000064 6 ;
@@ -3075,7 +3015,7 @@ slaif:ONTOAIF_5010180 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010362 ,
                                   slaif:ONTOAIF_5010399 ,
                                   slaif:ONTOAIF_5010415 ;
@@ -3099,7 +3039,7 @@ slaif:ONTOAIF_5010181 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010332 ,
                                   slaif:ONTOAIF_5010336 ,
                                   slaif:ONTOAIF_5010352 ,
@@ -3123,7 +3063,7 @@ slaif:ONTOAIF_5010182 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010360 ,
                                   slaif:ONTOAIF_5010369 ;
                   ontoaif:ONTOAIF_2000064 2 ;
@@ -3144,7 +3084,7 @@ slaif:ONTOAIF_5010183 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010369 ;
                   ontoaif:ONTOAIF_2000064 2 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -3165,7 +3105,7 @@ slaif:ONTOAIF_5010184 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010336 ,
                                   slaif:ONTOAIF_5010369 ;
                   ontoaif:ONTOAIF_2000064 2 ;
@@ -3188,7 +3128,7 @@ slaif:ONTOAIF_5010185 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010360 ,
                                   slaif:ONTOAIF_5010369 ;
                   ontoaif:ONTOAIF_2000064 2 ;
@@ -3209,7 +3149,7 @@ slaif:ONTOAIF_5010186 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010400 ,
                                   slaif:ONTOAIF_5010421 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3230,7 +3170,7 @@ slaif:ONTOAIF_5010187 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010400 ,
                                   slaif:ONTOAIF_5010421 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3253,7 +3193,7 @@ slaif:ONTOAIF_5010188 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001000 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010463 ;
+                                  aifcab:ONTOAIF_1000103 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010338 ,
                                   slaif:ONTOAIF_5010405 ,
                                   slaif:ONTOAIF_5010409 ,
@@ -3278,7 +3218,7 @@ slaif:ONTOAIF_5010189 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001000 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010463 ;
+                                  aifcab:ONTOAIF_1000103 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010338 ,
                                   slaif:ONTOAIF_5010405 ,
                                   slaif:ONTOAIF_5010409 ,
@@ -3303,7 +3243,7 @@ slaif:ONTOAIF_5010190 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001000 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010463 ;
+                                  aifcab:ONTOAIF_1000103 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010338 ,
                                   slaif:ONTOAIF_5010405 ,
                                   slaif:ONTOAIF_5010409 ,
@@ -3328,7 +3268,7 @@ slaif:ONTOAIF_5010191 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001000 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010463 ;
+                                  aifcab:ONTOAIF_1000103 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010338 ,
                                   slaif:ONTOAIF_5010405 ,
                                   slaif:ONTOAIF_5010409 ,
@@ -3353,7 +3293,7 @@ slaif:ONTOAIF_5010192 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010375 ,
                                   slaif:ONTOAIF_5010401 ;
                   ontoaif:ONTOAIF_2000064 2 ;
@@ -3376,7 +3316,7 @@ slaif:ONTOAIF_5010193 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010336 ,
                                   slaif:ONTOAIF_5010352 ,
                                   slaif:ONTOAIF_5010369 ;
@@ -3396,7 +3336,7 @@ slaif:ONTOAIF_5010194 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002001 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010354 ,
                                   slaif:ONTOAIF_5010391 ;
@@ -3418,7 +3358,7 @@ slaif:ONTOAIF_5010195 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010371 ,
                                   slaif:ONTOAIF_5010385 ;
                   ontoaif:ONTOAIF_2000064 3 ;
@@ -3439,7 +3379,7 @@ slaif:ONTOAIF_5010196 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010371 ,
                                   slaif:ONTOAIF_5010385 ;
                   ontoaif:ONTOAIF_2000064 3 ;
@@ -3460,7 +3400,7 @@ slaif:ONTOAIF_5010197 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010465 ;
+                                  aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010371 ,
                                   slaif:ONTOAIF_5010385 ;
                   ontoaif:ONTOAIF_2000064 3 ;
@@ -3480,7 +3420,7 @@ slaif:ONTOAIF_5010198 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3500,7 +3440,7 @@ slaif:ONTOAIF_5010199 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3520,7 +3460,7 @@ slaif:ONTOAIF_5010200 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3540,7 +3480,7 @@ slaif:ONTOAIF_5010201 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3560,7 +3500,7 @@ slaif:ONTOAIF_5010202 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3580,7 +3520,7 @@ slaif:ONTOAIF_5010203 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 8 ;
@@ -3600,7 +3540,7 @@ slaif:ONTOAIF_5010204 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 8 ;
@@ -3620,7 +3560,7 @@ slaif:ONTOAIF_5010205 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 8 ;
@@ -3640,7 +3580,7 @@ slaif:ONTOAIF_5010206 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3660,7 +3600,7 @@ slaif:ONTOAIF_5010207 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010454 ;
+                                  aifcab:ONTOAIF_1000107 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010330 ,
                                   slaif:ONTOAIF_5010391 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3682,7 +3622,7 @@ slaif:ONTOAIF_5010208 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010367 ,
                                   slaif:ONTOAIF_5010435 ;
                   ontoaif:ONTOAIF_2000064 4 ;
@@ -3700,7 +3640,7 @@ slaif:ONTOAIF_5010209 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010382 ;
                   ontoaif:ONTOAIF_2000064 8 ;
                   ontoaif:ONTOAIF_2000065 4 ;
@@ -3720,7 +3660,7 @@ slaif:ONTOAIF_5010210 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010329 ,
                                   slaif:ONTOAIF_5010343 ,
                                   slaif:ONTOAIF_5010387 ,
@@ -3746,7 +3686,7 @@ slaif:ONTOAIF_5010211 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010377 ,
                                   slaif:ONTOAIF_5010420 ,
                                   slaif:ONTOAIF_5010434 ;
@@ -3767,7 +3707,7 @@ slaif:ONTOAIF_5010212 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010345 ,
                                   slaif:ONTOAIF_5010348 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -3788,7 +3728,7 @@ slaif:ONTOAIF_5010213 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010329 ,
                                   slaif:ONTOAIF_5010343 ,
                                   slaif:ONTOAIF_5010387 ,
@@ -3810,7 +3750,7 @@ slaif:ONTOAIF_5010214 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010345 ,
                                   slaif:ONTOAIF_5010348 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -3831,7 +3771,7 @@ slaif:ONTOAIF_5010215 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010345 ,
                                   slaif:ONTOAIF_5010348 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -3853,7 +3793,7 @@ slaif:ONTOAIF_5010216 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010382 ,
                                   slaif:ONTOAIF_5010425 ,
                                   slaif:ONTOAIF_5010433 ;
@@ -3876,7 +3816,7 @@ slaif:ONTOAIF_5010217 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010364 ,
                                   slaif:ONTOAIF_5010368 ,
                                   slaif:ONTOAIF_5010377 ,
@@ -3900,7 +3840,7 @@ slaif:ONTOAIF_5010218 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010329 ,
                                   slaif:ONTOAIF_5010343 ,
                                   slaif:ONTOAIF_5010387 ,
@@ -3923,7 +3863,7 @@ slaif:ONTOAIF_5010219 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010345 ,
                                   slaif:ONTOAIF_5010348 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -3944,7 +3884,7 @@ slaif:ONTOAIF_5010220 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010345 ,
                                   slaif:ONTOAIF_5010348 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -3965,7 +3905,7 @@ slaif:ONTOAIF_5010221 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010345 ,
                                   slaif:ONTOAIF_5010348 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -3986,7 +3926,7 @@ slaif:ONTOAIF_5010222 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010345 ,
                                   slaif:ONTOAIF_5010348 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -4011,7 +3951,7 @@ slaif:ONTOAIF_5010223 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3001003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010365 ,
                                   slaif:ONTOAIF_5010376 ,
                                   slaif:ONTOAIF_5010407 ;
@@ -4034,7 +3974,7 @@ slaif:ONTOAIF_5010224 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010367 ,
                                   slaif:ONTOAIF_5010406 ,
                                   slaif:ONTOAIF_5010408 ,
@@ -4057,7 +3997,7 @@ slaif:ONTOAIF_5010225 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002005 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010363 ,
                                   slaif:ONTOAIF_5010367 ,
                                   slaif:ONTOAIF_5010406 ,
@@ -4080,7 +4020,7 @@ slaif:ONTOAIF_5010226 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000045 ontoaif:ONTOAIF_3002003 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010329 ,
                                   slaif:ONTOAIF_5010343 ,
                                   slaif:ONTOAIF_5010387 ,
@@ -4105,7 +4045,7 @@ slaif:ONTOAIF_5010227 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002007 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010337 ,
                                   slaif:ONTOAIF_5010364 ,
                                   slaif:ONTOAIF_5010434 ;
@@ -4128,7 +4068,7 @@ slaif:ONTOAIF_5010228 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000046 ontoaif:ONTOAIF_3001000 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010358 ;
                   ontoaif:ONTOAIF_2000064 6 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -4147,7 +4087,7 @@ slaif:ONTOAIF_5010229 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010358 ;
                   ontoaif:ONTOAIF_2000064 3 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -4167,7 +4107,7 @@ slaif:ONTOAIF_5010230 rdf:type owl:NamedIndividual ,
                                   ontoaif:ONTOAIF_3002006 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000089 slaif:ONTOAIF_5010380 ;
                   ontoaif:ONTOAIF_2000064 6 ;
                   ontoaif:ONTOAIF_2000065 0 ;
@@ -6780,20 +6720,16 @@ slaif:ONTOAIF_5010438 rdf:type owl:NamedIndividual ,
                              "School of Science"@en .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010439
-slaif:ONTOAIF_5010439 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010378 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000100
+aifcab:ONTOAIF_1000100 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010378 ,
                                   slaif:ONTOAIF_5010381 ;
-                  ontoaif:ONTOAIF_0000015 "ARNES" ;
-                  rdfs:label "Academic and Research Network of Slovenia"@en ,
-                             "Akademska in raziskovalna mreža Slovenije"@sl .
+                  rdfs:label "Akademska in raziskovalna mreža Slovenije"@sl .
 
 
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010440
 slaif:ONTOAIF_5010440 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010459 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010327 ,
                                   slaif:ONTOAIF_5010331 ,
                                   slaif:ONTOAIF_5010341 ,
@@ -6823,7 +6759,7 @@ slaif:ONTOAIF_5010440 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010441
 slaif:ONTOAIF_5010441 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010459 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010370 ,
                                   slaif:ONTOAIF_5010372 ;
                   ontoaif:ONTOAIF_0000015 "FE" ;
@@ -6834,7 +6770,7 @@ slaif:ONTOAIF_5010441 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010442
 slaif:ONTOAIF_5010442 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_0000015 "E6" ;
                   rdfs:label "Komunikacijski sistemi"@sl .
 
@@ -6842,7 +6778,7 @@ slaif:ONTOAIF_5010442 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010443
 slaif:ONTOAIF_5010443 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010332 ,
                                   slaif:ONTOAIF_5010336 ,
                                   slaif:ONTOAIF_5010360 ,
@@ -6859,7 +6795,7 @@ slaif:ONTOAIF_5010443 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010444
 slaif:ONTOAIF_5010444 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010352 ;
                   ontoaif:ONTOAIF_0000015 "F9" ;
                   rdfs:label "Eksperimentalna fizika osnovnih delcev"@sl .
@@ -6868,7 +6804,7 @@ slaif:ONTOAIF_5010444 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010445
 slaif:ONTOAIF_5010445 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010375 ,
                                   slaif:ONTOAIF_5010401 ;
                   ontoaif:ONTOAIF_0000015 "E8" ;
@@ -6879,7 +6815,7 @@ slaif:ONTOAIF_5010445 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010446
 slaif:ONTOAIF_5010446 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010379 ;
                   ontoaif:ONTOAIF_0000015 "E3" ;
                   rdfs:label "Umetna inteligenca"@sl .
@@ -6888,7 +6824,7 @@ slaif:ONTOAIF_5010446 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010447
 slaif:ONTOAIF_5010447 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010462 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010329 ,
                                   slaif:ONTOAIF_5010337 ,
                                   slaif:ONTOAIF_5010343 ,
@@ -6915,7 +6851,7 @@ slaif:ONTOAIF_5010447 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010448
 slaif:ONTOAIF_5010448 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010465 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000105 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010385 ;
                   ontoaif:ONTOAIF_0000015 "FAMNIT" ;
                   rdfs:label "Faculty of Mathematics, Natural Sciences and Information Technologies"@en ,
@@ -6946,22 +6882,14 @@ slaif:ONTOAIF_5010452 rdf:type owl:NamedIndividual ;
                   rdfs:label "Visoka strokovna šola Dortmund"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010453
-slaif:ONTOAIF_5010453 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010334 ;
-                  ontoaif:ONTOAIF_0000015 "GZS" ;
-                  rdfs:label "Chamber of Commerce and Industry of Slovenia"@en ,
-                             "Gospodarska zbornica Slovenije"@sl .
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000106
+aifcab:ONTOAIF_1000106 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010334 ;
+                  rdfs:label "Gospodarska zbornica Slovenije"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010454
-slaif:ONTOAIF_5010454 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010330 ;
-                  ontoaif:ONTOAIF_0000015 "TP LJ" ;
-                  rdfs:label "Technology park Ljubljana"@en ,
-                             "Tehnološki park Ljubljana"@sl .
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000107
+aifcab:ONTOAIF_1000107 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010330 ;
+                  rdfs:label "Tehnološki park Ljubljana"@sl .
 
 
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010455
@@ -6991,10 +6919,8 @@ slaif:ONTOAIF_5010458 rdf:type owl:NamedIndividual ,
                   rdfs:label "Service_execution_process_1"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010459
-slaif:ONTOAIF_5010459 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010327 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000101
+aifcab:ONTOAIF_1000101 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010327 ,
                                   slaif:ONTOAIF_5010331 ,
                                   slaif:ONTOAIF_5010341 ,
                                   slaif:ONTOAIF_5010344 ,
@@ -7017,15 +6943,11 @@ slaif:ONTOAIF_5010459 rdf:type owl:NamedIndividual ,
                                   slaif:ONTOAIF_5010424 ,
                                   slaif:ONTOAIF_5010427 ,
                                   slaif:ONTOAIF_5010437 ;
-                  ontoaif:ONTOAIF_0000015 "UL" ;
-                  rdfs:label "University of Ljubljana"@en ,
-                             "Univerza v Ljubljani"@sl .
+                  rdfs:label "Univerza v Ljubljani"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010460
-slaif:ONTOAIF_5010460 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010328 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000099
+aifcab:ONTOAIF_1000099 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010328 ,
                                   slaif:ONTOAIF_5010332 ,
                                   slaif:ONTOAIF_5010333 ,
                                   slaif:ONTOAIF_5010336 ,
@@ -7052,29 +6974,21 @@ slaif:ONTOAIF_5010460 rdf:type owl:NamedIndividual ,
                                   slaif:ONTOAIF_5010421 ,
                                   slaif:ONTOAIF_5010426 ,
                                   slaif:ONTOAIF_5010431 ;
-                  ontoaif:ONTOAIF_0000015 "JSI" ;
-                  rdfs:label "Institut Jožef Stefan"@sl ,
-                             "Jožef Stefan Institute"@en .
+                  rdfs:label "Institut Jožef Stefan"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010461
-slaif:ONTOAIF_5010461 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010347 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000098
+aifcab:ONTOAIF_1000098 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010347 ,
                                   slaif:ONTOAIF_5010353 ,
                                   slaif:ONTOAIF_5010410 ,
                                   slaif:ONTOAIF_5010411 ,
                                   slaif:ONTOAIF_5010422 ,
                                   slaif:ONTOAIF_5010436 ;
-                  ontoaif:ONTOAIF_0000015 "IZUM" ;
-                  rdfs:label "Institut informacijskih znanosti"@sl ,
-                             "Institute of Information Science"@en .
+                  rdfs:label "Institut informacijskih znanosti"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010462
-slaif:ONTOAIF_5010462 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010329 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000102
+aifcab:ONTOAIF_1000102 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010329 ,
                                   slaif:ONTOAIF_5010337 ,
                                   slaif:ONTOAIF_5010343 ,
                                   slaif:ONTOAIF_5010354 ,
@@ -7093,44 +7007,30 @@ slaif:ONTOAIF_5010462 rdf:type owl:NamedIndividual ,
                                   slaif:ONTOAIF_5010432 ,
                                   slaif:ONTOAIF_5010434 ,
                                   slaif:ONTOAIF_5010435 ;
-                  ontoaif:ONTOAIF_0000015 "UM" ;
-                  rdfs:label "University of Maribor"@en ,
-                             "Univerza v Mariboru"@sl .
+                  rdfs:label "Univerza v Mariboru"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010463
-slaif:ONTOAIF_5010463 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010338 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000103
+aifcab:ONTOAIF_1000103 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010338 ,
                                   slaif:ONTOAIF_5010405 ,
                                   slaif:ONTOAIF_5010409 ,
                                   slaif:ONTOAIF_5010418 ;
-                  ontoaif:ONTOAIF_0000015 "UNM FIŠ" ;
-                  rdfs:label "University of Novo Mesto, Faculty of Information Studies"@en ,
-                             "Univerza v Novem mestu, Fakulteta za informacijske študije"@sl .
+                  rdfs:label "Univerza v Novem mestu, Fakulteta za informacijske študije"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010464
-slaif:ONTOAIF_5010464 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010361 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000104
+aifcab:ONTOAIF_1000104 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010361 ,
                                   slaif:ONTOAIF_5010412 ;
-                  ontoaif:ONTOAIF_0000015 "UNG" ;
-                  rdfs:label "University of Nova Gorica"@en ,
-                             "Univerza v Novi Gorici"@sl .
+                  rdfs:label "Univerza v Novi Gorici"@sl .
 
 
-###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010465
-slaif:ONTOAIF_5010465 rdf:type owl:NamedIndividual ,
-                           ontoaif:ONTOAIF_0000002 ;
-                  ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010335 ,
+###  https://w3id.org/ontoaif/core-abox/ONTOAIF_1000105
+aifcab:ONTOAIF_1000105 ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010335 ,
                                   slaif:ONTOAIF_5010359 ,
                                   slaif:ONTOAIF_5010385 ,
                                   slaif:ONTOAIF_5010419 ,
                                   slaif:ONTOAIF_5010429 ;
-                  ontoaif:ONTOAIF_0000015 "UP" ;
-                  rdfs:label "University of Primorska"@en ,
-                             "Univerza na Primorskem"@sl .
+                  rdfs:label "Univerza na Primorskem"@sl .
 
 
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010466
@@ -7146,7 +7046,7 @@ slaif:ONTOAIF_5010466 rdf:type owl:NamedIndividual ,
                                   slaif:ONTOAIF_5010456 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/business-processes-review-and-automation-using-ai/"^^xsd:anyURI ;
@@ -7167,7 +7067,7 @@ slaif:ONTOAIF_5010467 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010480 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/support-at-distributed-training-of-large-scale-ai-models/"^^xsd:anyURI ;
@@ -7188,7 +7088,7 @@ slaif:ONTOAIF_5010468 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010481 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/support-in-model-optimisation-pruning-quantisation-and-distillation/"^^xsd:anyURI ;
@@ -7208,7 +7108,7 @@ slaif:ONTOAIF_5010469 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010482 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/support-in-proof-of-concept-poc-application-development/"^^xsd:anyURI ;
@@ -7229,7 +7129,7 @@ slaif:ONTOAIF_5010470 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010483 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/technical-user-support/"^^xsd:anyURI ;
@@ -7249,8 +7149,8 @@ slaif:ONTOAIF_5010471 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010484 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ,
-                                  slaif:ONTOAIF_5010461 ;
+                                  aifcab:ONTOAIF_1000099 ,
+                                  aifcab:ONTOAIF_1000098 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/cloud-platform-service-openstack-paas/"^^xsd:anyURI ;
@@ -7272,7 +7172,7 @@ slaif:ONTOAIF_5010472 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010485 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/container-image-registry/"^^xsd:anyURI ;
@@ -7292,7 +7192,7 @@ slaif:ONTOAIF_5010473 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010486 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/container-platform-service-kubernetes/"^^xsd:anyURI ;
@@ -7311,7 +7211,7 @@ slaif:ONTOAIF_5010474 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010487 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006005 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/data-access-services/"^^xsd:anyURI ;
@@ -7332,7 +7232,7 @@ slaif:ONTOAIF_5010475 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010488 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/data-analytics-services/"^^xsd:anyURI ;
@@ -7352,7 +7252,7 @@ slaif:ONTOAIF_5010476 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010489 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ,
                                   <http://spdx.org/licenses/CC-BY-4.0> ;
@@ -7366,7 +7266,7 @@ slaif:ONTOAIF_5010476 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010477
 slaif:ONTOAIF_5010477 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010398 ;
                   rdfs:label "Mednarodni raziskovalni center za umetno inteligenco"@sl .
 
@@ -7374,7 +7274,7 @@ slaif:ONTOAIF_5010477 rdf:type owl:NamedIndividual ,
 ###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010478
 slaif:ONTOAIF_5010478 rdf:type owl:NamedIndividual ,
                            ontoaif:ONTOAIF_2000010 ;
-                  ontoaif:ONTOAIF_0000006 slaif:ONTOAIF_5010460 ;
+                  ontoaif:ONTOAIF_0000006 aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_0000007 slaif:ONTOAIF_5010333 ,
                                   slaif:ONTOAIF_5010426 ;
                   rdfs:label "Računalniški sistemi"@sl .
@@ -8199,7 +8099,7 @@ slaif:ONTOAIF_5010560 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010490 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010462 ;
+                                  aifcab:ONTOAIF_1000102 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006003 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/data-governance-services/"^^xsd:anyURI ;
@@ -8219,7 +8119,7 @@ slaif:ONTOAIF_5010561 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010509 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/GPL-3.0-or-later> ,
@@ -8242,7 +8142,7 @@ slaif:ONTOAIF_5010562 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010510 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/adaptation-of-a-large-language-model-for-a-domain-specific-question-answering/"^^xsd:anyURI ;
@@ -8263,7 +8163,7 @@ slaif:ONTOAIF_5010563 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010511 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/adaptation-of-a-large-language-model-for-a-domain-specific-summarization/"^^xsd:anyURI ;
@@ -8284,7 +8184,7 @@ slaif:ONTOAIF_5010564 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010514 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/adaptation-of-a-large-language-model-to-a-specific-domain-using-instruction-foll/"^^xsd:anyURI ;
@@ -8304,7 +8204,7 @@ slaif:ONTOAIF_5010565 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010515 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
@@ -8325,7 +8225,7 @@ slaif:ONTOAIF_5010566 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010516 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
@@ -8348,7 +8248,7 @@ slaif:ONTOAIF_5010567 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010517 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ,
                                   ontoaif:ONTOAIF_3006006 ;
@@ -8372,7 +8272,7 @@ slaif:ONTOAIF_5010568 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010518 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ,
@@ -8393,7 +8293,7 @@ slaif:ONTOAIF_5010569 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010519 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006004 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/embedding-selection-intelligent-embedding-selection-for-scalable-ai-systems/"^^xsd:anyURI ;
@@ -8413,7 +8313,7 @@ slaif:ONTOAIF_5010570 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010520 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/CC-BY-4.0> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/ml-pipeline-exploiting-known-attribute-value-uncertainties/"^^xsd:anyURI ;
@@ -8434,7 +8334,7 @@ slaif:ONTOAIF_5010571 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010521 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006004 ,
                                   ontoaif:ONTOAIF_3006006 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
@@ -8454,7 +8354,7 @@ slaif:ONTOAIF_5010572 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010522 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
                   ontoaif:ONTOAIF_2000074 "https://doc.slaif.si/storitve/per-prompt-llm-selection-automatically-choosing-the-best-open-access-llm/"^^xsd:anyURI ;
@@ -8475,7 +8375,7 @@ slaif:ONTOAIF_5010573 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010523 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
@@ -8496,7 +8396,7 @@ slaif:ONTOAIF_5010574 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010524 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010459 ;
+                                  aifcab:ONTOAIF_1000101 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/MIT> ;
@@ -8519,7 +8419,7 @@ slaif:ONTOAIF_5010575 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000055 slaif:ONTOAIF_5010525 ;
                   ontoaif:ONTOAIF_0000012 aifcab:ONTOAIF_1000659 ;
                   ontoaif:ONTOAIF_0000013 aifcab:ONTOAIF_1000302 ,
-                                  slaif:ONTOAIF_5010460 ;
+                                  aifcab:ONTOAIF_1000099 ;
                   ontoaif:ONTOAIF_2000060 ontoaif:ONTOAIF_3006001 ,
                                   ontoaif:ONTOAIF_3006002 ;
                   ontoaif:ONTOAIF_2000092 <http://spdx.org/licenses/Apache-2.0> ,
@@ -8529,6 +8429,76 @@ slaif:ONTOAIF_5010575 rdf:type owl:NamedIndividual ,
                   ontoaif:ONTOAIF_2000090 20271 ;
                   ontoaif:ONTOAIF_2000091 "false"^^xsd:boolean ;
                   rdfs:label "Service_Offering_47"@en .
+
+
+#################################################################
+#    Deprecated identifiers
+#################################################################
+
+# Until version 0.1.0 of this module these ten organisations had an identifier of their own here,
+# next to the one in the network ABox. The network ABox identifier replaces it.
+obo:IAO_0100001 rdf:type owl:AnnotationProperty ;
+                rdfs:label "term replaced by"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010439
+slaif:ONTOAIF_5010439 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000100 ;
+                  rdfs:label "obsolete Academic and Research Network of Slovenia"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010453
+slaif:ONTOAIF_5010453 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000106 ;
+                  rdfs:label "obsolete Chamber of Commerce and Industry of Slovenia"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010454
+slaif:ONTOAIF_5010454 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000107 ;
+                  rdfs:label "obsolete Technology park Ljubljana"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010459
+slaif:ONTOAIF_5010459 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000101 ;
+                  rdfs:label "obsolete University of Ljubljana"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010460
+slaif:ONTOAIF_5010460 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000099 ;
+                  rdfs:label "obsolete Jožef Stefan Institute"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010461
+slaif:ONTOAIF_5010461 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000098 ;
+                  rdfs:label "obsolete Institute of Information Science"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010462
+slaif:ONTOAIF_5010462 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000102 ;
+                  rdfs:label "obsolete University of Maribor"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010463
+slaif:ONTOAIF_5010463 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000103 ;
+                  rdfs:label "obsolete University of Novo Mesto, Faculty of Information Studies"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010464
+slaif:ONTOAIF_5010464 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000104 ;
+                  rdfs:label "obsolete University of Nova Gorica"@en .
+
+
+###  https://w3id.org/ontoaif/slaif/ONTOAIF_5010465
+slaif:ONTOAIF_5010465 owl:deprecated "true"^^xsd:boolean ;
+                  obo:IAO_0100001 aifcab:ONTOAIF_1000105 ;
+                  rdfs:label "obsolete University of Primorska"@en .
 
 
 ###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

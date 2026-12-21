@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
-    <uri name="https://w3id.org/ontoaif/core/0.2.0" uri="../core/aif-core.ttl"/>
+    <uri name="https://w3id.org/ontoaif/core/0.2.1" uri="../core/aif-core.ttl"/>
     <uri name="https://w3id.org/ontoaif/core" uri="../core/aif-core.ttl"/>
-    <uri name="https://w3id.org/ontoaif/core-abox/0.2.0" uri="../core/abox/aif-core-abox.ttl"/>
+    <uri name="https://w3id.org/ontoaif/core-abox/0.2.1" uri="../core/abox/aif-core-abox.ttl"/>
     <uri name="https://w3id.org/ontoaif/core-abox" uri="../core/abox/aif-core-abox.ttl"/>
-    <uri name="https://w3id.org/ontoaif/node/0.1.0" uri="../aif-node/aif-node.ttl"/>
+    <uri name="https://w3id.org/ontoaif/node/0.1.1" uri="../aif-node/aif-node.ttl"/>
     <uri name="https://w3id.org/ontoaif/node" uri="../aif-node/aif-node.ttl"/>
-    <uri name="https://w3id.org/ontoaif/slaif/tbox/0.1.0" uri="../aif/slaif/slaif-tbox.ttl"/>
-    <uri name="https://w3id.org/ontoaif/slaif/abox/0.1.0" uri="../aif/slaif/slaif-abox.ttl"/>
-    <uri name="https://w3id.org/ontoaif/slaif/0.1.0" uri="../aif/slaif/slaif.ttl"/>
+    <uri name="https://w3id.org/ontoaif/slaif/tbox/0.1.1" uri="../aif/slaif/slaif-tbox.ttl"/>
+    <uri name="https://w3id.org/ontoaif/slaif/abox/0.2.0" uri="../aif/slaif/slaif-abox.ttl"/>
+    <uri name="https://w3id.org/ontoaif/slaif/0.2.0" uri="../aif/slaif/slaif.ttl"/>
     <uri name="https://w3id.org/ontoaif/ext/iao/0.1.0" uri="../external/ext-iao.ttl"/>
     <uri name="https://w3id.org/ontoaif/ext/skos/0.1.0" uri="../external/ext-skos.ttl"/>
     <uri name="https://w3id.org/ontoaif/ext/dcterms/0.1.0" uri="../external/ext-dcterms.ttl"/>

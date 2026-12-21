@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
-<https://w3id.org/ontoaif/0.2.0> a prov:Entity;
+<https://w3id.org/ontoaif/0.3.0> a prov:Entity;
 	 dc:title "OntoAIF: An Ontology for Describing AI Factory Services";
 	 prov:wasAttributedTo <https://orcid.org/0000-0002-7685-9140>;
 	 dc:creator <https://orcid.org/0000-0002-7685-9140>;

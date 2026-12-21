@@ -4,8 +4,8 @@
 
 ontoaif:slaif a owl:Ontology ;
     rdfs:label "SLAIF module"@en ;
-    owl:imports <https://w3id.org/ontoaif/slaif/abox/0.1.0>,
-        <https://w3id.org/ontoaif/slaif/tbox/0.1.0> ;
-    owl:versionIRI <https://w3id.org/ontoaif/slaif/0.1.0> ;
-    owl:versionInfo "0.1.0" .
+    owl:imports <https://w3id.org/ontoaif/slaif/abox/0.2.0>,
+        <https://w3id.org/ontoaif/slaif/tbox/0.1.1> ;
+    owl:versionIRI <https://w3id.org/ontoaif/slaif/0.2.0> ;
+    owl:versionInfo "0.2.0" .
 

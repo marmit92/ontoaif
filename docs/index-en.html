@@ -18,7 +18,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/ontoaif/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/ontoaif/","name":"OntoAIF: An Ontology for Describing AI Factory Services", "headline":"Document describing the ontology https://w3id.org/ontoaif/", "datePublished":"Fri Dec 18 14:57:03 CET 2026", "version":"0.2.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Panče Panov","url":"https://orcid.org/0000-0002-7685-9140"},{"@type":"Person","name":"Teodora Kocevska","url":"https://orcid.org/0000-0002-9262-1079"},{"@type":"Person","name":"Sašo Džeroski","url":"https://orcid.org/0000-0003-2363-712X"},{"@type":"Person","name":"Martin Mitev","url":"https://orcid.org/0009-0004-7697-7536"},{"@type":"Person","name":"Špela Bernardič","url":"https://orcid.org/0009-0007-3437-195X"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/ontoaif/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/ontoaif/","name":"OntoAIF: An Ontology for Describing AI Factory Services", "headline":"Document describing the ontology https://w3id.org/ontoaif/", "datePublished":"Mon Dec 21 09:47:43 CET 2026", "version":"0.3.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Panče Panov","url":"https://orcid.org/0000-0002-7685-9140"},{"@type":"Person","name":"Teodora Kocevska","url":"https://orcid.org/0000-0002-9262-1079"},{"@type":"Person","name":"Sašo Džeroski","url":"https://orcid.org/0000-0003-2363-712X"},{"@type":"Person","name":"Martin Mitev","url":"https://orcid.org/0009-0004-7697-7536"},{"@type":"Person","name":"Špela Bernardič","url":"https://orcid.org/0009-0007-3437-195X"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="https://cdn.jsdelivr.net/npm/marked@18.0.1/lib/marked.umd.min.js"></script> 
@@ -80,11 +80,11 @@ $(function(){
 
 <dl>
 <dt>This version:</dt>
-<dd><a href="https://w3id.org/ontoaif/0.2.0">https://w3id.org/ontoaif/0.2.0</a></dd>
+<dd><a href="https://w3id.org/ontoaif/0.3.0">https://w3id.org/ontoaif/0.3.0</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/ontoaif/">https://w3id.org/ontoaif/</a></dd>
 <dt>Revision:</dt>
-<dd>0.2.0</dd>
+<dd>0.3.0</dd>
 <dt>Authors:</dt>
 <dd><a href="https://orcid.org/0009-0007-3437-195X">Špela Bernardič</a></dd><dd><a href="https://orcid.org/0009-0004-7697-7536">Martin Mitev</a></dd><dd><a href="https://orcid.org/0000-0002-9262-1079">Teodora Kocevska</a></dd><dd><a href="https://orcid.org/0000-0003-2363-712X">Sašo Džeroski</a></dd><dd><a href="https://orcid.org/0000-0002-7685-9140">Panče Panov</a></dd>
 
@@ -907,7 +907,7 @@ The AI Factories present their services in very different ways: as separate cata
 | Object properties | 16 | 24 | 0 | – |
 | Data properties | 4 | 28 | 0 | – |
 | Annotation properties | 0 | 2 | 0 | – |
-| Individuals | 682 | – | 576 | 71 |
+| Individuals | 682 | – | 566 | 71 |
 
 The ontology with all imports is in the OWL 2 DL profile, has the DL expressivity SROIQ(D), and is consistent with no unsatisfiable classes (HermiT). The network ABox describes 19 AI Factories, 13 Antennas, 31 consortia and 232 organisations; the SLAIF module describes 177 service offerings (81 non-educational and 96 educational).
 
@@ -915,10 +915,10 @@ The ontology with all imports is in the OWL 2 DL profile, has the DL expressivit
 
 | Module | IRI | Version | Content |
 |---|---|---|---|
-| Network module (AIF core) | `https://w3id.org/ontoaif/core` | 0.2.0 | AI Factories, Antennas, consortia, roles and computing infrastructure |
-| Network ABox | `https://w3id.org/ontoaif/core-abox` | 0.2.0 | The AI Factories and Antennas of the EuroHPC network |
-| Service module (AIF node) | `https://w3id.org/ontoaif/node` | 0.1.0 | Services, offerings, execution, licences and policies |
-| SLAIF module | `https://w3id.org/ontoaif/slaif` | 0.1.0 | Service offerings of the Slovenian AI Factory |
+| Network module (AIF core) | `https://w3id.org/ontoaif/core` | 0.2.1 | AI Factories, Antennas, consortia, roles and computing infrastructure |
+| Network ABox | `https://w3id.org/ontoaif/core-abox` | 0.2.1 | The AI Factories and Antennas of the EuroHPC network |
+| Service module (AIF node) | `https://w3id.org/ontoaif/node` | 0.1.1 | Services, offerings, execution, licences and policies |
+| SLAIF module | `https://w3id.org/ontoaif/slaif` | 0.2.0 | Service offerings of the Slovenian AI Factory |
 | Controlled vocabularies | `https://w3id.org/ontoaif/vocab/{name}` | 0.1.0 | Nine SKOS concept schemes |
 | External modules | `https://w3id.org/ontoaif/ext/{name}` | 0.1.0–0.2.0 | Terms reused from BFO/IAO, RO, SKOS, DCMI Terms, ORG, EURIO, the EU authority tables and SPDX |
 
@@ -996,7 +996,7 @@ Class: 'service offering'
                 'has licence' some licence, …
 ```
 
-The network nodes are distinguished by the supercomputers they operate, so a reasoner classifies them:
+The network nodes are distinguished by the supercomputers they operate:
 
 ```
 Class: 'AI factory'
@@ -1239,7 +1239,7 @@ This section provides details for each class and property defined by OntoAIF.
    <span class="markdown">An AI factory network node that operates no AI factory optimised supercomputer.</span>
   </div>
   <div class="comment">
-   <span class="markdown">An antenna may run smaller-scale AI computing resources of its own (e.g. for fine-tuning, testing and validation; AIFA-ICE has a small test system, HunAIFA uses the local HUN-REN Cloud). Such systems must not be typed as 'AI factory optimised supercomputer': a node asserted to be an antenna would then make the ontology inconsistent, and an unasserted node would be classified as an AI factory.</span>
+   <span class="markdown">An antenna may run smaller-scale AI computing resources of its own (e.g. for fine-tuning, testing and validation; AIFA-ICE has a small test system, HunAIFA uses the local HUN-REN Cloud). Such systems must not be typed as 'AI factory optimised supercomputer': a node asserted to be an antenna would then make the ontology inconsistent.</span>
   </div>
   <dl class="definedBy">
    <dt>Is defined by</dt>

@@ -1,0 +1,19 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix : <> .
+<https://w3id.org/ontoaif/0.3.0> a prov:Entity;
+	 dc:title "OntoAIF: An Ontology for Describing AI Factory Services";
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-7685-9140>;
+	 dc:creator <https://orcid.org/0000-0002-7685-9140>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0002-9262-1079>;
+	 dc:creator <https://orcid.org/0000-0002-9262-1079>;
+	 prov:wasAttributedTo <https://orcid.org/0000-0003-2363-712X>;
+	 dc:creator <https://orcid.org/0000-0003-2363-712X>;
+	 prov:wasAttributedTo <https://orcid.org/0009-0004-7697-7536>;
+	 dc:creator <https://orcid.org/0009-0004-7697-7536>;
+	 prov:wasAttributedTo <https://orcid.org/0009-0007-3437-195X>;
+	 dc:creator <https://orcid.org/0009-0007-3437-195X>;
+	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:specializationOf <https://w3id.org/ontoaif/>;
+.

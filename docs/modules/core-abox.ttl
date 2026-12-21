@@ -12,10 +12,10 @@ ontoaif:core-abox a owl:Ontology ;
     dcterms:description "The individuals of the AI factory network: the EuroHPC AI factories and AI factory antennas, their consortia, projects, member organizations, supercomputers, data centers, antenna agreements and service catalogues. Collected from public web sources (every individual has dcterms:source); facts that no source gives are left out, never guessed."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:title "OntoAIF core ABox: the EuroHPC AI factories and AI factory antennas"@en ;
-    owl:imports <https://w3id.org/ontoaif/core/0.2.0>,
+    owl:imports <https://w3id.org/ontoaif/core/0.2.1>,
         <https://w3id.org/ontoaif/ext/countries/0.2.0> ;
-    owl:versionIRI <https://w3id.org/ontoaif/core-abox/0.2.0> ;
-    owl:versionInfo "0.2.0" .
+    owl:versionIRI <https://w3id.org/ontoaif/core-abox/0.2.1> ;
+    owl:versionInfo "0.2.1" .
 
 aifcab:ONTOAIF_1000000 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000017 ;
@@ -1307,7 +1307,7 @@ aifcab:ONTOAIF_1000097 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000098 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Institut informacijskih znanosti"@en ;
+    rdfs:label "Institute of Information Science"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000500 ;
     ontoaif:ONTOAIF_0000015 "IZUM" ;
@@ -1315,7 +1315,7 @@ aifcab:ONTOAIF_1000098 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000099 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Institut Jozef Stefan"@en ;
+    rdfs:label "Jožef Stefan Institute"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000501 ;
     ontoaif:ONTOAIF_0000015 "JSI (IJS)" ;
@@ -1323,7 +1323,7 @@ aifcab:ONTOAIF_1000099 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000100 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Akademska in raziskovalna mreza Slovenije"@en ;
+    rdfs:label "Academic and Research Network of Slovenia"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000502 ;
     ontoaif:ONTOAIF_0000015 "ARNES" ;
@@ -1331,7 +1331,7 @@ aifcab:ONTOAIF_1000100 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000101 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Ljubljani"@en ;
+    rdfs:label "University of Ljubljana"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000503 ;
     ontoaif:ONTOAIF_0000015 "UL" ;
@@ -1339,7 +1339,7 @@ aifcab:ONTOAIF_1000101 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000102 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Mariboru"@en ;
+    rdfs:label "University of Maribor"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000504 ;
     ontoaif:ONTOAIF_0000015 "UM" ;
@@ -1347,7 +1347,7 @@ aifcab:ONTOAIF_1000102 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000103 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Novem mestu, Fakulteta za informacijske studije"@en ;
+    rdfs:label "University of Novo Mesto, Faculty of Information Studies"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000505 ;
     ontoaif:ONTOAIF_0000015 "FIS" ;
@@ -1355,7 +1355,7 @@ aifcab:ONTOAIF_1000103 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000104 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza v Novi Gorici"@en ;
+    rdfs:label "University of Nova Gorica"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000506 ;
     ontoaif:ONTOAIF_0000015 "UNG" ;
@@ -1363,7 +1363,7 @@ aifcab:ONTOAIF_1000104 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000105 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Univerza na Primorskem"@en ;
+    rdfs:label "University of Primorska"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000507 ;
     ontoaif:ONTOAIF_0000015 "UP" ;
@@ -1371,7 +1371,7 @@ aifcab:ONTOAIF_1000105 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000106 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Gospodarska zbornica Slovenije"@en ;
+    rdfs:label "Chamber of Commerce and Industry of Slovenia"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000508 ;
     ontoaif:ONTOAIF_0000015 "GZS" ;
@@ -1379,7 +1379,7 @@ aifcab:ONTOAIF_1000106 a owl:NamedIndividual,
 
 aifcab:ONTOAIF_1000107 a owl:NamedIndividual,
         ontoaif:ONTOAIF_0000002 ;
-    rdfs:label "Tehnoloski park Ljubljana d.o.o."@en ;
+    rdfs:label "Technology park Ljubljana"@en ;
     dcterms:source <https://cordis.europa.eu/project/id/101254461> ;
     ontoaif:ONTOAIF_0000010 aifcab:ONTOAIF_1000509 ;
     ontoaif:ONTOAIF_0000015 "TPLJ" ;
